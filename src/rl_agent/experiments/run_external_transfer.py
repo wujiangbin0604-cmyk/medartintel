@@ -92,13 +92,22 @@ def source_checkpoint(protocol):
     return path
 
 
+def cache_task(protocol,mode,cap=200):
+    def work():
+        source=build_cache(protocol,mode,cap)
+        return {'cache_sha256':source.manifest['cache_sha256'],'samples':len(source),
+            'actual_base_label_counts':source.manifest['actual_base_label_counts']}
+    return task(f'external_cache_{protocol}_{mode}_labels{cap if mode!="frozen" else 0}',
+        {'stage':'external_cache','protocol':protocol,'dataset':'INCART','base_mode':mode,'label_budget':cap},work)
+
+
 def train_target(protocol,group,cap,steps):
     mode={'T03':'frozen','T04':'adapted','T05':'scratch'}[group];source=build_cache(protocol,mode,cap)
     data={'label':source.arrays['label']};fit=sample_labels(data,indices_for(source,'policy_train'),cap)
     folder=ARTIFACTS/'external_v2'/protocol/'policies'/f'{group}_labels{cap}_steps{steps}_seed42'
     cfg={**config(),'training_ids':fit.tolist(),'validation_interval':min(5000,steps)}
     if group in ('T03','T04'):
-        checkpoint=source_checkpoint(protocol);cfg.update(initial_checkpoint=str(checkpoint),initial_checkpoint_sha256=sha256(checkpoint))
+        checkpoint=source_checkpoint(protocol);cfg.update(initial_checkpoint=str(checkpoint.relative_to(ROOT).as_posix()),initial_checkpoint_sha256=sha256(checkpoint))
     def work():
         result=read(folder/'result.json') if (folder/'result.json').exists() else train(source,folder,'dqn',steps,42,config=cfg,resume=(folder/'resume.pt').exists())
         return {**result,'policy_label_counts':np.bincount(source.arrays['label'][fit],minlength=len(source.manifest['classes'])).tolist(),
@@ -135,9 +144,9 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--protocol',choices=['nsv','nsvf'],default='nsvf');p.add_argument('--stage',choices=['cache','train','evaluate','all'],default='cache');a=p.parse_args()
     locked=protocol_for()
     if a.stage in ('cache','all'):
-        build_cache(a.protocol,'frozen')
+        cache_task(a.protocol,'frozen')
         for mode in ('adapted','scratch'):
-            for cap in locked['label_budgets_per_class']:build_cache(a.protocol,mode,cap)
+            for cap in locked['label_budgets_per_class']:cache_task(a.protocol,mode,cap)
     if a.stage in ('train','all'):
         for group in ('T03','T04','T05'):
             for cap in locked['label_budgets_per_class']:

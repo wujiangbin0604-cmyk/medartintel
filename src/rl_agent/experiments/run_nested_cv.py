@@ -89,6 +89,8 @@ def pilot(protocol,fold=0):
         previous=ARTIFACTS/'nested_v2'/protocol/'budget_selection.json'
         if previous.exists():
             value=read(previous);value['selection_scope']='only this outer fold validation patients; no other outer fold budget inherited'
+            value['validation_patients']=source.manifest['protocol']['partitions']['policy_validation']
+            value['excluded_outer_patients']=source.manifest['protocol']['partitions']['outer_evaluation']
             value['version']='per-outer-budget-v2.1';write(selection,value);return value['selected_steps']
     for steps in (25000,50000,100000):
         folder=ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/pilot'/f'dqn_seed42_{steps}'
@@ -97,7 +99,8 @@ def pilot(protocol,fold=0):
             provenance=read(existing/'protocol.json')
             if provenance['steps']==steps and provenance['cache_sha256']==source.manifest['cache_sha256'] and all(provenance['config'].get(k)==v for k,v in config().items()):folder=existing
         if not (folder/'result.json').exists():train(source,folder,'dqn',steps,42,config=config())
-        result=read(folder/'result.json');scores.append({'steps':steps,'score':result['best_validation_utility'],'checkpoint_sha256':result['checkpoint_sha256']})
+        result=read(folder/'result.json');scores.append({'steps':steps,'score':result['best_validation_utility'],'checkpoint_sha256':result['checkpoint_sha256'],
+            'result_path':str(folder.relative_to(ROOT))})
         if len(scores)>1 and scores[-1]['score']-scores[-2]['score']<=.02:
             selected=scores[-2]['steps'];break
     else:selected=100000
@@ -114,6 +117,7 @@ def run_train(protocol,fold,algorithm,seed,steps):
         if (folder/'result.json').exists() and read(folder/'result.json')['status']=='Completed':return read(folder/'result.json')
         return train(source,folder,algorithm,steps,seed,config=config(),resume=(folder/'resume.pt').exists())
     return task(f'train_{protocol}_fold{fold}_{algorithm}_seed{seed}',{'stage':'train','protocol':protocol,'outer_fold':fold,'algorithm':algorithm,'seed':seed,
+           'budget_selection_sha256':sha256(budget_path(protocol,fold)),'budget_protocol':'per-outer-budget-v2.1',
            'steps':steps,'split_sha256':source.manifest['split_sha256'],'cache_sha256':source.manifest['cache_sha256'],
            'training_source_sha256':sha256(ROOT/'src/rl_agent/training/train.py'),
            'model_hashes':source.manifest['checkpoint_hashes'],'reward':{'correct':1,'incorrect':2,'abstention':.3,'cost_lambda':1},

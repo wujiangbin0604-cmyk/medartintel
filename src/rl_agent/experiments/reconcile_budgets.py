@@ -34,6 +34,16 @@ def main():
                         record.update(action='PreserveDevelopmentAndRetrain',archive=str(destination.relative_to(ROOT)))
                     else:
                         item['status']='Planned';record['action']='TrainOrResume'
+                    candidate=root/'pilot'/f'dqn_seed42_{steps}'
+                    if algorithm=='dqn' and seed==42 and not folder.exists() and (candidate/'result.json').exists():
+                        candidate_protocol=read(candidate/'protocol.json');candidate_result=read(candidate/'result.json')
+                        assert candidate_protocol['steps']==steps and candidate_result['status']=='Completed'
+                        assert candidate_protocol['cache_sha256']==read(root/'cache/manifest.json')['cache_sha256']
+                        assert candidate.resolve().is_relative_to(ROOT.resolve()) and folder.resolve().is_relative_to(ROOT.resolve())
+                        shutil.copytree(candidate,folder)
+                        item.update(status='Completed',steps=steps,result=candidate_result,result_path=str(folder.relative_to(ROOT)),
+                            cache_sha256=candidate_protocol['cache_sha256'])
+                        record['action']='ReuseOwnFoldSelectedPilot'
                     item['budget_selection_sha256']=sha256(budget_path(protocol,fold));item['budget_protocol']='per-outer-budget-v2.1'
                     write(taskfile,item);audit.append(record)
     write(ARTIFACTS/'patient_splits/budget_reconciliation_v2_1.json',{'status':'Completed','outer_results_viewed':False,'records':audit})

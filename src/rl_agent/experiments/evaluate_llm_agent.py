@@ -11,6 +11,20 @@ TASKS=[('single_beat','分析当前心拍。'),('compare','比较当前心拍的
        ('report','生成有证据引用的完整研究分析报告。'),('budget','在给定预算内完成分析，不能超额调用。'),('trace','列出每个数值结论对应的证据来源。')]
 
 
+def requirement_met(kind,task,previous):
+    if task.get('status')!='Completed':return False
+    report=task.get('report',{});evidence=report.get('evidence',{});summary=report.get('llm_summary',{})
+    predictors=set(evidence)&{'RUN_CNN','RUN_RF','RUN_LR','RUN_FUSION'}
+    if kind=='single_beat':return bool(predictors)
+    if kind in ('compare','conflict'):return len(predictors)>=2
+    if kind=='rr':return 'ANALYZE_RR' in evidence
+    if kind=='multi_turn':return bool(previous) and task.get('mode') in ('HYBRID_AGENT','LLM_AGENT') and bool(summary)
+    if kind=='report':return bool(summary.get('claims'))
+    if kind=='budget':return report.get('cost',float('inf'))<=.3+1e-8
+    if kind=='trace':return bool(summary.get('claims')) and summary.get('evidence_reference_accuracy')==1.
+    return False
+
+
 def main():
     source=source_for('nsvf',0);pool=indices_for(source,'outer_evaluation')
     # Predeclared class-cycling cases, not selection by observed policy success.
@@ -29,6 +43,7 @@ def main():
     with TestClient(app) as client:
         for method,mode,policy_id in methods:
             sid=client.post('/api/agent/sessions',json={'title':'Round two fixed task evaluation'}).json()['session_id']
+            previous=[]
             for j,(kind,message) in enumerate(TASKS):
                 index=cases[j%len(cases)];started=time.perf_counter()
                 response=client.post('/api/agent/tasks',json={'session_id':sid,'heartbeat_id':str(source.ids[index]),'policy_id':policy_id,
@@ -43,21 +58,32 @@ def main():
                 trajectory=client.get('/api/agent/tasks/'+task_id+'/trajectory').json()['trajectory']
                 report=task.get('report',{});llm=report.get('llm_summary',{})
                 rows.append({'method':method,'task':kind,'status':task['status'],'task_id':task_id,'heartbeat_id':str(source.ids[index]),
+                   'task_requirement_met':requirement_met(kind,task,previous),
                    'latency_ms':1000*(time.perf_counter()-started),'tool_calls':sum(s['action_id']<7 for s in trajectory),
                    'tool_successes':sum(s['action_id']<7 for s in trajectory),'cost':report.get('cost'),
                    'prediction':report.get('prediction'),'ground_truth':'NSVF'[source.label(index)],'accepted':report.get('status')=='accepted',
                    'evidence_reference_accuracy':llm.get('evidence_reference_accuracy'),'numeric_consistency':llm.get('numeric_consistency'),
                    'usage':llm.get('provider',{}).get('usage'),'error':task.get('error')})
+                previous.append(task_id)
                 write(ARTIFACTS/'llm/evaluation.json',{'status':'Running','rows':rows,'scope':'8 predefined tasks per method, class-cycling cases; task study, not cohort classification confirmation'})
                 print(method,kind,task['status'],flush=True)
-    summary=[]
+    usage=read(ARTIFACTS/'llm/usage.json');summary=[]
+    for row in rows:
+        calls=[c for c in usage['calls'] if c.get('task_id')==row.get('task_id') and row.get('task_id')]
+        row['api_calls']=len(calls)
+        row['prompt_tokens']=sum(c['usage'].get('prompt_tokens',0) for c in calls)
+        row['completion_tokens']=sum(c['usage'].get('completion_tokens',0) for c in calls)
+        row['peak_price_estimate_usd']=sum(c.get('peak_price_estimate_usd',0) for c in calls)
     for method,_,_ in methods:
         r=[v for v in rows if v['method']==method]
         summary.append({'method':method,'tasks':len(r),'completion_rate':sum(v['status']=='Completed' for v in r)/len(r),
+                        'task_requirement_success_rate':sum(v.get('task_requirement_met',False) for v in r)/len(r),
                         'average_tool_calls':float(np.mean([v.get('tool_calls',0) for v in r])),
-                        'average_latency_ms':float(np.mean([v.get('latency_ms',0) for v in r]))})
+                        'average_latency_ms':float(np.mean([v.get('latency_ms',0) for v in r])),
+                        'prompt_tokens':sum(v['prompt_tokens'] for v in r),'completion_tokens':sum(v['completion_tokens'] for v in r),
+                        'peak_price_estimate_usd':sum(v['peak_price_estimate_usd'] for v in r)})
     write(ARTIFACTS/'llm/evaluation.json',{'status':'Completed','rows':rows,'summary':summary,'provider_usage':read(ARTIFACTS/'llm/usage.json'),
-          'scope':'Natural-language task completion is separate from full patient-independent classification evaluation.'})
+          'scope':'Workflow completion, predeclared tool/report requirements, structured numeric references and cohort classification are separate. Eight tasks per method are descriptive, not a clinical language-quality validation.'})
 
 
 if __name__=='__main__':main()

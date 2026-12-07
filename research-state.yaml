@@ -9,5 +9,5 @@ continuity: current chat with persistent manifest/status and research log; no re
 formal_results: training_in_progress
 llm_service: deepseek_real_api_smoke_completed
 base_caches: 10_completed
-training_steps_nsv: 50000
-training_steps_nsvf: 25000
+training_budget_protocol: per_outer_validation_v2_1
+budget_status: choosing_independently_per_outer_fold

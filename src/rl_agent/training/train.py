@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 import numpy as np
 import torch
-from ..common import ARTIFACTS, write, sha256
+from ..common import ROOT,ARTIFACTS, write, sha256
 from ..data.evidence_cache import EvidenceCache
 from ..data.patient_split import indices_for
 from ..envs.ecg_analysis_env import CachedECGAnalysisEnv
@@ -48,9 +48,11 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
                    dueling=algorithm == "dueling_double_dqn")
     online = QNetwork(**network)
     if cfg.get('initial_checkpoint'):
-        initial=torch.load(cfg['initial_checkpoint'],map_location='cpu',weights_only=True)
+        initial_path=Path(cfg['initial_checkpoint'])
+        if not initial_path.is_absolute():initial_path=ROOT/initial_path
+        initial=torch.load(initial_path,map_location='cpu',weights_only=True)
         if initial['network']!=network:raise ValueError('Policy transfer architecture mismatch')
-        if sha256(cfg['initial_checkpoint'])!=cfg['initial_checkpoint_sha256']:raise ValueError('Initial policy hash changed')
+        if sha256(initial_path)!=cfg['initial_checkpoint_sha256']:raise ValueError('Initial policy hash changed')
         online.load_state_dict(initial['state_dict'])
     target = copy.deepcopy(online).eval()
     optimizer = torch.optim.Adam(online.parameters(), lr=cfg["learning_rate"])
@@ -79,8 +81,10 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
         rng.bit_generator.state = json.loads(b["rng"])
         replay.rng.bit_generator.state = json.loads(b["replay_rng"])
         obs, info = env.reset(options={"index": b["env_index"]})
+        env.costs=tuple(b.get('env_costs',env.costs))
         for a in b["env_actions"]:
             obs, _, _, _, info = env.step(a)
+        obs,info=env._observation(),env._info()
         env.np_random.bit_generator.state = json.loads(b["env_rng"])
         episode_return = b["episode_return"]
         episode_returns = b["episode_returns"]
@@ -148,7 +152,7 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
             last_step = step
             if step % cfg.get('validation_interval',1000) == 0 or step == steps:
                 policy = NeuralPolicy(online, cfg["risk"], cfg["tau"])
-                evaluation_env={k:v for k,v in cfg.get('env_config',{}).items() if k not in ('sampling','class_reward_weights')}
+                evaluation_env={k:v for k,v in cfg.get('env_config',{}).items() if k not in ('sampling','class_reward_weights','cost_randomization')}
                 if cfg.get('validation_backend')=='batch':
                     from ..experiments.batch_evaluation import evaluate_batch
                     result,validation_rows=evaluate_batch(policy,source,validation,cfg['budget'],reward,env_config=evaluation_env)
@@ -186,6 +190,7 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
                     "torch_rng": torch.get_rng_state(), "env_index": env.index,
                     "env_actions": [r["action_id"] for r in env.trajectory],
                     "env_rng": json.dumps(env.np_random.bit_generator.state),
+                    "env_costs":env.costs,
                     "episode_return": episode_return, "episode_returns": episode_returns}, output / "resume.pt")
         save_policy(output / "last.pt", last_step)
         if not (output / "best.pt").exists():

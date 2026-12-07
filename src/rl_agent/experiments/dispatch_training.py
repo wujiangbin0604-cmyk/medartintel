@@ -22,7 +22,7 @@ def main():
     for algorithm in ALGORITHMS:
         for protocol in ('nsv','nsvf'):
             for fold in range(5):
-                    for seed in SEEDS:jobs.append((protocol,fold,algorithm,seed,selected[(protocol,fold)]))
+                for seed in SEEDS:jobs.append((protocol,fold,algorithm,seed,selected[(protocol,fold)]))
     with ProcessPoolExecutor(max_workers=a.workers) as pool:
         pending={pool.submit(run_train,*job):job for job in jobs}
         for future in as_completed(pending):

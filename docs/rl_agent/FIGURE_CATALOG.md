@@ -1,0 +1,51 @@
+# V7 第二轮科研图表目录
+
+PNG为300DPI；每张完成图均附SVG、CSV、JSON与原始来源哈希。
+
+- V2_Fig01：Class distribution — Completed
+- V2_Fig02：Patient class heatmap — Completed
+- V2_Fig03：F class sample flow — Completed
+- V2_Fig04：Outer patient partitions — Completed
+- V2_Fig05：Outer class support — Completed
+- V2_Fig06：DQN seed reward — Planned
+- V2_Fig07：Double DQN seed reward — Planned
+- V2_Fig08：QR-DQN seed reward — Planned
+- V2_Fig09：Q loss — Planned
+- V2_Fig10：Exploration epsilon — Planned
+- V2_Fig11：Tool calls during training — Planned
+- V2_Fig12：Coverage during training — Planned
+- V2_Fig13：Risk during training — Planned
+- V2_Fig14：Training-stage action distribution — Planned
+- V2_Fig15：Macro-F1 comparison — Planned
+- V2_Fig16：Balanced accuracy — Planned
+- V2_Fig17：Class recall — Planned
+- V2_Fig18：F recall — Planned
+- V2_Fig19：F coverage — Planned
+- V2_Fig20：Risk coverage — Planned
+- V2_Fig21：AURC — Planned
+- V2_Fig22：Performance cost Pareto — Planned
+- V2_Fig23：Patient performance — Planned
+- V2_Fig24：Tool frequency — Planned
+- V2_Fig25：Ablation heatmap — Planned
+- V2_Fig26：Error penalty sensitivity — Planned
+- V2_Fig27：Abstention cost sensitivity — Planned
+- V2_Fig28：Tool cost sensitivity — Planned
+- V2_Fig29：Classification abstention tradeoff — Planned
+- V2_Fig30：QR risk parameters — Planned
+- V2_Fig31：Tool transitions — Planned
+- V2_Fig32：Class conditioned transitions — Planned
+- V2_Fig33：Decision path Sankey — Planned
+- V2_Fig34：Seed action agreement — Planned
+- V2_Fig35：CKA similarity — Planned
+- V2_Fig36：Hidden representation PCA — Planned
+- V2_Fig37：Linear probes — Planned
+- V2_Fig38：Concept intervention — Planned
+- V2_Fig39：Random direction controls — Planned
+- V2_Fig40：Intervention dose response — Planned
+- V2_Fig41：External classification — Planned
+- V2_Fig42：Zero shot transfer — Planned
+- V2_Fig43：Few shot learning — Planned
+- V2_Fig44：Scratch reference — Planned
+- V2_Fig45：Noise robustness — Planned
+- V2_Fig46：Tool cost shift — Planned
+- V2_Fig47：Patient generalization — Planned

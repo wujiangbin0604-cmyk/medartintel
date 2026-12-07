@@ -17,7 +17,7 @@ class CachedECGAnalysisEnv(gym.Env):
 
     def __init__(self, source=None, indices=None, budget=.5, reward=None, training=True,
                  patient_balanced=False, costs=None, disabled=(), sampling=None,
-                 hide_features=(), class_reward_weights=None):
+                 hide_features=(), class_reward_weights=None,observation_uncalibrated=False,cost_randomization=None):
         if source is None:
             from ..data.evidence_cache import EvidenceCache
             source = EvidenceCache.load()
@@ -36,9 +36,17 @@ class CachedECGAnalysisEnv(gym.Env):
             raise ValueError('Label-based sampling is training-only')
         self.hide_features = np.asarray(hide_features,dtype=int)
         self.class_reward_weights = class_reward_weights
+        self.observation_uncalibrated=observation_uncalibrated
+        if observation_uncalibrated and not hasattr(source,'raw_arrays'):
+            with np.load(source.folder/'uncalibrated.npz',allow_pickle=False) as z:
+                source.raw_arrays={k:z[k].copy() for k in z.files}
         self.costs = tuple(costs or COSTS)
         if len(self.costs) != 9 or any(not np.isfinite(c) or c < 0 for c in self.costs):
             raise ValueError("Nine finite nonnegative costs required")
+        self.base_costs=self.costs;self.cost_randomization=cost_randomization
+        if cost_randomization is not None:
+            if not training or len(cost_randomization)!=2 or not 0<cost_randomization[0]<=cost_randomization[1]:
+                raise ValueError('Positive cost-randomization interval is training-only')
         self.disabled = set(disabled)
         self.action_space = spaces.Discrete(9)
         self.observation_space = spaces.Box(-np.inf, np.inf, (OBSERVATION_DIM,), np.float32)
@@ -46,10 +54,15 @@ class CachedECGAnalysisEnv(gym.Env):
         self.groups = {g: self.indices[np.asarray(source.groups)[self.indices] == g]
                        for g in np.unique(np.asarray(source.groups)[self.indices])}
         self.class_pools = {}
+        self.patient_class_pools = {}
         if self.sampling in ('class','patient_class'):
             for i in self.indices:
                 self.class_pools.setdefault(source.label(i),[]).append(i)
             self.class_pools = {k:np.asarray(v) for k,v in self.class_pools.items()}
+            if self.sampling=='patient_class':
+                for label,pool in self.class_pools.items():
+                    self.patient_class_pools[label]={g:pool[np.asarray(source.groups)[pool]==g]
+                                                    for g in np.unique(np.asarray(source.groups)[pool])}
 
     def action_masks(self):
         m = np.zeros(9, dtype=bool)
@@ -64,7 +77,10 @@ class CachedECGAnalysisEnv(gym.Env):
         return m
 
     def _observation(self):
-        obs=observation(self.evidence, self.remaining, self.initial_budget, self.steps, self.cost, self.costs)
+        evidence=self.evidence
+        if self.observation_uncalibrated:
+            evidence={a:self.source.raw_arrays[f'tool_{a}'][self.index] if a in (0,1,2,4) else v for a,v in evidence.items()}
+        obs=observation(evidence, self.remaining, self.initial_budget, self.steps, self.cost, self.costs)
         obs[self.hide_features]=0.
         return obs
 
@@ -84,13 +100,16 @@ class CachedECGAnalysisEnv(gym.Env):
             label=int(self.np_random.choice(sorted(self.class_pools)))
             pool=self.class_pools[label]
             if self.sampling=='patient_class':
-                group=self.np_random.choice(np.unique(np.asarray(self.source.groups)[pool]))
-                pool=pool[np.asarray(self.source.groups)[pool]==group]
+                group=self.np_random.choice(list(self.patient_class_pools[label]))
+                pool=self.patient_class_pools[label][group]
             fixed=self.np_random.choice(pool)
         if fixed is None and self.sampling=='patient':
             g = self.np_random.choice(list(self.groups))
             fixed = self.np_random.choice(self.groups[g])
         self.index = int(fixed if fixed is not None else self.np_random.choice(self.indices))
+        if self.cost_randomization is not None:
+            multiplier=self.np_random.uniform(*self.cost_randomization,size=7)
+            self.costs=tuple(map(float,np.asarray(self.base_costs[:7])*multiplier))+(0.,0.)
         self.evidence, self.trajectory = {}, []
         self.steps, self.cost = 0, 0.
         self.remaining, self.done, self.reason = self.initial_budget, False, None

@@ -42,10 +42,11 @@ class ActionSchema(BaseModel):
 class LLMProvider:
     _lock=threading.RLock()
 
-    def __init__(self):
+    def __init__(self,task_id=None):
         load_environment()
         self.base=os.getenv('ECG_LLM_BASE_URL','http://127.0.0.1:11434/v1').rstrip('/')
         self.model=os.getenv('ECG_LLM_MODEL','');self.key=os.getenv('ECG_LLM_API_KEY','');self.last_metadata={}
+        self.task_id=task_id
 
     def complete(self,system,payload,schema=None,context=None):
         if not self.model:raise RuntimeError('Configure ECG_LLM_MODEL and ECG_LLM_BASE_URL')
@@ -72,7 +73,7 @@ class LLMProvider:
         finally:
             metadata={'requested_model':self.model,'served_model':body.get('model'),'latency_ms':1000*(time.perf_counter()-started),
                       'status':status,'usage':body.get('usage',{}),'request_sha256':hashlib.sha256(json.dumps(request,sort_keys=True).encode()).hexdigest(),
-                      'timestamp':datetime.now(timezone.utc).isoformat(),'cost_usd':None}
+                      'timestamp':datetime.now(timezone.utc).isoformat(),'cost_usd':None,'task_id':self.task_id}
             if 'api.deepseek.com' in self.base and self.model=='deepseek-v4-pro':
                 tokens=metadata['usage'];hit=int(tokens.get('prompt_cache_hit_tokens',0));prompt=int(tokens.get('prompt_tokens',0))
                 metadata['peak_price_estimate_usd']=(hit*.044+max(0,prompt-hit)*1.32+int(tokens.get('completion_tokens',0))*3.96)/1e6
@@ -93,11 +94,13 @@ class LLMProvider:
         for claim in result['claims']:
             if claim['evidence_id'] not in facts or abs(claim['value']-facts[claim['evidence_id']])>1e-4:raise ValueError('LLM evidence citation or numeric mismatch')
         if facts and not result['claims']:raise ValueError('Report must cite an actual numeric fact')
-        return {**result,'evidence_reference_accuracy':1.0,'numeric_consistency':1.0,'provider':self.last_metadata}
+        return {**result,'evidence_reference_accuracy':1.0,'numeric_consistency':1.0,
+            'verification_scope':'Exact evidence IDs and values in structured claims; free-text clinical interpretation is not independently adjudicated.',
+            'provider':self.last_metadata}
 
 
 class LLMPolicy:
-    def __init__(self,task='Analyze this ECG beat'):self.provider=LLMProvider();self.task=task
+    def __init__(self,task='Analyze this ECG beat',task_id=None):self.provider=LLMProvider(task_id);self.task=task
     def select(self,obs,mask,info):
         from ..envs.action_registry import NAMES
         allowed=[NAMES[i] for i,m in enumerate(mask) if m]

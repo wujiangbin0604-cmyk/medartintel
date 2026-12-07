@@ -110,10 +110,11 @@ def create_agent_router(service):
             if folder and str(c.groups[i]) in c.manifest['protocol']['partitions']['policy_train']:
                 lineage=read(__import__('pathlib').Path(folder)/'lineage.json')
                 bundle='inner'+str(next(v['inner_fold'] for v in lineage if v['role']=='policy_train_oof' and str(c.groups[i]) in v['prediction_patients']))
+            task['cache_folder']=folder;task['base_bundle']=bundle
             source=LazyLiveSource(tools(folder,bundle),signal['filtered_amplitude_mv'],
                  lambda:rhythm_at(positions,sample,context.record.fs)[:2],bool(np.searchsorted(positions,sample)>=1),str(c.groups[i]),request.heartbeat_id)
             env=LiveECGAnalysisEnv(source,budget=request.budget,training=False)
-            policy=LLMPolicy(request.message) if request.mode=="LLM_AGENT" else load_policy("rule" if request.mode=="RULE_AGENT" else request.policy_id)
+            policy=LLMPolicy(request.message,task['task_id']) if request.mode=="LLM_AGENT" else load_policy("rule" if request.mode=="RULE_AGENT" else request.policy_id)
             conversation=[]
             if request.session_id:
                 with lock:
@@ -122,7 +123,7 @@ def create_agent_router(service):
                         if previous_id==task['task_id'] or previous.get('status')!='Completed':continue
                         conversation.extend([{'role':'user','content':previous['message']},
                                              {'role':'assistant','content':json.dumps(previous.get('report',{}),ensure_ascii=False)}])
-            provider=LLMProvider() if request.mode in ('HYBRID_AGENT','LLM_AGENT') else None
+            provider=LLMProvider(task['task_id']) if request.mode in ('HYBRID_AGENT','LLM_AGENT') else None
             if request.mode=="HYBRID_AGENT":
                 task["parsed_task"]=provider.parse(request.message,conversation)
                 task['llm_task_metadata']=provider.last_metadata
@@ -166,8 +167,9 @@ def create_agent_router(service):
             task['report']['calibration']='independent patient temperature calibration' if folder else 'legacy uncalibrated'
             if request.mode in ('HYBRID_AGENT','LLM_AGENT'):
                 task["report"]["llm_summary"]=provider.report(info['evidence'],conversation)
-            emit(task,"report_generated",step=env.steps,report=task["report"])
+            task['end_to_end_ms']=1000*(time.perf_counter()-task_started)
             task['status']='Completed'
+            emit(task,"report_generated",step=env.steps,report=task["report"])
         except Exception as exc:
             task.update(status="Failed",error=f"{type(exc).__name__}: {exc}")
             emit(task,"failed",error=task["error"])
@@ -230,6 +232,37 @@ def create_agent_router(service):
 
     @router.get("/api/agent/tasks/{task_id}/report")
     def report(task_id:str): return get_task(task_id).get("report",{"status":"Pending"})
+
+    @router.post('/api/agent/tasks/{task_id}/attribution')
+    def attribution(task_id:str,action:Literal['RUN_CNN','RUN_FUSION']='RUN_CNN'):
+        import torch
+        from pathlib import Path
+        from research_extensions.rhythm_fusion.src.data import transform
+        from research_extensions.rhythm_fusion.src.models import forward
+        t=get_task(task_id);evidence=t.get('result',{}).get('evidence',{})
+        if action not in evidence:raise HTTPException(409,'Acquire this neural evidence before explaining it')
+        a=0 if action=='RUN_CNN' else 4
+        # Separate model instance keeps autograd work independent of live inference workers.
+        folder=t.get('cache_folder')
+        if folder:
+            from src.rl_agent.data.nested_tools import NestedTools
+            adapter=NestedTools(Path(folder).parent,t.get('base_bundle','final'))
+            net,name=adapter.neural[a];scaler=adapter.scaler
+        else:
+            adapter=ModelTools();net,bundle,name=adapter.neural[a];scaler=bundle['scaler']
+        rr=np.asarray(evidence.get('ANALYZE_RR',[np.nan]*7),np.float32);mask=np.isfinite(rr).astype(np.float32)
+        x,r=transform(np.asarray(t['waveform']['filtered_amplitude_mv'],np.float32).reshape(1,1,253),rr[None],mask[None],scaler)
+        x=torch.from_numpy(x);r=torch.from_numpy(r);target=int(np.argmax(evidence[action]));grads=[]
+        for alpha in np.linspace(0,1,33):
+            point=(x*float(alpha)).requires_grad_(True);value=forward(net,name,point,r)[0,target]
+            grads.append(torch.autograd.grad(value,point)[0].detach())
+        gradient=(torch.stack(grads)[1:]+torch.stack(grads)[:-1]).mean(0)/2
+        ig=(x*gradient).numpy().reshape(-1)
+        with torch.no_grad():difference=float(forward(net,name,x,r)[0,target]-forward(net,name,torch.zeros_like(x),r)[0,target])
+        result={'action':action,'target_class':'NSVF'[target],'integrated_gradients':ig.astype(float).tolist(),
+            'completeness_residual':difference-float(ig.sum()),'steps':32,
+            'scope':'post-task explanation of acquired neural logit; standardized-zero waveform baseline; RR fixed; not additional MDP evidence or causal proof'}
+        write(ARTIFACTS/'tasks'/task_id/f'ig_{action}.json',result);return result
 
     @router.post("/api/agent/tasks/{task_id}/cancel")
     def cancel(task_id:str):

@@ -1,8 +1,11 @@
 """Natural full-outer evaluation after validation-selected checkpoints are frozen."""
 import argparse
+from datetime import datetime,timezone
+import platform
+import torch
 import numpy as np
 from scipy.stats import beta
-from ..common import ARTIFACTS,read,write,sha256
+from ..common import ROOT,ARTIFACTS,read,write,sha256
 from ..data.patient_split import indices_for
 from ..policies.dqn import NeuralPolicy
 from ..training.evaluation import metrics
@@ -47,7 +50,11 @@ def operating_points(calibration,outer,classes,reward=None):
 
 
 def evaluate_method(source,policy,folder,protocol,fold,name,seed,env_config=None,reward=None):
-    if (folder/'metrics.json').exists():return read(folder/'metrics.json')
+    if (folder/'metrics.json').exists():
+        saved=read(folder/'metrics.json')
+        if saved['cache_sha256']!=source.manifest['cache_sha256'] or saved.get('env_config',{})!=(env_config or {}):raise ValueError('Evaluation provenance changed')
+        return saved
+    started=datetime.now(timezone.utc).isoformat()
     outer=indices_for(source,'outer_evaluation');cal=indices_for(source,'calibration')
     native,rows=evaluate_batch(policy,source,outer,env_config=env_config,reward=reward)
     forced,forced_rows=evaluate_batch(policy,source,outer,force_classification=True,env_config=env_config,reward=reward)
@@ -67,6 +74,10 @@ def evaluate_method(source,policy,folder,protocol,fold,name,seed,env_config=None
         'latency':native['average_latency_ms'],'native':native,'forced':forced,'operating_points':points,
         'cache_sha256':source.manifest['cache_sha256'],'split_sha256':source.manifest['split_sha256'],
         'model_hashes':source.manifest['checkpoint_hashes'],
+        'policy_checkpoint_sha256':getattr(policy,'checkpoint_sha256',None),
+        'policy_risk':getattr(policy,'risk',None),'policy_tau':getattr(policy,'tau',None),
+        'started':started,'ended':datetime.now(timezone.utc).isoformat(),'python':platform.python_version(),'torch':str(torch.__version__),
+        'evaluation_source_sha256':sha256(ROOT/'src/rl_agent/experiments/batch_evaluation.py'),
         'confidence_protocol':'forced complete cohort max acquired-ensemble probability; stable descending order; AURC mean cumulative error',
         'env_config':env_config or {},'reward':vars(reward) if reward else None}
     write(folder/'predictions.json',rows);write(folder/'forced_predictions.json',forced_rows);write(folder/'metrics.json',value)
@@ -97,6 +108,13 @@ def main():
                 method=name.split('_seed')[0]
                 result=evaluate_method(source,policy,root/'evaluation'/name,protocol,fold,method,seed)
                 print(protocol,fold,name,result['macro_f1'],result['coverage'],flush=True)
+            from .counterfactual import oracle_batch_rows
+            oracle_path=root/'evaluation/R02_FullInformationOracle/predictions.json'
+            if not oracle_path.exists():
+                rows=oracle_batch_rows(source,indices_for(source,'outer_evaluation'));write(oracle_path,rows)
+                write(oracle_path.parent/'summary.json',{'status':'Completed','scope':'label-aware complete case information, evaluation-only upper reference',
+                    'mean_reward':float(np.mean([r['oracle_return'] for r in rows])),'patients':len(set(r['patient_group'] for r in rows)),
+                    'samples':len(rows),'cache_sha256':source.manifest['cache_sha256']})
     from .aggregate_results import main as aggregate
     aggregate();update_status()
 
