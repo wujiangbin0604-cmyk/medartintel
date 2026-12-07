@@ -36,7 +36,8 @@ def fit_baselines(source,folder):
 
 
 def methods(source,folder):
-    greedy,supervised=fit_baselines(source,folder)
+    from .full_baselines import fit_full
+    greedy,supervised,expected=fit_full(source,folder)
     choices=[('B01_LR',FixedPolicy((2,))),('B02_RF',FixedPolicy((1,))),('B03_CNN',FixedPolicy((0,))),
              ('B04_Fusion',FixedPolicy((3,4))),('B05_Ensemble',FixedPolicy((0,1,2,3,4))),
              ('B06_AllTools',FixedPolicy((0,1,2,3,4,5,6))),('B07_Random',RandomPolicy(42))]
@@ -47,9 +48,4 @@ def methods(source,folder):
         candidates.append({'threshold':threshold,'validation_utility':result['average_reward']})
     best=max(candidates,key=lambda r:r['validation_utility'])
     write(folder/'rule_selection.json',{'selection':'maximum natural validation utility','candidates':candidates,'selected':best})
-    path=folder/'expected_dp.joblib'
-    if not path.exists():
-        pool=indices_for(source,'policy_train');selected=np.random.default_rng(42).choice(pool,min(500,len(pool)),replace=False)
-        joblib.dump(fit_expected(source,selected),path)
-    expected=FittedPolicy(joblib.load(path))
     return choices+[('B08_Rule',RulePolicy(best['threshold'])),('B09_Greedy',greedy),('B10_Supervised',supervised),('R01_ExpectedDP',expected)]

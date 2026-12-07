@@ -44,14 +44,18 @@ def main():
         average=subset.groupby(['method','patient']).average_reward.mean().unstack('method')
         if 'B04_Fusion' not in average:continue
         for method in average.columns:
-            valid=average[[method,'B04_Fusion']].dropna() if method!='B04_Fusion' else None
-            if valid is not None and len(valid)>0:
-                comparisons.append({'protocol':protocol,'method':method,'reference':'B04_Fusion',
-                                     'estimand':'equal-patient task utility, seeds averaged within patient',**paired_stats(valid[method],valid['B04_Fusion'])})
+            references=['B04_Fusion']
+            if method.startswith('M_'):references+=['B03_CNN','B08_Rule','B09_Greedy','B10_Supervised']
+            for reference in references:
+                if reference not in average or method==reference:continue
+                valid=average[[method,reference]].dropna()
+                if len(valid)>0:
+                    comparisons.append({'protocol':protocol,'method':method,'reference':reference,
+                        'estimand':'equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty',**paired_stats(valid[method],valid[reference])})
     if comparisons:
         corrected=holm([r['wilcoxon_p'] for r in comparisons])
         for row,value in zip(comparisons,corrected):row['holm_adjusted_p']=value
-    write(folder/'patient_statistics.json',{'status':'Completed','comparisons':comparisons,'family':'all protocol/method utility comparisons vs B04'})
+    write(folder/'patient_statistics.json',{'status':'Completed','comparisons':comparisons,'family':'all prespecified protocol/method comparisons: all vs B04, RL additionally vs CNN, rule, greedy and supervised; joint Holm correction'})
     variability={}
     for (protocol,method),group in table.groupby(['protocol','method']):
         seed_means=group.groupby('seed').mean_reward.mean();fold_means=group.groupby('outer_fold').mean_reward.mean()

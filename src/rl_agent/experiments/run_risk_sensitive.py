@@ -5,7 +5,7 @@ from ..common import ARTIFACTS,ROOT,read,write,sha256
 from ..training.train import train
 from ..policies.dqn import NeuralPolicy
 from .run_nested_cv import source_for,config,task,selected_steps,SEEDS
-from .evaluate_nested import evaluate_method
+from .evaluate_nested import evaluate_method,read_predictions
 
 
 def run(protocol,fold,seed,quantiles=50,risk='cvar',tau=.2):
@@ -40,7 +40,7 @@ def evaluate(protocol):
                     policy=NeuralPolicy.load(checkpoint);policy.risk=risk;policy.tau=tau
                     folder=ARTIFACTS/'risk_sensitive_v2'/protocol/f'fold{fold}'/f'inference_{risk}_tau{tau}_seed{seed}'
                     m=evaluate_method(source,policy,folder/'evaluation',protocol,fold,f'Inference_{risk}_{tau}',seed)
-                    rows=read(folder/'evaluation/predictions.json');returns=np.array([r['reward'] for r in rows])
+                    rows=read_predictions(folder/'evaluation');returns=np.array([r['reward'] for r in rows])
                     summary.append({'protocol':protocol,'fold':fold,'seed':seed,'risk':risk,'tau':tau,'scope':'inference_only',
                         'lower_tail_return_10pct':float(np.sort(returns)[:max(1,int(np.ceil(.1*len(returns))))].mean()),
                         'mean_reward':m['mean_reward'],'coverage':m['coverage'],'risk_error':m['selective_risk']})

@@ -11,6 +11,7 @@ from ..envs.action_registry import COSTS
 from .external_protocol import build as protocol_for
 from .run_external_transfer import load_data,frozen_predict,source_checkpoint
 from .batch_evaluation import evaluate_batch
+from .evaluate_nested import save_predictions
 
 
 SCENARIOS={'clean':[0.],'gaussian':[.01,.05,.1],'baseline_wander':[.05,.1,.2],
@@ -65,7 +66,7 @@ def run(protocol):
             rows=[]
             for name,policy in policies:
                 m,predictions=evaluate_batch(policy,source,ids);forced,_=evaluate_batch(policy,source,ids,force_classification=True)
-                write(folder/(name+'_predictions.json'),predictions)
+                save_predictions(folder/(name+'_predictions.json'),predictions)
                 row={'protocol':protocol,'perturbation':kind,'strength':strength,'method':name,
                     'samples':len(ids),'patients':len(set(source.groups)),'F_support':int(np.sum(source.arrays['label']==3)),
                     'macro_f1':m['macro_f1'],'forced_macro_f1':forced['macro_f1'],'coverage':m['coverage'],

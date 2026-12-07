@@ -5,6 +5,7 @@ from ..common import ROOT,ARTIFACTS,read,write,sha256
 from ..data.patient_split import indices_for
 from ..envs.action_registry import NAMES,COSTS
 from .run_nested_cv import source_for
+from .evaluate_nested import read_predictions
 
 
 def recompute(rows,k):
@@ -47,7 +48,7 @@ def verify(path):
     lookup={str(source.ids[i]):int(i) for i in outer};costs=value.get('env_config',{}).get('costs',COSTS)
     reward=value.get('reward') or {'correct':1.,'incorrect':2.,'abstention':.3,'cost_lambda':1.}
     for filename,key in (('predictions.json','native'),('forced_predictions.json','forced')):
-        rows=read(path.parent/filename);assert len(rows)==len(expected) and {r['heartbeat_id'] for r in rows}==expected
+        rows=read_predictions(path.parent,filename);assert len(rows)==len(expected) and {r['heartbeat_id'] for r in rows}==expected
         for row in rows:
             index=lookup[row['heartbeat_id']];assert row['label']==source.label(index) and row['patient_group']==str(source.groups[index])
             executed=[]

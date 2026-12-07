@@ -20,12 +20,14 @@ class TaskSchema(BaseModel):
     model_config=ConfigDict(extra='forbid')
     task_summary:str=Field(max_length=400)
     intent:Literal['analyze','compare','quality','report']
+    requested_tools:list[Literal['RUN_CNN','RUN_RF','RUN_LR','ANALYZE_RR','RUN_FUSION','CHECK_QUALITY','ANALYZE_MORPHOLOGY']]=Field(default_factory=list,max_length=7)
+    requested_budget:float|None=Field(default=None,gt=0,le=2,allow_inf_nan=False)
 
 
 class ClaimSchema(BaseModel):
     model_config=ConfigDict(extra='forbid')
     evidence_id:str
-    value:float
+    value:float=Field(allow_inf_nan=False)
 
 
 class ReportSchema(BaseModel):
@@ -86,15 +88,23 @@ class LLMProvider:
                 write(usage_path,usage)
 
     def parse(self,task,context=None):
-        return self.complete('Parse the ECG task without inferring a diagnosis. Example JSON: {"task_summary":"analyze this beat","intent":"analyze"}.',{'task':task},TaskSchema,context)
+        return self.complete('Parse the ECG task without inferring a diagnosis. requested_budget is null unless the task explicitly states a numeric tool budget. requested_tools contains only requested evidence types. Example JSON: {"task_summary":"analyze this beat","intent":"analyze","requested_tools":[],"requested_budget":null}.',{'task':task},TaskSchema,context)
 
-    def report(self,evidence,context=None):
-        facts={f'{a}[{i}]':float(v) for a,values in evidence.items() for i,v in enumerate(values) if v is not None}
-        result=self.complete('Summarize only supplied ECG evidence. Cite numeric facts using exact evidence_id and value pairs in claims. Do not add clinical diagnoses. Example JSON: {"summary":"Evidence acquired.","claims":[]}.',{'facts':facts},ReportSchema,context)
+    def report(self,evidence,context=None,task=None,scope=None,classes=None):
+        classes=classes or list('NSVF');predictors={'RUN_CNN','RUN_RF','RUN_LR','RUN_FUSION'}
+        facts={f'{a}[{i}]':float(v) for a,values in evidence.items() for i,v in enumerate(values)
+            if v is not None and (a not in predictors or i<len(classes))}
+        for key in ('budget','cost'):
+            if scope and key in scope:facts['TASK_'+key.upper()]=float(scope[key])
+        schemas={a:classes for a in predictors}
+        schemas.update(ANALYZE_RR=['current_rr_s','previous_rr_s','current_over_previous','current_over_history_median','history_median_s','history_mad_s','relative_change'],
+            CHECK_QUALITY=['diff_std_mv','flat_fraction','above_5mv_fraction','variance_mv2'],ANALYZE_MORPHOLOGY=['peak_to_peak_mv','rms_mv','maximum_mv','minimum_mv'])
+        result=self.complete('Answer the task using only supplied evidence and execution scope. Cite numeric facts using exact evidence_id and value pairs in claims. Explain abstention and unmet goals honestly. Do not add clinical diagnoses. Example JSON: {"summary":"Evidence acquired.","claims":[]}.',
+            {'task':task,'facts':facts,'tool_schemas':schemas,'scope':scope},ReportSchema,context)
         for claim in result['claims']:
             if claim['evidence_id'] not in facts or abs(claim['value']-facts[claim['evidence_id']])>1e-4:raise ValueError('LLM evidence citation or numeric mismatch')
         if facts and not result['claims']:raise ValueError('Report must cite an actual numeric fact')
-        return {**result,'evidence_reference_accuracy':1.0,'numeric_consistency':1.0,
+        return {**result,'evidence_reference_accuracy':1.0 if result['claims'] else None,'numeric_consistency':1.0 if result['claims'] else None,
             'verification_scope':'Exact evidence IDs and values in structured claims; free-text clinical interpretation is not independently adjudicated.',
             'provider':self.last_metadata}
 

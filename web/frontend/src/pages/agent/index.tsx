@@ -20,8 +20,9 @@ export default function Agent() {
   const [cursor,setCursor] = useState(0), [playing,setPlaying] = useState(false), [speed,setSpeed] = useState(1);
   const [busy,setBusy] = useState(false), [history,setHistory] = useState<any[]>([]), [comparisons,setComparisons] = useState<any[]>([]);
   const [protocol,setProtocol]=useState('legacy'),[fold,setFold]=useState(0),[mode,setMode]=useState('RL_AGENT');
-  const [ig,setIg]=useState<any>(),[tau,setTau]=useState(.2),[comparisonStep,setComparisonStep]=useState(0),[comparisonPlaying,setComparisonPlaying]=useState(false);
+  const [ig,setIg]=useState<any>(),[tau,setTau]=useState(.2);
   const stream = useRef<EventSource>(), session = useRef<string>(), alive = useRef(true);
+  const activeTask=useRef<string>(),generation=useRef(0);
   useEffect(() => {
     alive.current=true;
     Promise.all([request<any>(`/api/agent/samples?protocol=${protocol}&outer_fold=${fold}`),request<any>('/api/rl/policies'),post<any>('/api/agent/sessions',{})])
@@ -29,25 +30,30 @@ export default function Agent() {
       .catch(e => setError(e.message));
     return () => { alive.current=false;stream.current?.close(); };
   },[protocol,fold]);
-  useEffect(()=>{if(!comparisonPlaying)return;const timer=window.setInterval(()=>setComparisonStep(i=>{const maximum=Math.max(0,...comparisons.map(c=>(c.trajectory?.length||1)-1));if(i>=maximum){setComparisonPlaying(false);return i;}return i+1;}),1000/speed);return()=>clearInterval(timer);},[comparisonPlaying,comparisons,speed]);
   const availablePolicies=policies.filter(p=>p.version==='nested_v2'?p.protocol===protocol&&p.outer_fold===fold:protocol==='legacy'||['rule','cnn_only','fixed_fusion','random'].includes(p.policy_id));
   useEffect(() => {
     if (!playing) return;
     const timer=window.setInterval(() => setCursor(i => { if(i>=steps.length-1){setPlaying(false);return i;}return i+1; }),1000/speed);
     return () => window.clearInterval(timer);
   },[playing,speed,steps.length]);
-  const load = async (id: string) => {
+  const load = async (id: string,activate=false) => {
+    if(activate){generation.current+=1;activeTask.current=id;stream.current?.close();setBusy(false);}
+    if(activeTask.current!==id)return;
     const [t,s] = await Promise.all([request<any>(`/api/agent/tasks/${id}`),request<any>(`/api/agent/tasks/${id}/trajectory`)]);
-    if (!alive.current) return;
-    setTask(t);setSteps(s.trajectory);setCursor(Math.max(0,s.trajectory.length-1));
+    if (!alive.current||activeTask.current!==id) return;
+    setTask(t);setSteps(s.trajectory);setIg(undefined);setCursor(Math.max(0,s.trajectory.length-1));
   };
   const run = async () => {
+    const version=++generation.current;activeTask.current=undefined;
     setBusy(true);setError('');setSteps([]);setEvents([]);setComparisons([]);setIg(undefined);stream.current?.close();
     try {
       const t=await post<any>('/api/agent/tasks',{session_id:session.current,heartbeat_id:beat,policy_id:policy,budget,message,mode,protocol,outer_fold:fold});
+      if(version!==generation.current)return;
+      activeTask.current=t.task_id;
       setTask(t);setHistory(h => [{...t,beat,policy},...h]);
       const es=new EventSource(`/api/agent/tasks/${t.task_id}/events`);stream.current=es;
       es.onmessage = async e => {
+        if(activeTask.current!==t.task_id)return;
         const event=JSON.parse(e.data);setEvents(v => [...v,event]);
         if(event.event_type==='state_updated') await load(t.task_id);
         if(['report_generated','failed','cancelled'].includes(event.event_type)){
@@ -55,13 +61,12 @@ export default function Agent() {
           if(event.error)setError(event.error);
         }
       };
-      es.onerror = () => {es.close();setBusy(false);load(t.task_id).catch(e=>setError(e.message));};
+      es.onerror = () => {es.close();if(activeTask.current!==t.task_id)return;setBusy(false);load(t.task_id).catch(e=>setError(e.message));};
     } catch(e){setError((e as Error).message);setBusy(false);}
   };
   const compare = async () => {
     setBusy(true);setError('');
     const selected=['rule',...['dqn','double_dqn','qr_dqn'].map(a=>(availablePolicies.find(p=>p.algorithm===a&&p.seed===42)||availablePolicies.find(p=>p.algorithm===a))?.policy_id)].filter(Boolean);
-    setComparisonStep(0);setComparisonPlaying(false);
     try {
       const result=await Promise.all(selected.map(async p => {
         const t=await post<any>('/api/agent/tasks',{heartbeat_id:beat,policy_id:p,budget,message:'同拍策略比较',protocol,outer_fold:fold});
@@ -80,7 +85,6 @@ export default function Agent() {
   const wave=task?.waveform;
   const q=row?.q_values;
   const explain=async()=>{try{setIg(await post<any>(`/api/agent/tasks/${task.task_id}/attribution`,{}));}catch(e){setError((e as Error).message);}};
-  const cvar=(z:number[])=>{const count=tau*z.length;return z.reduce((total,v,i)=>total+v*Math.max(0,Math.min(1,count-i)),0)/count;};
   return <main className="v7-agent">
     <header className="agent-top"><div><span className="agent-version">MedArtIntel V7</span><h1>智能心电 Agent</h1><p>让每一次工具调用，都有证据可循。</p></div><Space wrap><Tag color="purple">{policy}</Tag><Tag color={busy?'processing':'cyan'}>{busy?'正在获取证据':task?.status || '等待任务'}</Tag><Link to="/rl-lab">强化学习实验室</Link><Link to="/agent-lab">Agent Research Lab</Link></Space></header>
     {error?<Alert type="error" title={error} closable onClose={()=>setError('')} />:null}
@@ -90,7 +94,7 @@ export default function Agent() {
         <label>分析预算<InputNumber aria-label="分析预算" value={budget} min={.02} max={2} step={.05} onChange={v=>setBudget(v||.5)} /></label>
         <div className="agent-dialogue"><span>分析任务</span><Input.TextArea aria-label="自然语言任务" value={message} onChange={e=>setMessage(e.target.value)} rows={4} /><p>选择 LLM 或 Hybrid 模式时执行真实任务解析与证据报告。</p></div>
         <Space direction="vertical" className="agent-wide"><Button type="primary" size="large" block loading={busy} disabled={!beat} onClick={run}>开始分析</Button><Button block disabled={busy||!beat} onClick={compare}>同拍策略比较</Button>{busy&&task?.task_id?<Button block onClick={()=>post(`/api/agent/tasks/${task.task_id}/cancel`,{})}>取消分析</Button>:null}</Space>
-        <details><summary>任务历史（{history.length}）</summary>{history.map(h=><Button key={h.task_id} type="link" onClick={()=>load(h.task_id)}>{h.beat} / {h.policy}</Button>)}</details>
+        <details><summary>任务历史（{history.length}）</summary>{history.map(h=><Button key={h.task_id} type="link" onClick={()=>load(h.task_id,true)}>{h.beat} / {h.policy}</Button>)}</details>
       </aside>
       <section className="agent-canvas"><div className="agent-panel-heading"><div><h2>心电分析画布</h2><span>{wave?`记录 ${wave.record_id} · 定位样本 ${wave.annotation_sample} · 253 点`:'选择真实心拍并启动任务'}</span></div><Tag color="blue">离线滤波 / mV</Tag></div>
         <div className={`agent-wave ${busy?'is-running':''}`}><Chart label="Agent真实ECG波形" height={350} option={{animation:false,grid:{left:48,right:20,top:30,bottom:65},dataZoom:[{type:'inside'},{type:'slider',height:14,bottom:15}],xAxis:{type:'value',name:'s',splitLine:{lineStyle:{color:'#edf2f8'}}},yAxis:{type:'value',name:'mV',scale:true,splitLine:{lineStyle:{color:'#e4edf7'}}},series:[{type:'line',data:wave?.window_time_relative_seconds.map((x:number,i:number)=>[x,wave.filtered_amplitude_mv[i]])||[],showSymbol:false,lineStyle:{color:'#1672bf',width:2},markLine:{silent:true,symbol:'none',data:[{xAxis:0,label:{formatter:'目标心拍'}}]}}]}} /></div>

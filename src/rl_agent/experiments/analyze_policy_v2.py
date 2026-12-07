@@ -27,6 +27,7 @@ from .run_nested_cv import source_for,SEEDS,ALGORITHMS
 from .counterfactual import reachable
 from .batch_evaluation import evaluate_batch
 from .aggregate_results import paired_stats,holm
+from .evaluate_nested import read_predictions
 
 CONCEPTS=['current_error','RR_utility','additional_model_utility','evidence_sufficiency','model_conflict','continuation_advantage']
 SEQUENCES=[((),.5),((0,),.5),((0,1),.5),((0,3),.5),((3,4),.5),((0,1,2,3),.2),((0,2,3,4),.3)]
@@ -146,11 +147,12 @@ def probe(features,data,concept):
     result={'n_train':int(fit.sum()),'n_test':int(test.sum()),'train_patients':len(set(data['patient'][fit])),'test_patients':len(set(data['patient'][test]))}
     if concept<5:
         result.update(train_positive=int(y[fit].sum()),test_positive=int(y[test].sum()))
-        if len(set(y[fit]))<2 or len(set(y[test]))<2:return {**result,'status':'UnsupportedBinaryContrast'},None
+        if len(set(y[fit]))<2 or not test.any():return {**result,'status':'UnsupportedTrainingContrast'},None
         model=make_pipeline(StandardScaler(),LogisticRegression(solver='liblinear',class_weight='balanced',C=1.,max_iter=1000,random_state=42))
         model.fit(features[fit],y[fit]);pred=model.predict(features[test]);score=model.predict_proba(features[test])[:,1]
-        result.update(status='Completed',accuracy=float(accuracy_score(y[test],pred)),macro_f1=float(f1_score(y[test],pred,average='macro')),
-            auroc=float(roc_auc_score(y[test],score)),auprc=float(average_precision_score(y[test],score)))
+        supported=len(set(y[test]))==2
+        result.update(status='Completed' if supported else 'UnsupportedTestContrast',accuracy=float(accuracy_score(y[test],pred)),macro_f1=float(f1_score(y[test],pred,labels=[0,1],average='macro',zero_division=0)),
+            auroc=float(roc_auc_score(y[test],score)) if supported else None,auprc=float(average_precision_score(y[test],score)) if supported else None)
         validation=(data['role']==2)&np.isfinite(y)
         if len(set(y[validation]))==2:result['validation_auroc']=float(roc_auc_score(y[validation],model.predict_proba(features[validation])[:,1]))
     else:
@@ -164,7 +166,7 @@ def representation(protocol,fold):
     selected=policies(protocol,fold,folder,data);records=[];representations={};probe_models={}
     for name,policy in [('raw_observation',None)]+selected:
         values={'raw':data['X']} if policy is None else extract(policy,data['X'])
-        if name.startswith(('dqn_','double_dqn_','qr_dqn_')):representations[name]=values['h2']
+        if policy is not None:representations[name]=values['h2']
         if policy is not None:np.savez_compressed(folder/(name+'_representations.npz'),**values)
         for layer,features in values.items():
             if layer=='distribution' and not name.startswith('qr_dqn'):continue
@@ -196,6 +198,8 @@ def representation(protocol,fold):
         for first,second in ((a,b),(b,a)):
             if first not in probe_models:continue
             model=probe_models[first];x=representations[first];other=representations[second];y=data['targets'][:,1]
+            if len(set(y[test]))<2:
+                transfer.append({'probe_from':first,'representation_to':second,'concept':'RR_utility','status':'UnsupportedTestContrast'});continue
             scaler_b=StandardScaler().fit(other[fit]);scaler_a=model.named_steps['standardscaler'];reg=model.named_steps['logisticregression']
             rotation,_=orthogonal_procrustes(scaler_b.transform(other[fit]),scaler_a.transform(x[fit]))
             score=reg.predict_proba(scaler_b.transform(other[test])@rotation)[:,1]
@@ -214,7 +218,7 @@ def consistency(protocol,fold):
         if not name.startswith(tuple(ALGORITHMS)):continue
         with torch.inference_mode():q=policy.model(torch.from_numpy(data['X'])).mean(-1).numpy()
         values[name]=q
-        predictions=read(ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/evaluation'/f'M_{name}/predictions.json')
+        predictions=read_predictions(ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/evaluation'/f'M_{name}')
         outer=indices_for(source,'outer_evaluation')
         assert [r['heartbeat_id'] for r in predictions]==[str(source.ids[i]) for i in outer]
         encoded=[];matrix=np.zeros((9,9),int)
@@ -352,6 +356,11 @@ def interventions(protocol,fold):
                 'action_change_rate_common_states':float(np.mean(base_action!=new_action)),
                 'q_deltas':{NAMES[a]:float(delta[mask[:,a],a].mean()) if mask[:,a].any() else None for a in range(9)},
                 'nontarget_q_absolute_delta':float(np.mean(np.abs(delta[:,[0,1,2,5,6]]))),
+                'nontarget_q_absolute_delta_legal':float(np.mean(np.abs(delta[:,[0,1,2,5,6]])[mask[:,[0,1,2,5,6]]])),
+                'RR_acquisition':float(np.mean(['ANALYZE_RR' in r['path'] for r in predictions])),
+                'baseline_RR_acquisition':float(np.mean(['ANALYZE_RR' in r['path'] for r in base_rows])),
+                'Fusion_acquisition':float(np.mean(['RUN_FUSION' in r['path'] for r in predictions])),
+                'baseline_Fusion_acquisition':float(np.mean(['RUN_FUSION' in r['path'] for r in base_rows])),
                 'patient_paired_utility':stats,'checkpoint_sha256':sha256(checkpoint),'probe_sha256':sha256(probe_path),
                 'direction_fit_patients':sorted(set(data['patient'][fit])),'evaluated_patients':len(groups),'evaluated_beats':len(outer)}
             write(path,row);records.append(row)

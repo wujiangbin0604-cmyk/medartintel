@@ -21,6 +21,7 @@ from src.rl_agent.envs.action_registry import NAMES, COSTS
 from src.rl_agent.deployment.policy_registry import list_policies, load_policy
 from src.rl_agent.deployment.llm_provider import LLMProvider, LLMPolicy
 from research_extensions.rhythm_fusion.src.data import rhythm_at, event_positions
+from .task_scope import ScopedLiveECGAnalysisEnv
 
 
 class SessionRequest(BaseModel):
@@ -36,6 +37,7 @@ class TaskRequest(BaseModel):
     mode: Literal["RULE_AGENT","RL_AGENT","LLM_AGENT","HYBRID_AGENT"] = "RL_AGENT"
     protocol: Literal['legacy','nsv','nsvf']='legacy'
     outer_fold:int=Field(default=0,ge=0,le=4)
+    required_tools:list[Literal['RUN_CNN','RUN_RF','RUN_LR','ANALYZE_RR','RUN_FUSION','CHECK_QUALITY','ANALYZE_MORPHOLOGY']]|None=Field(default=None,max_length=7)
 
 
 class TrainRequest(BaseModel):
@@ -113,7 +115,6 @@ def create_agent_router(service):
             task['cache_folder']=folder;task['base_bundle']=bundle
             source=LazyLiveSource(tools(folder,bundle),signal['filtered_amplitude_mv'],
                  lambda:rhythm_at(positions,sample,context.record.fs)[:2],bool(np.searchsorted(positions,sample)>=1),str(c.groups[i]),request.heartbeat_id)
-            env=LiveECGAnalysisEnv(source,budget=request.budget,training=False)
             policy=LLMPolicy(request.message,task['task_id']) if request.mode=="LLM_AGENT" else load_policy("rule" if request.mode=="RULE_AGENT" else request.policy_id)
             conversation=[]
             if request.session_id:
@@ -121,12 +122,20 @@ def create_agent_router(service):
                     for previous_id in sessions[request.session_id]['task_ids'][-4:]:
                         previous=tasks.get(previous_id,{})
                         if previous_id==task['task_id'] or previous.get('status')!='Completed':continue
+                        previous_report=previous.get('report',{})
+                        compact={key:previous_report.get(key) for key in ('status','prediction','probabilities','tool_path','evidence')}
+                        compact['summary']=previous_report.get('llm_summary',{}).get('summary')
                         conversation.extend([{'role':'user','content':previous['message']},
-                                             {'role':'assistant','content':json.dumps(previous.get('report',{}),ensure_ascii=False)}])
+                                             {'role':'assistant','content':json.dumps(compact,ensure_ascii=False)}])
             provider=LLMProvider(task['task_id']) if request.mode in ('HYBRID_AGENT','LLM_AGENT') else None
             if request.mode=="HYBRID_AGENT":
                 task["parsed_task"]=provider.parse(request.message,conversation)
                 task['llm_task_metadata']=provider.last_metadata
+                emit(task,'task_parsed',parsed_task=task['parsed_task'])
+            parsed=task.get('parsed_task',{});required=request.required_tools if request.required_tools is not None else parsed.get('requested_tools',[])
+            # Explicit structured scope is authoritative; language can reduce the budget only.
+            actual_budget=min(request.budget,parsed.get('requested_budget') or request.budget)
+            env=ScopedLiveECGAnalysisEnv(source,budget=actual_budget,training=False,required_tools=required)
             task["waveform"]={k:signal[k] for k in ("record_id","annotation_sample","filtered_amplitude_mv","window_time_relative_seconds")}
             task["status"]="Running"
             obs,info=env.reset(seed=42)
@@ -160,13 +169,13 @@ def create_agent_router(service):
             task["report"]={"status":"accepted" if info["accepted"] else "abstained",
                    "prediction":"NSVF"[s["prediction"]] if s["prediction"] is not None else None,
                    "probabilities":s["probabilities"],"tool_path":[x["action"] for x in task["trajectory"]],
-                   "cost":env.cost,"budget":request.budget,"policy_id":task["policy_id"],
+                   "cost":env.cost,"budget":env.initial_budget,"policy_id":task["policy_id"],"analysis_scope":env.scope(),
                    "evidence":info["evidence"],"interpretation":"离线心拍研究分析；独立患者温度校准。" if folder else "离线心拍研究分析；概率未完成V7校准。",
                    "model_versions":c.manifest["checkpoint_hashes"]}
             task['report']['classes']=c.manifest.get('classes',list('NSVF'))
             task['report']['calibration']='independent patient temperature calibration' if folder else 'legacy uncalibrated'
             if request.mode in ('HYBRID_AGENT','LLM_AGENT'):
-                task["report"]["llm_summary"]=provider.report(info['evidence'],conversation)
+                task["report"]["llm_summary"]=provider.report(info['evidence'],conversation,task=request.message,scope=env.scope(),classes=task['report']['classes'])
             task['end_to_end_ms']=1000*(time.perf_counter()-task_started)
             task['status']='Completed'
             emit(task,"report_generated",step=env.steps,report=task["report"])

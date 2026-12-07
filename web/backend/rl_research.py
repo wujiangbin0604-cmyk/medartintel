@@ -3,6 +3,7 @@ import hashlib
 from pathlib import Path
 import pandas as pd
 from fastapi import APIRouter,HTTPException,Query
+from typing import Literal
 from fastapi.responses import FileResponse
 from src.rl_agent.common import ROOT,ARTIFACTS,read
 
@@ -13,7 +14,10 @@ def create_research_v2_router():
         paths=list(ARTIFACTS.glob('nested_v2/*/fold*/evaluation/*/metrics.json'))
         paths+=list(ARTIFACTS.glob('ablations_v2/*/fold*/*/evaluation/metrics.json'))
         paths+=list(ARTIFACTS.glob('reward_sensitivity_v2/*/fold*/*/evaluation/metrics.json'))
-        return {hashlib.sha256(str(p.relative_to(ROOT)).encode()).hexdigest()[:24]:p for p in paths}
+        paths+=list(ARTIFACTS.glob('reward_sensitivity_v2/*/fold*/confirmation/*/evaluation/metrics.json'))
+        paths+=list(ARTIFACTS.glob('risk_sensitive_v2/*/fold*/*/evaluation/metrics.json'))
+        paths+=list(ARTIFACTS.glob('external_v2/*/evaluation/*/metrics.json'))
+        return {hashlib.sha256(p.relative_to(ROOT).as_posix().encode()).hexdigest()[:24]:p for p in paths}
 
     @router.get('/status')
     def status():
@@ -45,7 +49,7 @@ def create_research_v2_router():
         return {'run':item,'history':history}
 
     @router.get('/results')
-    def results(protocol:str|None=None,outer_fold:int|None=Query(default=None,ge=0,le=4),seed:int|None=None,algorithm:str|None=None):
+    def results(protocol:str|None=None,outer_fold:int|None=Query(default=None,ge=0,le=4),seed:int|None=None,algorithm:str|None=None,dataset:str|None=None):
         rows=[]
         for identifier,path in index().items():
             d=read(path)
@@ -53,6 +57,7 @@ def create_research_v2_router():
             if outer_fold is not None and d.get('outer_fold')!=outer_fold:continue
             if seed is not None and d.get('seed')!=seed:continue
             if algorithm and algorithm not in d.get('method',''):continue
+            if dataset and d.get('dataset','MIT-BIH')!=dataset:continue
             rows.append({k:v for k,v in d.items() if not isinstance(v,(list,dict))}|{'artifact_id':identifier,'source':str(path.relative_to(ROOT).as_posix())})
         return {'status':'Completed' if rows else 'Planned','results':rows}
 
@@ -72,7 +77,9 @@ def create_research_v2_router():
     def audit():
         path=ARTIFACTS/'data_audit/audit.json'
         if not path.exists():return {'status':'Planned'}
+        nested=path.parent/'class_flow_v2.csv'
         return {**read(path),'class_flow':pd.read_csv(path.parent/'class_flow.csv').fillna(0).to_dict('records'),
+                'nested_flow':pd.read_csv(nested).fillna(0).to_dict('records') if nested.exists() else [],
                 'patients':pd.read_csv(path.parent/'patient_class_counts.csv').fillna('').to_dict('records')}
 
     @router.get('/patient-splits')
@@ -95,7 +102,30 @@ def create_research_v2_router():
 
     @router.get('/external')
     def external():
-        path=ARTIFACTS/'external_v2/summary.json'
-        return read(path) if path.exists() else {'status':'Planned','source_preprocessing_complete':(ROOT/'data/external/incart_processed/manifest.json').exists()}
+        values=[read(p) for p in ARTIFACTS.glob('external_v2/*/summary.json')]
+        return {'status':'Completed' if len(values)==2 else 'Running' if values else 'Planned','protocols':values,
+            'source_preprocessing_complete':(ROOT/'data/external/incart_processed/manifest.json').exists()}
+
+    @router.get('/knowledge')
+    def knowledge(protocol:Literal['nsv','nsvf']='nsvf',outer_fold:int=Query(default=0,ge=0,le=4)):
+        roots={'probes':ARTIFACTS/'representation_v2'/protocol/f'fold{outer_fold}/probe_results.json',
+            'similarity':ARTIFACTS/'representation_v2'/protocol/f'fold{outer_fold}/similarity.json',
+            'consistency':ARTIFACTS/'policy_consistency_v2'/protocol/f'fold{outer_fold}/summary.json',
+            'transitions':ARTIFACTS/'policy_consistency_v2'/protocol/f'fold{outer_fold}/conditional_transitions.json',
+            'interventions':ARTIFACTS/'intervention_v2'/protocol/f'fold{outer_fold}/summary.json'}
+        return {key:read(path) if path.exists() else {'status':'Planned','rows':[]} for key,path in roots.items()}
+
+    @router.get('/figures')
+    def figures():
+        path=ARTIFACTS/'figure_manifest_v2.csv'
+        return {'figures':pd.read_csv(path).fillna('').to_dict('records') if path.exists() else []}
+
+    @router.get('/figures/{identifier}/{format}')
+    def figure_file(identifier:str,format:Literal['png','svg','csv','json']):
+        item=next((r for r in figures()['figures'] if r['figure_id']==identifier and r['status']=='Completed'),None)
+        if item is None or not item.get(format):raise HTTPException(404,'Completed figure not found')
+        path=(ROOT/item[format]).resolve()
+        if not path.is_relative_to((ROOT/'figures').resolve()) or not path.is_file():raise HTTPException(404,'Figure file not found')
+        return FileResponse(path,filename=path.name,media_type={'png':'image/png','svg':'image/svg+xml','csv':'text/csv','json':'application/json'}[format])
 
     return router

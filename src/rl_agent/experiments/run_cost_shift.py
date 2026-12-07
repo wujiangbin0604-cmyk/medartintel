@@ -9,6 +9,7 @@ from ..policies.dqn import NeuralPolicy
 from .run_nested_cv import source_for,config,selected_steps,task
 from .run_external_transfer import build_cache,sample_labels
 from .batch_evaluation import evaluate_batch
+from .evaluate_nested import save_predictions
 
 SEEDS=[42,123,2026]
 GROUPS=['random_cost_visible','random_cost_blind','target_finetuned','target_scratch']
@@ -56,7 +57,7 @@ def evaluate(protocol):
                         'average_tool_calls':m['average_tool_calls'],'checkpoint_sha256':sha256(checkpoint),'patients_metrics':m['patients']}
                     rows.append(row)
                     output=ARTIFACTS/'cost_shift_v2'/protocol/'evaluation'/f'{name}_{multiplier}_{group}_seed{seed}.json'
-                    write(output,{'metrics':row,'predictions':predictions})
+                    save_predictions(output,{'metrics':row,'predictions':predictions})
     write(ARTIFACTS/'cost_shift_v2'/protocol/'summary.json',{'status':'Completed','rows':rows,
         'scope':'all untouched INCART outer patients; same frozen base classifiers across cost-policy arms; separate target policy adaptation patients',
         'target_label_cap_per_class':50,'target_interaction_steps':10000,'source_training_multiplier':[.5,2.],

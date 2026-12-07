@@ -79,4 +79,7 @@ class NeuralPolicy:
         policy=cls(m, b.get("risk", "mean"), b.get("tau", .2))
         from ..common import sha256
         policy.checkpoint_sha256=sha256(path)
+        policy.checkpoint_step=b.get('step')
+        policy.training_risk=b.get('risk','mean')
+        policy.training_tau=b.get('tau',.2)
         return policy

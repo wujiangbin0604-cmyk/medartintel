@@ -1,5 +1,6 @@
 """Small real-service task suite; language completion and classification are separate."""
 import time
+import json
 import numpy as np
 from fastapi.testclient import TestClient
 from ..common import ARTIFACTS,read,write
@@ -46,8 +47,9 @@ def main():
             previous=[]
             for j,(kind,message) in enumerate(TASKS):
                 index=cases[j%len(cases)];started=time.perf_counter()
+                required=['RUN_CNN','RUN_RF'] if kind in ('compare','conflict') else ['ANALYZE_RR'] if kind=='rr' else []
                 response=client.post('/api/agent/tasks',json={'session_id':sid,'heartbeat_id':str(source.ids[index]),'policy_id':policy_id,
-                    'mode':mode,'protocol':'nsvf','outer_fold':0,'budget':.3 if kind=='budget' else .5,'message':message})
+                    'mode':mode,'protocol':'nsvf','outer_fold':0,'budget':.3 if kind=='budget' else .5,'message':message,'required_tools':required})
                 if response.status_code!=202:
                     rows.append({'method':method,'task':kind,'status':'Failed','http_status':response.status_code});continue
                 task_id=response.json()['task_id']
@@ -56,14 +58,16 @@ def main():
                     if task['status'] in ('Completed','Failed','Cancelled'):break
                     time.sleep(.2)
                 trajectory=client.get('/api/agent/tasks/'+task_id+'/trajectory').json()['trajectory']
+                events=[json.loads(line[6:]) for line in client.get('/api/agent/tasks/'+task_id+'/events').text.splitlines() if line.startswith('data: ')]
                 report=task.get('report',{});llm=report.get('llm_summary',{})
                 rows.append({'method':method,'task':kind,'status':task['status'],'task_id':task_id,'heartbeat_id':str(source.ids[index]),
                    'task_requirement_met':requirement_met(kind,task,previous),
-                   'latency_ms':1000*(time.perf_counter()-started),'tool_calls':sum(s['action_id']<7 for s in trajectory),
-                   'tool_successes':sum(s['action_id']<7 for s in trajectory),'cost':report.get('cost'),
+                   'latency_ms':1000*(time.perf_counter()-started),'tool_calls':sum(s['event_type']=='tool_started' for s in events),
+                   'tool_successes':sum(s['event_type']=='tool_completed' for s in events),'cost':report.get('cost'),
                    'prediction':report.get('prediction'),'ground_truth':'NSVF'[source.label(index)],'accepted':report.get('status')=='accepted',
                    'evidence_reference_accuracy':llm.get('evidence_reference_accuracy'),'numeric_consistency':llm.get('numeric_consistency'),
-                   'usage':llm.get('provider',{}).get('usage'),'error':task.get('error')})
+                   'usage':llm.get('provider',{}).get('usage'),'error':task.get('error'),'required_tools':required,
+                   'report':report,'trajectory':trajectory,'events':events})
                 previous.append(task_id)
                 write(ARTIFACTS/'llm/evaluation.json',{'status':'Running','rows':rows,'scope':'8 predefined tasks per method, class-cycling cases; task study, not cohort classification confirmation'})
                 print(method,kind,task['status'],flush=True)
@@ -76,14 +80,20 @@ def main():
         row['peak_price_estimate_usd']=sum(c.get('peak_price_estimate_usd',0) for c in calls)
     for method,_,_ in methods:
         r=[v for v in rows if v['method']==method]
+        decisions=[v for v in r if v.get('report',{}).get('status') in ('accepted','abstained')];accepted=[v for v in decisions if v.get('accepted')]
+        wrong=sum(v.get('prediction')!=v.get('ground_truth') for v in accepted)
+        calls=sum(v.get('tool_calls',0) for v in r)
         summary.append({'method':method,'tasks':len(r),'completion_rate':sum(v['status']=='Completed' for v in r)/len(r),
                         'task_requirement_success_rate':sum(v.get('task_requirement_met',False) for v in r)/len(r),
+                        'classification_decisions':len(decisions),'classification_coverage':len(accepted)/len(decisions) if decisions else None,
+                        'classification_selective_risk':wrong/len(accepted) if accepted else None,
+                        'tool_success_rate':sum(v.get('tool_successes',0) for v in r)/calls if calls else None,
                         'average_tool_calls':float(np.mean([v.get('tool_calls',0) for v in r])),
                         'average_latency_ms':float(np.mean([v.get('latency_ms',0) for v in r])),
                         'prompt_tokens':sum(v['prompt_tokens'] for v in r),'completion_tokens':sum(v['completion_tokens'] for v in r),
                         'peak_price_estimate_usd':sum(v['peak_price_estimate_usd'] for v in r)})
     write(ARTIFACTS/'llm/evaluation.json',{'status':'Completed','rows':rows,'summary':summary,'provider_usage':read(ARTIFACTS/'llm/usage.json'),
-          'scope':'Workflow completion, predeclared tool/report requirements, structured numeric references and cohort classification are separate. Eight tasks per method are descriptive, not a clinical language-quality validation.'})
+          'scope':'All methods share explicit structured evidence goals for comparison/RR tasks. Workflow completion, task requirements, structured claims and classification are separate. Eight repeated class-cycling tasks per method are descriptive, not an independent cohort or clinical language-quality validation.'})
 
 
 if __name__=='__main__':main()
