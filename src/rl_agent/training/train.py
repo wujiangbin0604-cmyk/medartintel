@@ -110,6 +110,20 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
                     "tau": cfg["tau"], "step": step, "seed": seed, "algorithm": algorithm,
                     "cache_sha256": source.manifest["cache_sha256"]}, path)
 
+    def save_resume(step):
+        path = output / "resume.pt"
+        temp = output / "resume.pt.tmp"
+        torch.save({"online": online.state_dict(), "target": target.state_dict(), "optimizer": optimizer.state_dict(),
+                    "step": step, "best_score": best_score, "history": history,
+                    "replay": {k: torch.from_numpy(v[:replay.size].copy()) for k, v in replay.data.items()},
+                    "replay_size": replay.size, "replay_position": replay.position,
+                    "rng": json.dumps(rng.bit_generator.state), "replay_rng": json.dumps(replay.rng.bit_generator.state),
+                    "torch_rng": torch.get_rng_state(), "env_index": env.index,
+                    "env_actions": [r["action_id"] for r in env.trajectory],
+                    "env_rng": json.dumps(env.np_random.bit_generator.state), "env_costs": env.costs,
+                    "episode_return": episode_return, "episode_returns": episode_returns}, temp)
+        temp.replace(path)
+
     status = "Running"
     try:
         for step in range(start_step+1, steps+1):
@@ -169,6 +183,7 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
                        "validation": result,"selection_score":score, "elapsed_seconds": time.perf_counter()-t0}
                 history.append(row)
                 write(output / "history.json", history)
+                save_resume(step)
                 if step in (1000, 2000, 5000, 10000, 25000, 50000, 100000, 250000, 500000) or step == steps:
                     save_policy(output / f"step_{step}.pt", step)
                 if tb:
@@ -181,17 +196,8 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
                 print(f"{algorithm} seed={seed} step={step} validation utility={score:.4f}", flush=True)
         if last_step == steps:
             status = "Completed"
-        # Full replay and stochastic states permit deterministic continuation.
-        torch.save({"online": online.state_dict(), "target": target.state_dict(), "optimizer": optimizer.state_dict(),
-                    "step": last_step, "best_score": best_score, "history": history,
-                    "replay": {k: torch.from_numpy(v[:replay.size].copy()) for k,v in replay.data.items()},
-                    "replay_size": replay.size, "replay_position": replay.position,
-                    "rng": json.dumps(rng.bit_generator.state), "replay_rng": json.dumps(replay.rng.bit_generator.state),
-                    "torch_rng": torch.get_rng_state(), "env_index": env.index,
-                    "env_actions": [r["action_id"] for r in env.trajectory],
-                    "env_rng": json.dumps(env.np_random.bit_generator.state),
-                    "env_costs":env.costs,
-                    "episode_return": episode_return, "episode_returns": episode_returns}, output / "resume.pt")
+        # Full replay and RNG state are atomically checkpointed at each validation point.
+        save_resume(last_step)
         save_policy(output / "last.pt", last_step)
         if not (output / "best.pt").exists():
             save_policy(output / "best.pt", last_step)
