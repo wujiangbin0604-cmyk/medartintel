@@ -1,0 +1,10 @@
+project: MedArtIntel V7 RL-ECG Agent
+round: 2
+state: active
+gate: 1
+workspace: D:/MedArtIntel_V7
+question: Can adaptive acquisition improve patient-independent utility over rule, greedy and supervised policies?
+first_priority: patient-level F trace and leakage-safe nested cross-fitting
+continuity: current chat with persistent manifest/status and research log; no recurring automation
+formal_results: not_started
+llm_service: missing_configuration

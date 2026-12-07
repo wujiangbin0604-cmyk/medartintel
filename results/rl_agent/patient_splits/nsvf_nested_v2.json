@@ -1,0 +1,987 @@
+{
+  "version": "nested_patient_v2",
+  "protocol": "nsvf",
+  "classes": [
+    "N",
+    "S",
+    "V",
+    "F"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "split_seed": 20261207,
+  "folds": [
+    {
+      "outer_fold": 0,
+      "partitions": {
+        "policy_train": [
+          "subject_100",
+          "subject_103",
+          "subject_105",
+          "subject_108",
+          "subject_109",
+          "subject_112",
+          "subject_115",
+          "subject_118",
+          "subject_119",
+          "subject_121",
+          "subject_122",
+          "subject_124",
+          "subject_205",
+          "subject_210",
+          "subject_215",
+          "subject_220",
+          "subject_221",
+          "subject_222",
+          "subject_228",
+          "subject_230",
+          "subject_231",
+          "subject_234"
+        ],
+        "policy_validation": [
+          "subject_113",
+          "subject_203",
+          "subject_209",
+          "subject_223"
+        ],
+        "calibration": [
+          "subject_114",
+          "subject_200",
+          "subject_232",
+          "subject_233"
+        ],
+        "outer_evaluation": [
+          "subject_101",
+          "subject_106",
+          "subject_117",
+          "subject_201_202",
+          "subject_207",
+          "subject_213",
+          "subject_214"
+        ],
+        "inner_crossfit": [
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_103",
+              "subject_105",
+              "subject_112",
+              "subject_115",
+              "subject_118",
+              "subject_119",
+              "subject_122",
+              "subject_205",
+              "subject_210",
+              "subject_220",
+              "subject_221",
+              "subject_231",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_108",
+              "subject_109",
+              "subject_121",
+              "subject_124",
+              "subject_215",
+              "subject_222",
+              "subject_228",
+              "subject_230"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_108",
+              "subject_109",
+              "subject_112",
+              "subject_118",
+              "subject_121",
+              "subject_122",
+              "subject_124",
+              "subject_205",
+              "subject_215",
+              "subject_221",
+              "subject_222",
+              "subject_228",
+              "subject_230"
+            ],
+            "heldout_patients": [
+              "subject_103",
+              "subject_105",
+              "subject_115",
+              "subject_119",
+              "subject_210",
+              "subject_220",
+              "subject_231",
+              "subject_234"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_103",
+              "subject_105",
+              "subject_108",
+              "subject_109",
+              "subject_115",
+              "subject_119",
+              "subject_121",
+              "subject_124",
+              "subject_210",
+              "subject_215",
+              "subject_220",
+              "subject_222",
+              "subject_228",
+              "subject_230",
+              "subject_231",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_100",
+              "subject_112",
+              "subject_118",
+              "subject_122",
+              "subject_205",
+              "subject_221"
+            ]
+          }
+        ],
+        "base_final_fit": [
+          "subject_100",
+          "subject_103",
+          "subject_105",
+          "subject_108",
+          "subject_109",
+          "subject_112",
+          "subject_115",
+          "subject_118",
+          "subject_119",
+          "subject_121",
+          "subject_122",
+          "subject_124",
+          "subject_205",
+          "subject_210",
+          "subject_215",
+          "subject_220",
+          "subject_221",
+          "subject_222",
+          "subject_228",
+          "subject_230",
+          "subject_231",
+          "subject_234"
+        ],
+        "base_training_definition": "cross-fit fit subsets for RL OOF; final fit pool for validation/calibration/outer only"
+      },
+      "supports": {
+        "policy_train": [
+          47515,
+          552,
+          1791,
+          31
+        ],
+        "policy_validation": [
+          8926,
+          464,
+          918,
+          15
+        ],
+        "calibration": [
+          6153,
+          1425,
+          1690,
+          17
+        ],
+        "outer_evaluation": [
+          14696,
+          310,
+          1417,
+          366
+        ],
+        "base_final_fit": [
+          47515,
+          552,
+          1791,
+          31
+        ]
+      }
+    },
+    {
+      "outer_fold": 1,
+      "partitions": {
+        "policy_train": [
+          "subject_100",
+          "subject_101",
+          "subject_103",
+          "subject_105",
+          "subject_106",
+          "subject_112",
+          "subject_114",
+          "subject_115",
+          "subject_117",
+          "subject_118",
+          "subject_121",
+          "subject_122",
+          "subject_124",
+          "subject_203",
+          "subject_207",
+          "subject_210",
+          "subject_215",
+          "subject_221",
+          "subject_222",
+          "subject_230",
+          "subject_231"
+        ],
+        "policy_validation": [
+          "subject_201_202",
+          "subject_209",
+          "subject_213",
+          "subject_214"
+        ],
+        "calibration": [
+          "subject_200",
+          "subject_205",
+          "subject_220",
+          "subject_233"
+        ],
+        "outer_evaluation": [
+          "subject_108",
+          "subject_109",
+          "subject_113",
+          "subject_119",
+          "subject_223",
+          "subject_228",
+          "subject_232",
+          "subject_234"
+        ],
+        "inner_crossfit": [
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_101",
+              "subject_103",
+              "subject_105",
+              "subject_106",
+              "subject_112",
+              "subject_114",
+              "subject_118",
+              "subject_121",
+              "subject_122",
+              "subject_203",
+              "subject_207",
+              "subject_210",
+              "subject_231"
+            ],
+            "heldout_patients": [
+              "subject_115",
+              "subject_117",
+              "subject_124",
+              "subject_215",
+              "subject_221",
+              "subject_222",
+              "subject_230"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_101",
+              "subject_105",
+              "subject_115",
+              "subject_117",
+              "subject_118",
+              "subject_122",
+              "subject_124",
+              "subject_207",
+              "subject_210",
+              "subject_215",
+              "subject_221",
+              "subject_222",
+              "subject_230",
+              "subject_231"
+            ],
+            "heldout_patients": [
+              "subject_100",
+              "subject_103",
+              "subject_106",
+              "subject_112",
+              "subject_114",
+              "subject_121",
+              "subject_203"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_103",
+              "subject_106",
+              "subject_112",
+              "subject_114",
+              "subject_115",
+              "subject_117",
+              "subject_121",
+              "subject_124",
+              "subject_203",
+              "subject_215",
+              "subject_221",
+              "subject_222",
+              "subject_230"
+            ],
+            "heldout_patients": [
+              "subject_101",
+              "subject_105",
+              "subject_118",
+              "subject_122",
+              "subject_207",
+              "subject_210",
+              "subject_231"
+            ]
+          }
+        ],
+        "base_final_fit": [
+          "subject_100",
+          "subject_101",
+          "subject_103",
+          "subject_105",
+          "subject_106",
+          "subject_112",
+          "subject_114",
+          "subject_115",
+          "subject_117",
+          "subject_118",
+          "subject_121",
+          "subject_122",
+          "subject_124",
+          "subject_203",
+          "subject_207",
+          "subject_210",
+          "subject_215",
+          "subject_221",
+          "subject_222",
+          "subject_230",
+          "subject_231"
+        ],
+        "base_training_definition": "cross-fit fit subsets for RL OOF; final fit pool for validation/calibration/outer only"
+      },
+      "supports": {
+        "policy_train": [
+          43650,
+          513,
+          2071,
+          21
+        ],
+        "policy_validation": [
+          10890,
+          592,
+          693,
+          366
+        ],
+        "calibration": [
+          8446,
+          134,
+          1718,
+          24
+        ],
+        "outer_evaluation": [
+          14304,
+          1512,
+          1334,
+          18
+        ],
+        "base_final_fit": [
+          43650,
+          513,
+          2071,
+          21
+        ]
+      }
+    },
+    {
+      "outer_fold": 2,
+      "partitions": {
+        "policy_train": [
+          "subject_101",
+          "subject_103",
+          "subject_105",
+          "subject_106",
+          "subject_108",
+          "subject_109",
+          "subject_113",
+          "subject_114",
+          "subject_117",
+          "subject_118",
+          "subject_119",
+          "subject_121",
+          "subject_122",
+          "subject_209",
+          "subject_210",
+          "subject_215",
+          "subject_220",
+          "subject_221",
+          "subject_223",
+          "subject_230",
+          "subject_234"
+        ],
+        "policy_validation": [
+          "subject_201_202",
+          "subject_207",
+          "subject_213",
+          "subject_214"
+        ],
+        "calibration": [
+          "subject_203",
+          "subject_228",
+          "subject_232",
+          "subject_233"
+        ],
+        "outer_evaluation": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_124",
+          "subject_200",
+          "subject_205",
+          "subject_222",
+          "subject_231"
+        ],
+        "inner_crossfit": [
+          {
+            "fit_patients": [
+              "subject_101",
+              "subject_103",
+              "subject_105",
+              "subject_106",
+              "subject_108",
+              "subject_109",
+              "subject_113",
+              "subject_114",
+              "subject_119",
+              "subject_121",
+              "subject_209",
+              "subject_210",
+              "subject_221",
+              "subject_230",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_117",
+              "subject_118",
+              "subject_122",
+              "subject_215",
+              "subject_220",
+              "subject_223"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_101",
+              "subject_105",
+              "subject_113",
+              "subject_117",
+              "subject_118",
+              "subject_119",
+              "subject_121",
+              "subject_122",
+              "subject_209",
+              "subject_210",
+              "subject_215",
+              "subject_220",
+              "subject_223"
+            ],
+            "heldout_patients": [
+              "subject_103",
+              "subject_106",
+              "subject_108",
+              "subject_109",
+              "subject_114",
+              "subject_221",
+              "subject_230",
+              "subject_234"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_103",
+              "subject_106",
+              "subject_108",
+              "subject_109",
+              "subject_114",
+              "subject_117",
+              "subject_118",
+              "subject_122",
+              "subject_215",
+              "subject_220",
+              "subject_221",
+              "subject_223",
+              "subject_230",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_101",
+              "subject_105",
+              "subject_113",
+              "subject_119",
+              "subject_121",
+              "subject_209",
+              "subject_210"
+            ]
+          }
+        ],
+        "base_final_fit": [
+          "subject_101",
+          "subject_103",
+          "subject_105",
+          "subject_106",
+          "subject_108",
+          "subject_109",
+          "subject_113",
+          "subject_114",
+          "subject_117",
+          "subject_118",
+          "subject_119",
+          "subject_121",
+          "subject_122",
+          "subject_209",
+          "subject_210",
+          "subject_215",
+          "subject_220",
+          "subject_221",
+          "subject_223",
+          "subject_230",
+          "subject_234"
+        ],
+        "base_training_definition": "cross-fit fit subsets for RL OOF; final fit pool for validation/calibration/outer only"
+      },
+      "supports": {
+        "policy_train": [
+          44346,
+          748,
+          2344,
+          33
+        ],
+        "policy_validation": [
+          9825,
+          306,
+          899,
+          366
+        ],
+        "calibration": [
+          6804,
+          1388,
+          1630,
+          12
+        ],
+        "outer_evaluation": [
+          16315,
+          309,
+          943,
+          18
+        ],
+        "base_final_fit": [
+          44346,
+          748,
+          2344,
+          33
+        ]
+      }
+    },
+    {
+      "outer_fold": 3,
+      "partitions": {
+        "policy_train": [
+          "subject_100",
+          "subject_101",
+          "subject_105",
+          "subject_108",
+          "subject_109",
+          "subject_112",
+          "subject_113",
+          "subject_115",
+          "subject_117",
+          "subject_118",
+          "subject_119",
+          "subject_200",
+          "subject_203",
+          "subject_205",
+          "subject_207",
+          "subject_214",
+          "subject_220",
+          "subject_221",
+          "subject_222",
+          "subject_228",
+          "subject_231",
+          "subject_234"
+        ],
+        "policy_validation": [
+          "subject_114",
+          "subject_201_202",
+          "subject_210",
+          "subject_223"
+        ],
+        "calibration": [
+          "subject_106",
+          "subject_124",
+          "subject_213",
+          "subject_232"
+        ],
+        "outer_evaluation": [
+          "subject_103",
+          "subject_121",
+          "subject_122",
+          "subject_209",
+          "subject_215",
+          "subject_230",
+          "subject_233"
+        ],
+        "inner_crossfit": [
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_101",
+              "subject_105",
+              "subject_112",
+              "subject_113",
+              "subject_118",
+              "subject_119",
+              "subject_200",
+              "subject_203",
+              "subject_205",
+              "subject_214",
+              "subject_222",
+              "subject_228",
+              "subject_231"
+            ],
+            "heldout_patients": [
+              "subject_108",
+              "subject_109",
+              "subject_115",
+              "subject_117",
+              "subject_207",
+              "subject_220",
+              "subject_221",
+              "subject_234"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_105",
+              "subject_108",
+              "subject_109",
+              "subject_112",
+              "subject_113",
+              "subject_115",
+              "subject_117",
+              "subject_200",
+              "subject_203",
+              "subject_207",
+              "subject_220",
+              "subject_221",
+              "subject_222",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_100",
+              "subject_101",
+              "subject_118",
+              "subject_119",
+              "subject_205",
+              "subject_214",
+              "subject_228",
+              "subject_231"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_101",
+              "subject_108",
+              "subject_109",
+              "subject_115",
+              "subject_117",
+              "subject_118",
+              "subject_119",
+              "subject_205",
+              "subject_207",
+              "subject_214",
+              "subject_220",
+              "subject_221",
+              "subject_228",
+              "subject_231",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_105",
+              "subject_112",
+              "subject_113",
+              "subject_200",
+              "subject_203",
+              "subject_222"
+            ]
+          }
+        ],
+        "base_final_fit": [
+          "subject_100",
+          "subject_101",
+          "subject_105",
+          "subject_108",
+          "subject_109",
+          "subject_112",
+          "subject_113",
+          "subject_115",
+          "subject_117",
+          "subject_118",
+          "subject_119",
+          "subject_200",
+          "subject_203",
+          "subject_205",
+          "subject_207",
+          "subject_214",
+          "subject_220",
+          "subject_221",
+          "subject_222",
+          "subject_228",
+          "subject_231",
+          "subject_234"
+        ],
+        "base_training_definition": "cross-fit fit subsets for RL OOF; final fit pool for validation/calibration/outer only"
+      },
+      "supports": {
+        "policy_train": [
+          44708,
+          632,
+          3114,
+          19
+        ],
+        "policy_validation": [
+          9922,
+          289,
+          925,
+          31
+        ],
+        "calibration": [
+          6042,
+          1434,
+          785,
+          367
+        ],
+        "outer_evaluation": [
+          16618,
+          396,
+          992,
+          12
+        ],
+        "base_final_fit": [
+          44708,
+          632,
+          3114,
+          19
+        ]
+      }
+    },
+    {
+      "outer_fold": 4,
+      "partitions": {
+        "policy_train": [
+          "subject_100",
+          "subject_101",
+          "subject_103",
+          "subject_106",
+          "subject_108",
+          "subject_109",
+          "subject_112",
+          "subject_117",
+          "subject_121",
+          "subject_122",
+          "subject_124",
+          "subject_200",
+          "subject_201_202",
+          "subject_205",
+          "subject_207",
+          "subject_214",
+          "subject_215",
+          "subject_222",
+          "subject_228",
+          "subject_230",
+          "subject_231",
+          "subject_234"
+        ],
+        "policy_validation": [
+          "subject_113",
+          "subject_209",
+          "subject_223",
+          "subject_233"
+        ],
+        "calibration": [
+          "subject_115",
+          "subject_119",
+          "subject_213",
+          "subject_232"
+        ],
+        "outer_evaluation": [
+          "subject_105",
+          "subject_114",
+          "subject_118",
+          "subject_203",
+          "subject_210",
+          "subject_220",
+          "subject_221"
+        ],
+        "inner_crossfit": [
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_101",
+              "subject_106",
+              "subject_112",
+              "subject_117",
+              "subject_122",
+              "subject_124",
+              "subject_200",
+              "subject_205",
+              "subject_207",
+              "subject_214",
+              "subject_215",
+              "subject_222",
+              "subject_230",
+              "subject_231",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_103",
+              "subject_108",
+              "subject_109",
+              "subject_121",
+              "subject_201_202",
+              "subject_228"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_101",
+              "subject_103",
+              "subject_106",
+              "subject_108",
+              "subject_109",
+              "subject_117",
+              "subject_121",
+              "subject_122",
+              "subject_201_202",
+              "subject_205",
+              "subject_207",
+              "subject_214",
+              "subject_228",
+              "subject_231",
+              "subject_234"
+            ],
+            "heldout_patients": [
+              "subject_100",
+              "subject_112",
+              "subject_124",
+              "subject_200",
+              "subject_215",
+              "subject_222",
+              "subject_230"
+            ]
+          },
+          {
+            "fit_patients": [
+              "subject_100",
+              "subject_103",
+              "subject_108",
+              "subject_109",
+              "subject_112",
+              "subject_121",
+              "subject_124",
+              "subject_200",
+              "subject_201_202",
+              "subject_215",
+              "subject_222",
+              "subject_228",
+              "subject_230"
+            ],
+            "heldout_patients": [
+              "subject_101",
+              "subject_106",
+              "subject_117",
+              "subject_122",
+              "subject_205",
+              "subject_207",
+              "subject_214",
+              "subject_231",
+              "subject_234"
+            ]
+          }
+        ],
+        "base_final_fit": [
+          "subject_100",
+          "subject_101",
+          "subject_103",
+          "subject_106",
+          "subject_108",
+          "subject_109",
+          "subject_112",
+          "subject_117",
+          "subject_121",
+          "subject_122",
+          "subject_124",
+          "subject_200",
+          "subject_201_202",
+          "subject_205",
+          "subject_207",
+          "subject_214",
+          "subject_215",
+          "subject_222",
+          "subject_228",
+          "subject_230",
+          "subject_231",
+          "subject_234"
+        ],
+        "base_training_definition": "cross-fit fit subsets for RL OOF; final fit pool for validation/calibration/outer only"
+      },
+      "supports": {
+        "policy_train": [
+          46811,
+          655,
+          2724,
+          27
+        ],
+        "policy_validation": [
+          8631,
+          469,
+          1299,
+          25
+        ],
+        "calibration": [
+          6491,
+          1403,
+          663,
+          362
+        ],
+        "outer_evaluation": [
+          15357,
+          224,
+          1130,
+          15
+        ],
+        "base_final_fit": [
+          46811,
+          655,
+          2724,
+          27
+        ]
+      }
+    }
+  ],
+  "source_sha256": "84c34c5e843f9d120eb54a4c9632c7da9f84b1af016104fbfc73920beb5367e8",
+  "selection": "count-only constrained allocation; no model predictions used",
+  "test_policy": "original V6 test excluded",
+  "base_epochs": 12,
+  "base_seed": 20261207,
+  "seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    9527
+  ],
+  "classification": "equal mean of acquired per-model temperature-calibrated probabilities",
+  "budget_selection": "development-only pilot at 25k/50k/100k; stop rule declared before outer evaluation",
+  "split_sha256": "4b3b95ec516b8fb16cce52337811e5e7e65a3818a47af6c6d74de2faa87d1c46"
+}
