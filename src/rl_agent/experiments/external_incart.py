@@ -50,8 +50,9 @@ def build():
         if len(set(patients))!=1:raise ValueError('Missing/ambiguous INCART patient number')
         group='incart_patient_'+patients[0]
         channel=next(i for i,name in enumerate(header.sig_name) if name.upper()=='II')
+        if header.units[channel]!='mV':raise ValueError(f'INCART lead II must be mV, got {header.units[channel]} in {rid}')
         record=wfdb.rdrecord(str(RAW/rid),channels=[channel])
-        if record.fs!=257:raise ValueError('Unexpected INCART sampling rate')
+        if record.fs!=257 or record.units[0]!='mV':raise ValueError(f'Unexpected INCART lead II metadata in {rid}: fs={record.fs}, units={record.units}')
         signal=resample_poly(record.p_signal[:,0],360,257).astype(np.float64)
         filtered,safe=filter_continuous(signal,360.,FilterConfig())
         ann=wfdb.rdann(str(RAW/rid),'atr');positions=np.rint(ann.sample*360/257).astype(np.int64)

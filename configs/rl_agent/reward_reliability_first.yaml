@@ -1,0 +1,4 @@
+correct: 1.0
+incorrect: 3
+abstention: 0.1
+cost_lambda: 1

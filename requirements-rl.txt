@@ -1,0 +1,5 @@
+-r requirements.txt
+-r web/backend/requirements.txt
+gymnasium==1.4.0
+tensorboard==2.22.0
+PyYAML>=6,<7
