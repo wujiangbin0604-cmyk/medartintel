@@ -4,13 +4,13 @@ import numpy as np
 from ..common import ARTIFACTS,ROOT,read,write,sha256
 from ..training.train import train
 from ..policies.dqn import NeuralPolicy
-from .run_nested_cv import source_for,config,task,SEEDS
+from .run_nested_cv import source_for,config,task,selected_steps,SEEDS
 from .evaluate_nested import evaluate_method
 
 
 def run(protocol,fold,seed,quantiles=50,risk='cvar',tau=.2):
     cfg={**config(),'quantiles':quantiles,'risk':risk,'tau':tau}
-    source=source_for(protocol,fold);steps=read(ARTIFACTS/'nested_v2'/protocol/'budget_selection.json')['selected_steps']
+    source=source_for(protocol,fold);steps=selected_steps(protocol,fold)
     name=f'q{quantiles}_{risk}_tau{tau}_seed{seed}'
     folder=ARTIFACTS/'risk_sensitive_v2'/protocol/f'fold{fold}'/name
     def work():

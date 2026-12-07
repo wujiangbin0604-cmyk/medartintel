@@ -4,7 +4,7 @@ from ..common import ARTIFACTS,read,write
 from ..envs.reward import RewardConfig
 from ..training.train import train
 from ..policies.dqn import NeuralPolicy
-from .run_nested_cv import source_for,config,task
+from .run_nested_cv import source_for,config,task,selected_steps
 from .evaluate_nested import evaluate_method
 
 ABLATIONS={
@@ -23,7 +23,7 @@ ABLATIONS={
 
 def run(protocol,fold,name,seed=42,evaluate=False):
     source=source_for(protocol,fold);spec=ABLATIONS[name];cfg=config();cfg['env_config']={**cfg['env_config'],**spec.get('env',{})}
-    reward=RewardConfig(**spec.get('reward',{}));steps=read(ARTIFACTS/'nested_v2'/protocol/'budget_selection.json')['selected_steps']
+    reward=RewardConfig(**spec.get('reward',{}));steps=selected_steps(protocol,fold)
     folder=ARTIFACTS/'ablations_v2'/protocol/f'fold{fold}'/f'{name}_seed{seed}'
     def work():
         if (folder/'result.json').exists():return read(folder/'result.json')

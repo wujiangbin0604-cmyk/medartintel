@@ -75,19 +75,36 @@ def run_cache(protocol,fold):
     return task(f'cache_{protocol}_fold{fold}',{'protocol':protocol,'outer_fold':fold,'stage':'cache'},work)
 
 
-def pilot(protocol):
-    source=source_for(protocol,0);scores=[]
-    selection=ARTIFACTS/'nested_v2'/protocol/'budget_selection.json'
+def budget_path(protocol,fold):return ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/budget_selection.json'
+
+
+def selected_steps(protocol,fold):return read(budget_path(protocol,fold))['selected_steps']
+
+
+def pilot(protocol,fold=0):
+    source=source_for(protocol,fold);scores=[]
+    selection=budget_path(protocol,fold)
     if selection.exists():return read(selection)['selected_steps']
+    if fold==0:
+        previous=ARTIFACTS/'nested_v2'/protocol/'budget_selection.json'
+        if previous.exists():
+            value=read(previous);value['selection_scope']='only this outer fold validation patients; no other outer fold budget inherited'
+            value['version']='per-outer-budget-v2.1';write(selection,value);return value['selected_steps']
     for steps in (25000,50000,100000):
-        folder=ARTIFACTS/'nested_v2'/protocol/'pilot'/f'dqn_seed42_{steps}'
+        folder=ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/pilot'/f'dqn_seed42_{steps}'
+        existing=ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/runs/dqn_seed42'
+        if (existing/'result.json').exists() and read(existing/'result.json').get('status')=='Completed':
+            provenance=read(existing/'protocol.json')
+            if provenance['steps']==steps and provenance['cache_sha256']==source.manifest['cache_sha256'] and all(provenance['config'].get(k)==v for k,v in config().items()):folder=existing
         if not (folder/'result.json').exists():train(source,folder,'dqn',steps,42,config=config())
         result=read(folder/'result.json');scores.append({'steps':steps,'score':result['best_validation_utility'],'checkpoint_sha256':result['checkpoint_sha256']})
         if len(scores)>1 and scores[-1]['score']-scores[-2]['score']<=.02:
             selected=scores[-2]['steps'];break
     else:selected=100000
-    write(selection,{'status':'Completed','selected_steps':selected,'development_fold':0,'algorithm':'dqn','seed':42,'candidates':scores,
-                     'selection_scope':'class-mean validation utility only; outer results unopened','config':config()})
+    write(selection,{'status':'Completed','version':'per-outer-budget-v2.1','selected_steps':selected,'development_fold':fold,'algorithm':'dqn','seed':42,'candidates':scores,
+                     'selection_scope':'only this outer fold validation patients; outer results unopened','config':config(),
+                     'validation_patients':source.manifest['protocol']['partitions']['policy_validation'],
+                     'excluded_outer_patients':source.manifest['protocol']['partitions']['outer_evaluation']})
     return selected
 
 
@@ -113,10 +130,11 @@ def main():
     for protocol in (['nsv','nsvf'] if args.protocol=='both' else [args.protocol]):
         if args.stage in ('cache','all'):
             for fold in args.folds:run_cache(protocol,fold)
-        if args.stage in ('pilot','all'):pilot(protocol)
+        if args.stage in ('pilot','all'):
+            for fold in args.folds:pilot(protocol,fold)
         if args.stage in ('train','all'):
-            steps=read(ARTIFACTS/'nested_v2'/protocol/'budget_selection.json')['selected_steps']
             for fold in args.folds:
+                steps=selected_steps(protocol,fold)
                 for algorithm in args.algorithms:
                     for seed in args.seeds:run_train(protocol,fold,algorithm,seed,steps)
 

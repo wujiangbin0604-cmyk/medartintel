@@ -5,7 +5,7 @@ from ..common import ARTIFACTS,read,write
 from ..envs.reward import RewardConfig
 from ..data.patient_split import indices_for
 from ..training.train import train
-from .run_nested_cv import source_for,config,task
+from .run_nested_cv import source_for,config,task,selected_steps
 
 
 def variants():
@@ -32,7 +32,7 @@ def run(protocol,name,spec,fold=0,seed=42):
             costs=np.array([measured[str(a)]['p50_ms'] for a in range(7)]);costs=costs/costs.sum()*default.sum()
             if spec['cost_model']=='hybrid':costs=(costs+default)/2
         cfg['env_config']['costs']=costs.tolist()+[0.,0.]
-    reward=RewardConfig(**spec.get('reward',{}));steps=read(ARTIFACTS/'nested_v2'/protocol/'budget_selection.json')['selected_steps']
+    reward=RewardConfig(**spec.get('reward',{}));steps=selected_steps(protocol,fold)
     folder=ARTIFACTS/'reward_sensitivity_v2'/protocol/f'fold{fold}'/f'{name}_seed{seed}'
     def work():
         if (folder/'result.json').exists():return read(folder/'result.json')
