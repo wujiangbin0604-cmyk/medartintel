@@ -113,7 +113,13 @@ def main():
         group = [job for job in jobs if job["kind"] == kind]
         failed.extend(dispatch(group, 1 if kind == "llm" else args.workers, completed))
 
-    final = {"status": "Completed" if not failed else "CompletedWithFailures", "completed": completed, "failures": failed}
+    selected_eval_kinds = {eval_kind for source, eval_kind in EVAL_KIND.items() if source in selected}
+    selected_kinds = selected | selected_eval_kinds
+    remaining = [job["experiment_id"] for job in jobs
+                 if job["kind"] in selected_kinds and status_of(job) != "Completed"]
+    status = "CompletedWithFailures" if failed else "Partial" if remaining else "Completed"
+    final = {"status": status, "selected_kinds": sorted(selected_kinds), "remaining": remaining,
+             "completed": completed, "failures": failed}
     write(STATE, final)
     print(json.dumps({"status": final["status"], "completed": len(completed), "failures": len(failed)}, ensure_ascii=False))
     if failed:

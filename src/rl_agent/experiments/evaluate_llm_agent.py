@@ -92,7 +92,12 @@ def main():
                         'average_latency_ms':float(np.mean([v.get('latency_ms',0) for v in r])),
                         'prompt_tokens':sum(v['prompt_tokens'] for v in r),'completion_tokens':sum(v['completion_tokens'] for v in r),
                         'peak_price_estimate_usd':sum(v['peak_price_estimate_usd'] for v in r)})
-    write(ARTIFACTS/'llm/evaluation.json',{'status':'Completed','rows':rows,'summary':summary,'provider_usage':read(ARTIFACTS/'llm/usage.json'),
+    failures=[{'method':row.get('method'),'task':row.get('task'),'status':row.get('status'),'error':row.get('error')}
+              for row in rows if row.get('status')!='Completed']
+    usage=read(ARTIFACTS/'llm/usage.json')
+    status='Completed' if not failures else 'CompletedWithTaskFailures'
+    write(ARTIFACTS/'llm/evaluation.json',{'status':status,'failures':failures,'rows':rows,'summary':summary,'provider_usage':usage,
+          'request_budget':{'used':usage['requests'],'maximum':int(__import__('os').getenv('ECG_LLM_MAX_REQUESTS','40'))},
           'scope':'All methods share explicit structured evidence goals for comparison/RR tasks. Workflow completion, task requirements, structured claims and classification are separate. Eight repeated class-cycling tasks per method are descriptive, not an independent cohort or clinical language-quality validation.'})
 
 

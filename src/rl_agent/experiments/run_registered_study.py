@@ -83,6 +83,9 @@ def execute(job):
         elif kind=='llm':
             from .evaluate_llm_agent import main
             main()
+            result=read(ARTIFACTS/'llm/evaluation.json')
+            if result.get('status')!='Completed':raise RuntimeError(f"LLM task suite status: {result.get('status')}; see results/rl_agent/llm/evaluation.json")
+            return {'status':result['status'],'tasks':len(result.get('rows',[])),'provider_requests':result.get('request_budget')}
         else:raise ValueError('Unregistered study kind')
         return {'status':'Completed'}
     return task(job['experiment_id'],{**job,'stage':kind},work)
