@@ -1,0 +1,5174 @@
+{
+  "version": "round2-extended-v2.1",
+  "created": "2026-12-07T12:46:58.040822+00:00",
+  "jobs": [
+    {
+      "experiment_id": "ablation_nsv_fold0_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold0_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold0_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold0_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold0_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold0_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold0_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold0_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold1_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold1_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsv_fold1_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold1_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsv_fold1_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold1_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsv_fold1_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold1_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsv_fold1_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold1_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsv_fold1_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold1_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold2_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold2_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsv_fold2_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold2_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsv_fold2_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold2_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsv_fold2_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold2_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsv_fold2_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold2_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsv_fold2_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold2_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold3_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold3_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsv_fold3_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold3_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsv_fold3_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold3_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsv_fold3_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold3_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsv_fold3_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold3_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsv_fold3_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold3_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsv_fold4_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsv_fold4_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsv_fold4_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold4_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsv_fold4_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold4_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsv_fold4_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold4_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsv_fold4_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold4_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsv_fold4_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsv_fold4_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_mean_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "mean",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q100_mean_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 100,
+      "risk": "mean",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q200_mean_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 200,
+      "risk": "mean",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_quantile_tau0.1_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 0.1
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_quantile_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_quantile_tau0.5_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 0.5
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_quantile_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau0.1_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.1
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau0.5_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.5
+    },
+    {
+      "experiment_id": "risk_nsv_fold0_q50_cvar_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels10_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 10,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels10_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 10,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels10_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 10,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels50_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 50,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels50_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 50,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels50_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 50,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels200_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 200,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels200_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 200,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T03_labels200_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T03",
+      "label_cap": 200,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels10_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 10,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels10_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 10,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels10_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 10,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels50_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 50,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels50_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 50,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels50_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 50,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels200_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 200,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels200_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 200,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T04_labels200_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T04",
+      "label_cap": 200,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels10_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 10,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels10_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 10,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels10_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 10,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels50_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 50,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels50_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 50,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels50_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 50,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels200_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 200,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels200_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 200,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsv_T05_labels200_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "T05",
+      "label_cap": 200,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsv_random_cost_visible_seed42",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "random_cost_visible",
+      "seed": 42,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsv_random_cost_visible_seed123",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "random_cost_visible",
+      "seed": 123,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsv_random_cost_visible_seed2026",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "random_cost_visible",
+      "seed": 2026,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsv_random_cost_blind_seed42",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "random_cost_blind",
+      "seed": 42,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsv_random_cost_blind_seed123",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "random_cost_blind",
+      "seed": 123,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsv_random_cost_blind_seed2026",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsv",
+      "group": "random_cost_blind",
+      "seed": 2026,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsv_target_finetuned_seed42",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsv",
+      "group": "target_finetuned",
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsv_target_finetuned_seed123",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsv",
+      "group": "target_finetuned",
+      "seed": 123,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsv_target_finetuned_seed2026",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsv",
+      "group": "target_finetuned",
+      "seed": 2026,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsv_target_scratch_seed42",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsv",
+      "group": "target_scratch",
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsv_target_scratch_seed123",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsv",
+      "group": "target_scratch",
+      "seed": 123,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsv_target_scratch_seed2026",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsv",
+      "group": "target_scratch",
+      "seed": 2026,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "evaluate_ablation_nsv",
+      "kind": "evaluate_ablation",
+      "phase": 3,
+      "protocol": "nsv"
+    },
+    {
+      "experiment_id": "evaluate_rewards_nsv",
+      "kind": "evaluate_rewards",
+      "phase": 3,
+      "protocol": "nsv"
+    },
+    {
+      "experiment_id": "evaluate_risk_nsv",
+      "kind": "evaluate_risk",
+      "phase": 3,
+      "protocol": "nsv"
+    },
+    {
+      "experiment_id": "evaluate_external_nsv",
+      "kind": "evaluate_external",
+      "phase": 3,
+      "protocol": "nsv"
+    },
+    {
+      "experiment_id": "evaluate_cost_nsv",
+      "kind": "evaluate_cost",
+      "phase": 3,
+      "protocol": "nsv"
+    },
+    {
+      "experiment_id": "robustness_nsv",
+      "kind": "robustness",
+      "phase": 3,
+      "protocol": "nsv"
+    },
+    {
+      "experiment_id": "knowledge_nsv",
+      "kind": "knowledge",
+      "phase": 4,
+      "protocol": "nsv"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold0_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold0_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold0_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold0_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold0_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold0_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold0_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold1_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold1_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsvf_fold1_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold1_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsvf_fold1_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold1_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsvf_fold1_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold1_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsvf_fold1_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold1_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsvf_fold1_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold1_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold2_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold2_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsvf_fold2_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold2_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsvf_fold2_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold2_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsvf_fold2_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold2_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsvf_fold2_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold2_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsvf_fold2_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold2_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold3_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold3_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsvf_fold3_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold3_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsvf_fold3_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold3_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsvf_fold3_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold3_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsvf_fold3_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold3_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsvf_fold3_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold3_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A01_without_RR_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A01_without_RR"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A02_without_disagreement_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A02_without_disagreement"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A03_without_quality_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A03_without_quality"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A04_without_morphology_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A04_without_morphology"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A05_without_cost_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A05_without_cost"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A06_without_abstention_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A06_without_abstention"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A07_without_calibration_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A07_without_calibration_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A08_without_budget_feature_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A08_without_budget_feature"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A09_without_availability_features_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A09_without_availability_features"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A11_single_classifier_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A11_single_classifier"
+    },
+    {
+      "experiment_id": "ablation_nsvf_fold4_A12_without_balanced_training_seed42",
+      "kind": "ablation",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "A12_without_balanced_training"
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_alpha_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_alpha_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_alpha_3.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_3.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_alpha_5.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "alpha_5.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_beta_0.1_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.1",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_beta_0.3_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.3",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_beta_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_beta_0.8_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "beta_0.8",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_lambda_0.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_0.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_lambda_0.25_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_0.25",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_lambda_0.5_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_0.5",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_lambda_1.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_1.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_lambda_2.0_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "lambda_2.0",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_sampling_natural_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_natural",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_sampling_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_sampling_patient_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_patient",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_sampling_patient_class_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "sampling_patient_class",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_class_balanced_reward_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "class_balanced_reward",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_cost_uniform_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "cost_uniform",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_cost_measured_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "cost_measured",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "sensitivity_nsvf_fold4_cost_hybrid_seed42",
+      "kind": "sensitivity",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "variant": "cost_hybrid",
+      "steps": 25000
+    },
+    {
+      "experiment_id": "risk_nsvf_fold4_q50_cvar_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold4_seed42",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 42
+    },
+    {
+      "experiment_id": "risk_nsvf_fold4_q50_cvar_tau0.2_seed123",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 123,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold4_seed123",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 123
+    },
+    {
+      "experiment_id": "risk_nsvf_fold4_q50_cvar_tau0.2_seed2026",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 2026,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold4_seed2026",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 2026
+    },
+    {
+      "experiment_id": "risk_nsvf_fold4_q50_cvar_tau0.2_seed3407",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 3407,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold4_seed3407",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 3407
+    },
+    {
+      "experiment_id": "risk_nsvf_fold4_q50_cvar_tau0.2_seed9527",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 9527,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "reward_confirm_nsvf_fold4_seed9527",
+      "kind": "reward_confirmation",
+      "phase": 2,
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "seed": 9527
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_mean_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "mean",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q100_mean_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 100,
+      "risk": "mean",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q200_mean_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 200,
+      "risk": "mean",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_quantile_tau0.1_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 0.1
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_quantile_tau0.2_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 0.2
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_quantile_tau0.5_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 0.5
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_quantile_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "quantile",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau0.1_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.1
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau0.5_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 0.5
+    },
+    {
+      "experiment_id": "risk_nsvf_fold0_q50_cvar_tau1.0_seed42",
+      "kind": "risk",
+      "phase": 1,
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "seed": 42,
+      "quantiles": 50,
+      "risk": "cvar",
+      "tau": 1.0
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels10_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 10,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels10_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 10,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels10_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 10,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels50_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 50,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels50_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 50,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels50_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 50,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels200_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 200,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels200_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 200,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T03_labels200_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T03",
+      "label_cap": 200,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels10_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 10,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels10_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 10,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels10_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 10,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels50_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 50,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels50_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 50,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels50_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 50,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels200_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 200,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels200_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 200,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T04_labels200_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T04",
+      "label_cap": 200,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels10_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 10,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels10_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 10,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels10_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 10,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels50_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 50,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels50_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 50,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels50_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 50,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels200_steps2000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 200,
+      "steps": 2000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels200_steps10000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 200,
+      "steps": 10000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "external_nsvf_T05_labels200_steps25000",
+      "kind": "external",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "T05",
+      "label_cap": 200,
+      "steps": 25000,
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsvf_random_cost_visible_seed42",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "random_cost_visible",
+      "seed": 42,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsvf_random_cost_visible_seed123",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "random_cost_visible",
+      "seed": 123,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsvf_random_cost_visible_seed2026",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "random_cost_visible",
+      "seed": 2026,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsvf_random_cost_blind_seed42",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "random_cost_blind",
+      "seed": 42,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsvf_random_cost_blind_seed123",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "random_cost_blind",
+      "seed": 123,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsvf_random_cost_blind_seed2026",
+      "kind": "cost",
+      "phase": 1,
+      "protocol": "nsvf",
+      "group": "random_cost_blind",
+      "seed": 2026,
+      "dataset": "MIT-BIH"
+    },
+    {
+      "experiment_id": "cost_nsvf_target_finetuned_seed42",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsvf",
+      "group": "target_finetuned",
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsvf_target_finetuned_seed123",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsvf",
+      "group": "target_finetuned",
+      "seed": 123,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsvf_target_finetuned_seed2026",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsvf",
+      "group": "target_finetuned",
+      "seed": 2026,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsvf_target_scratch_seed42",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsvf",
+      "group": "target_scratch",
+      "seed": 42,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsvf_target_scratch_seed123",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsvf",
+      "group": "target_scratch",
+      "seed": 123,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "cost_nsvf_target_scratch_seed2026",
+      "kind": "cost",
+      "phase": 2,
+      "protocol": "nsvf",
+      "group": "target_scratch",
+      "seed": 2026,
+      "dataset": "INCART"
+    },
+    {
+      "experiment_id": "evaluate_ablation_nsvf",
+      "kind": "evaluate_ablation",
+      "phase": 3,
+      "protocol": "nsvf"
+    },
+    {
+      "experiment_id": "evaluate_rewards_nsvf",
+      "kind": "evaluate_rewards",
+      "phase": 3,
+      "protocol": "nsvf"
+    },
+    {
+      "experiment_id": "evaluate_risk_nsvf",
+      "kind": "evaluate_risk",
+      "phase": 3,
+      "protocol": "nsvf"
+    },
+    {
+      "experiment_id": "evaluate_external_nsvf",
+      "kind": "evaluate_external",
+      "phase": 3,
+      "protocol": "nsvf"
+    },
+    {
+      "experiment_id": "evaluate_cost_nsvf",
+      "kind": "evaluate_cost",
+      "phase": 3,
+      "protocol": "nsvf"
+    },
+    {
+      "experiment_id": "robustness_nsvf",
+      "kind": "robustness",
+      "phase": 3,
+      "protocol": "nsvf"
+    },
+    {
+      "experiment_id": "knowledge_nsvf",
+      "kind": "knowledge",
+      "phase": 4,
+      "protocol": "nsvf"
+    },
+    {
+      "experiment_id": "llm_fixed_tasks_real_provider",
+      "kind": "llm",
+      "phase": 3,
+      "protocol": "nsvf"
+    }
+  ],
+  "resources": {
+    "workers": 2,
+    "torch_threads_per_worker": 2,
+    "knowledge_workers": 1
+  },
+  "selection": "local 25k sensitivity screens in every outer fold; alpha/beta/lambda chosen only with that fold validation; independent confirmation uses locally locked budget",
+  "stability": "RR h2 AUROC>=.60 and increment>=.02 in3/5 seeds and3/5 folds before confirmatory direction interpretation",
+  "primary_gate": "primary_pipeline Completed and independent row verification before extended studies"
+}

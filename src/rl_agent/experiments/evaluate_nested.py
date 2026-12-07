@@ -49,20 +49,22 @@ def operating_points(calibration,outer,classes,reward=None):
     return points
 
 
-def evaluate_method(source,policy,folder,protocol,fold,name,seed,env_config=None,reward=None):
+def evaluate_method(source,policy,folder,protocol,fold,name,seed,env_config=None,reward=None,complete_trajectories=False):
     if (folder/'metrics.json').exists():
         saved=read(folder/'metrics.json')
         if saved['cache_sha256']!=source.manifest['cache_sha256'] or saved.get('env_config',{})!=(env_config or {}):raise ValueError('Evaluation provenance changed')
-        return saved
+        if not complete_trajectories or (folder/'trajectories/manifest.json').exists():return saved
     started=datetime.now(timezone.utc).isoformat()
     outer=indices_for(source,'outer_evaluation');cal=indices_for(source,'calibration')
-    native,rows=evaluate_batch(policy,source,outer,env_config=env_config,reward=reward)
+    native,rows=evaluate_batch(policy,source,outer,env_config=env_config,reward=reward,
+        trace_folder=folder/'trajectories' if complete_trajectories else None)
     forced,forced_rows=evaluate_batch(policy,source,outer,force_classification=True,env_config=env_config,reward=reward)
     _,calibration=evaluate_batch(policy,source,cal,force_classification=True,env_config=env_config,reward=reward)
     points=operating_points(calibration,forced_rows,source.manifest['classes'],reward)
     support=native['coverage_by_class'].get('F',{})
     f=native['per_class'].get('F',{})
     value={'status':'Completed','protocol':protocol,'method':name,'outer_fold':fold,'seed':seed,
+        'dataset':source.manifest.get('dataset','MIT-BIH'),
         'patient_count':len(set(source.groups[outer])),'sample_count':len(outer),'F_support':support.get('n',0),
         'macro_f1':native['macro_f1'],'balanced_accuracy':native['balanced_accuracy'],
         'F_recall_accepted':f.get('recall'),'F_coverage':support.get('accepted',0)/support['n'] if support.get('n',0)>0 else None,
@@ -106,7 +108,7 @@ def main():
             for name,policy in selected:
                 seed=int(name.split('_seed')[-1]) if '_seed' in name else 42
                 method=name.split('_seed')[0]
-                result=evaluate_method(source,policy,root/'evaluation'/name,protocol,fold,method,seed)
+                result=evaluate_method(source,policy,root/'evaluation'/name,protocol,fold,method,seed,complete_trajectories=name.startswith('M_'))
                 print(protocol,fold,name,result['macro_f1'],result['coverage'],flush=True)
             from .counterfactual import oracle_batch_rows
             oracle_path=root/'evaluation/R02_FullInformationOracle/predictions.json'

@@ -1,5 +1,6 @@
 """Vectorized execution of the same finite evidence MDP for natural-distribution CV."""
 import time
+from pathlib import Path
 import numpy as np
 import torch
 from ..envs.action_registry import DIMS,PREDICTORS,COSTS,NAMES
@@ -7,6 +8,7 @@ from ..policies.dqn import NeuralPolicy,action_values
 from ..policies.baselines import FixedPolicy,RulePolicy,RandomPolicy
 from ..training.evaluation import metrics
 from ..envs.reward import RewardConfig
+from ..common import write
 
 
 def observe(evidence,executed,remaining,budget,steps,cost,costs,hide=()):
@@ -55,18 +57,21 @@ def select(policy,obs,mask,p,count,rng,forced=False):
     return chosen,None
 
 
-def evaluate_batch(policy,source,indices,budget=.5,reward=None,env_config=None,force_classification=False,batch_size=2048,seed=42):
+def evaluate_batch(policy,source,indices,budget=.5,reward=None,env_config=None,force_classification=False,batch_size=2048,seed=42,trace_folder=None):
     reward=reward or RewardConfig();config=env_config or {};costs=np.array(config.get('costs',COSTS))
     disabled=config.get('disabled',());hide=config.get('hide_features',())
     if config.get('observation_uncalibrated') and not hasattr(source,'raw_arrays'):
         with np.load(source.folder/'uncalibrated.npz',allow_pickle=False) as z:source.raw_arrays={k:z[k].copy() for k in z.files}
     rng=np.random.default_rng(seed);rows=[]
+    if trace_folder is not None:
+        trace_folder=Path(trace_folder);trace_folder.mkdir(parents=True,exist_ok=True)
     for start in range(0,len(indices),batch_size):
         ids=np.asarray(indices[start:start+batch_size]);n=len(ids);t=time.perf_counter()
         evidence={a:source.arrays[f'tool_{a}'][ids] for a in range(7)}
         obs_evidence={a:source.raw_arrays[f'tool_{a}'][ids] if a in (0,1,2,4) else evidence[a] for a in range(7)} if config.get('observation_uncalibrated') else None
         executed=np.zeros((n,7),bool);done=np.zeros(n,bool);accepted=np.zeros(n,bool)
         remaining=np.full(n,budget);cost=np.zeros(n);steps=np.zeros(n);paths=[[] for _ in ids]
+        trace=[]
         while not done.all():
             obs,p,count,entropy=observe(evidence,executed,remaining,budget,steps,cost,costs,hide)
             if obs_evidence is not None:obs=observe(obs_evidence,executed,remaining,budget,steps,cost,costs,hide)[0]
@@ -77,8 +82,21 @@ def evaluate_batch(policy,source,indices,budget=.5,reward=None,env_config=None,f
             if force_classification:mask[:,8]=False
             mask[done]=False;mask[done,8]=True
             if not mask.any(1).all():raise ValueError('Empty action mask under configured forced budget')
-            actions,_=select(policy,obs,mask,p,count,rng,force_classification)
+            actions,q_values=select(policy,obs,mask,p,count,rng,force_classification)
             active=~done
+            if trace_folder is not None:
+                quantiles=np.empty((int(active.sum()),9,0),np.float32)
+                if isinstance(policy,NeuralPolicy):
+                    with torch.inference_mode():quantiles=policy.model(torch.from_numpy(obs[active])).numpy()
+                labels=source.arrays['label'][ids[active]];selected=actions[active]
+                step_reward=np.array([-reward.cost_lambda*costs[a] if a<7 else reward.terminal(int(pred),int(y),a==7)
+                    for a,pred,y in zip(selected,p[active].argmax(1),labels)])
+                trace.append({'heartbeat_id':source.ids[ids[active]],'patient_group':source.groups[ids[active]],
+                    'source_index':ids[active],'ground_truth':labels,'states':obs[active].copy(),'action_masks':mask[active].copy(),
+                    'actions':selected.copy(),'step':steps[active].astype(np.int32).copy(),
+                    'q_values':q_values[active] if q_values is not None else np.empty((int(active.sum()),0),np.float32),
+                    'quantile_values':quantiles,'rewards':step_reward.astype(np.float32),
+                    'tool_costs':np.array([costs[a] if a<7 else 0. for a in selected],np.float32)})
             for i in np.flatnonzero(active):paths[i].append(NAMES[actions[i]])
             steps[active]+=1
             for a in range(7):
@@ -87,6 +105,8 @@ def evaluate_batch(policy,source,indices,budget=.5,reward=None,env_config=None,f
             remaining=np.maximum(0,budget-cost)
             if steps.max()>8:raise RuntimeError('Finite MDP step bound exceeded')
         _,p,count,_=observe(evidence,executed,remaining,budget,steps,cost,costs,hide)
+        if trace_folder is not None:
+            np.savez_compressed(trace_folder/f'batch_{start:07d}.npz',**{k:np.concatenate([v[k] for v in trace]) for k in trace[0]})
         predicted=p.argmax(1);elapsed=(time.perf_counter()-t)*1000/n
         for i,index in enumerate(ids):
             label=source.label(index);prediction=int(predicted[i]) if count[i] else None
@@ -99,4 +119,8 @@ def evaluate_batch(policy,source,indices,budget=.5,reward=None,env_config=None,f
     classes=source.manifest.get('classes',list('NSVF'));result=metrics(rows,classes)
     result['patients']={g:metrics([r for r in rows if r['patient_group']==g],classes) for g in sorted(set(source.groups[indices]))}
     result['latency_scope']='amortized vectorized cached policy evaluation, not single-beat live latency'
+    if trace_folder is not None:
+        write(trace_folder/'manifest.json',{'status':'Completed','cases':len(indices),'state_dim':82,
+            'cache_sha256':source.manifest.get('cache_sha256'),'actions':NAMES,'risk':getattr(policy,'risk',None),'tau':getattr(policy,'tau',None),
+            'scope':'all actually visited pre-action states, masks, Q/quantile outputs, step rewards and action costs; IDs and offline expert targets are separate arrays and never policy inputs'})
     return result,rows

@@ -1,6 +1,6 @@
 """Actual retraining for state/tool/sampler ablations; paired post-hoc masks separate."""
 import argparse
-from ..common import ARTIFACTS,read,write
+from ..common import ROOT,ARTIFACTS,read,write
 from ..envs.reward import RewardConfig
 from ..training.train import train
 from ..policies.dqn import NeuralPolicy
@@ -29,13 +29,13 @@ def run(protocol,fold,name,seed=42,evaluate=False):
         if (folder/'result.json').exists():return read(folder/'result.json')
         return train(source,folder,'double_dqn',steps,seed,config=cfg,reward=reward,resume=(folder/'resume.pt').exists())
     task(f'ablation_{protocol}_fold{fold}_{name}_seed{seed}',{'stage':'ablation_retrain','protocol':protocol,'outer_fold':fold,'seed':seed,
-         'ablation':name,'config':cfg,'reward':vars(reward),'cache_sha256':source.manifest['cache_sha256']},work)
+         'ablation':name,'config':cfg,'reward':vars(reward),'cache_sha256':source.manifest['cache_sha256'],'result_path':str(folder.relative_to(ROOT))},work)
     if evaluate:
         env={k:v for k,v in cfg['env_config'].items() if k not in ('sampling','class_reward_weights')}
         evaluate_method(source,NeuralPolicy.load(folder/'best.pt'),folder/'evaluation',protocol,fold,name,seed,env_config=env)
         # Frozen full-agent intervention, scientifically different from retraining.
         full=ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/runs'/f'double_dqn_seed{seed}/best.pt'
-        if full.is_file():evaluate_method(source,NeuralPolicy.load(full),folder/'posthoc_evaluation',protocol,fold,name+'_posthoc',seed,env_config=env)
+        if full.is_file() and spec.get('env') and name!='A12_without_balanced_training':evaluate_method(source,NeuralPolicy.load(full),folder/'posthoc_evaluation',protocol,fold,name+'_posthoc',seed,env_config=env)
 
 
 if __name__=='__main__':
