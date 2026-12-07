@@ -39,8 +39,8 @@ def metrics(rows,classes=('N','S','V','F')):
         result.update(accuracy=None, macro_f1=None, balanced_accuracy=None, aurc_accepted=None,
                       risk_coverage=[], brier_accepted=None, ece_accepted=None, per_class={}, confusion_matrix=[])
     for key in ("cost", "tool_calls", "episode_length", "reward", "latency_ms", "estimated_tool_latency_ms"):
-        values = [r[key] for r in rows]
-        result[f"average_{key}"] = float(np.mean(values))
+        values = [r[key] for r in rows if r[key] is not None]
+        result[f"average_{key}"] = float(np.mean(values)) if values else None
     result["p50_latency_ms"] = float(np.median([r["latency_ms"] for r in rows]))
     result["p95_latency_ms"] = float(np.quantile([r["latency_ms"] for r in rows], .95))
     result["coverage_by_class"] = {c: {"n": sum(r["label"] == i for r in rows),

@@ -37,11 +37,21 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
     random.seed(seed)
     rng = np.random.default_rng(seed)
     reward = reward or RewardConfig()
-    env = CachedECGAnalysisEnv(source, indices_for(source, "policy_train"), budget=cfg["budget"],
+    train_ids=indices_for(source,"policy_train")
+    if cfg.get('training_ids') is not None:
+        requested=np.asarray(cfg['training_ids'],dtype=int)
+        if not set(requested).issubset(set(train_ids)):raise ValueError('Few-shot IDs exceed policy fitting partition')
+        train_ids=requested
+    env = CachedECGAnalysisEnv(source, train_ids, budget=cfg["budget"],
                                reward=reward, patient_balanced=True,**cfg.get('env_config',{}))
     network = dict(quantiles=cfg["quantiles"] if algorithm == "qr_dqn" else 1,
                    dueling=algorithm == "dueling_double_dqn")
     online = QNetwork(**network)
+    if cfg.get('initial_checkpoint'):
+        initial=torch.load(cfg['initial_checkpoint'],map_location='cpu',weights_only=True)
+        if initial['network']!=network:raise ValueError('Policy transfer architecture mismatch')
+        if sha256(cfg['initial_checkpoint'])!=cfg['initial_checkpoint_sha256']:raise ValueError('Initial policy hash changed')
+        online.load_state_dict(initial['state_dict'])
     target = copy.deepcopy(online).eval()
     optimizer = torch.optim.Adam(online.parameters(), lr=cfg["learning_rate"])
     replay = ReplayBuffer(cfg["buffer_size"], OBSERVATION_DIM, seed)
@@ -49,7 +59,7 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
     start_step, best_score, history, episode_returns, episode_return = 0, -float("inf"), [], [], 0.
     provenance = {"algorithm": algorithm, "seed": seed, "steps": steps, "config": cfg,
                   "reward": vars(reward), "cache_sha256": source.manifest["cache_sha256"],
-                  "protocol": source.manifest["protocol"], "selection": "maximum mean validation utility; tie keeps earlier checkpoint"}
+                  "protocol": source.manifest["protocol"], "selection": cfg.get('selection_metric',"maximum mean validation utility; tie keeps earlier checkpoint")}
     if (output / "protocol.json").exists():
         from ..common import read
         if read(output / "protocol.json") != provenance:
@@ -139,7 +149,11 @@ def train(source, output, algorithm="double_dqn", steps=25000, seed=42, config=N
             if step % cfg.get('validation_interval',1000) == 0 or step == steps:
                 policy = NeuralPolicy(online, cfg["risk"], cfg["tau"])
                 evaluation_env={k:v for k,v in cfg.get('env_config',{}).items() if k not in ('sampling','class_reward_weights')}
-                result, validation_rows, _ = evaluate(policy, source, validation, cfg["budget"], reward,env_config=evaluation_env)
+                if cfg.get('validation_backend')=='batch':
+                    from ..experiments.batch_evaluation import evaluate_batch
+                    result,validation_rows=evaluate_batch(policy,source,validation,cfg['budget'],reward,env_config=evaluation_env)
+                else:
+                    result, validation_rows, _ = evaluate(policy, source, validation, cfg["budget"], reward,env_config=evaluation_env)
                 score = result["average_reward"]
                 if cfg.get('selection_metric')=='class_mean_utility':
                     score=float(np.mean([np.mean([r['reward'] for r in validation_rows if r['label']==k]) for k in sorted({r['label'] for r in validation_rows})]))

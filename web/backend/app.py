@@ -19,6 +19,8 @@ from .schemas import BatchRequest, BeatRequest, CompareRequest
 from .inference_report import build_analysis_report
 from .heartbeat_hunter import HunterService, create_router
 from .rhythm_lab import create_rhythm_router
+from .rl_agent import create_agent_router
+from .rl_research import create_research_v2_router
 
 ROOT = Path(__file__).resolve().parents[2]
 logging.basicConfig(level=os.getenv("ECG_LOG_LEVEL", "INFO"),
@@ -45,6 +47,8 @@ app.add_middleware(CORSMiddleware, allow_origins=origins, allow_credentials=Fals
 game_service = HunterService(service.store, Path(os.getenv("ECG_HUNTER_DATABASE", str(ROOT / "web/runtime/heartbeat_hunter.sqlite3"))))
 app.include_router(create_router(game_service))
 app.include_router(create_rhythm_router(service))
+app.include_router(create_agent_router(service))
+app.include_router(create_research_v2_router())
 
 
 @app.get("/api/research/summary", tags=["科研结果"])

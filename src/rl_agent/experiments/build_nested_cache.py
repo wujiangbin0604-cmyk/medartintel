@@ -23,10 +23,12 @@ def ids_for(data,patients):
     return np.flatnonzero(np.isin(data['subject_group'],patients))
 
 
-def fit_and_predict(data,fit_ids,target_ids,folder,classes,epochs,seed,smoke=False):
+def fit_and_predict(data,fit_ids,target_ids,folder,classes,epochs,seed,smoke=False,init_folder=None):
     folder.mkdir(parents=True,exist_ok=True)
     settings={'fit_id_hash':digest(data['sample_id'][fit_ids].tolist()),'target_id_hash':digest(data['sample_id'][target_ids].tolist()),
               'classes':classes,'epochs':epochs,'seed':seed,'smoke':smoke}
+    if init_folder is not None:
+        settings['initial_neural_hashes']={name:sha256(init_folder/f'{name}.pt') for name in ('A0','A2')}
     if (folder/'completed.json').exists():
         saved=read(folder/'completed.json')
         if saved['settings']!=settings:raise ValueError('Base model protocol changed')
@@ -53,7 +55,12 @@ def fit_and_predict(data,fit_ids,target_ids,folder,classes,epochs,seed,smoke=Fal
     counts=np.bincount(data['label'][fit_ids],minlength=len(classes))
     weight=torch.tensor(len(fit_ids)/(len(classes)*counts),dtype=torch.float32)
     for name,action in [('A0',0),('A2',4)]:
-        net=make_model(name,len(classes));optimizer=torch.optim.Adam(net.parameters(),lr=.001,weight_decay=1e-5)
+        net=make_model(name,len(classes))
+        if init_folder is not None:
+            initial=torch.load(init_folder/f'{name}.pt',map_location='cpu',weights_only=True)
+            if initial['classes']!=classes:raise ValueError('Transfer class space mismatch')
+            net.load_state_dict(initial['state_dict'])
+        optimizer=torch.optim.Adam(net.parameters(),lr=.001,weight_decay=1e-5)
         criterion=torch.nn.CrossEntropyLoss(weight=weight)
         history=[];x=torch.from_numpy(xf);r=torch.from_numpy(rf);y=torch.from_numpy(data['label'][fit_ids])
         t=time.perf_counter()

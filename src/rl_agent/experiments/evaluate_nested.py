@@ -1,0 +1,104 @@
+"""Natural full-outer evaluation after validation-selected checkpoints are frozen."""
+import argparse
+import numpy as np
+from scipy.stats import beta
+from ..common import ARTIFACTS,read,write,sha256
+from ..data.patient_split import indices_for
+from ..policies.dqn import NeuralPolicy
+from ..training.evaluation import metrics
+from ..envs.reward import RewardConfig
+from .run_nested_cv import source_for,SEEDS,ALGORITHMS,update_status
+from .run_baselines import methods
+from .batch_evaluation import evaluate_batch
+
+
+def selective_rows(rows,threshold,reward=None):
+    reward=reward or RewardConfig()
+    result=[]
+    for row in rows:
+        accepted=row['probabilities'] is not None and max(row['probabilities'])>=threshold
+        result.append({**row,'accepted':accepted,
+            'reward':reward.terminal(row['prediction'],row['label'],accepted)-reward.cost_lambda*row['cost']})
+    return result
+
+
+def operating_points(calibration,outer,classes,reward=None):
+    confidence=np.array([max(r['probabilities']) for r in calibration])
+    errors=np.array([r['prediction']!=r['label'] for r in calibration])
+    points=[]
+    for coverage in (.5,.7,.9,1.):
+        threshold=float(np.quantile(confidence,1-coverage)) if coverage<1 else 0.
+        m=metrics(selective_rows(outer,threshold,reward),classes)
+        points.append({'type':'fixed_calibration_coverage','target':coverage,'threshold':threshold,'metrics':m})
+    thresholds=np.unique(np.quantile(confidence,np.linspace(0,1,51)))
+    for risk in (.05,.1,.2):
+        feasible=[]
+        for threshold in thresholds:
+            accepted=confidence>=threshold;n=int(accepted.sum());wrong=int(errors[accepted].sum())
+            upper=float(beta.ppf(.95,wrong+1,n-wrong)) if wrong<n else 1.
+            if upper<=risk:feasible.append((n,float(threshold),upper))
+        if feasible:
+            n,threshold,upper=max(feasible)
+            m=metrics(selective_rows(outer,threshold,reward),classes)
+            points.append({'type':'calibration_risk_bound','target':risk,'threshold':threshold,'calibration_upper':upper,'metrics':m,
+                           'scope':'binomial calibration description; no unseen-patient medical risk guarantee'})
+        else:points.append({'type':'calibration_risk_bound','target':risk,'status':'NoFeasibleCalibrationThreshold'})
+    return points
+
+
+def evaluate_method(source,policy,folder,protocol,fold,name,seed,env_config=None,reward=None):
+    if (folder/'metrics.json').exists():return read(folder/'metrics.json')
+    outer=indices_for(source,'outer_evaluation');cal=indices_for(source,'calibration')
+    native,rows=evaluate_batch(policy,source,outer,env_config=env_config,reward=reward)
+    forced,forced_rows=evaluate_batch(policy,source,outer,force_classification=True,env_config=env_config,reward=reward)
+    _,calibration=evaluate_batch(policy,source,cal,force_classification=True,env_config=env_config,reward=reward)
+    points=operating_points(calibration,forced_rows,source.manifest['classes'],reward)
+    support=native['coverage_by_class'].get('F',{})
+    f=native['per_class'].get('F',{})
+    value={'status':'Completed','protocol':protocol,'method':name,'outer_fold':fold,'seed':seed,
+        'patient_count':len(set(source.groups[outer])),'sample_count':len(outer),'F_support':support.get('n',0),
+        'macro_f1':native['macro_f1'],'balanced_accuracy':native['balanced_accuracy'],
+        'F_recall_accepted':f.get('recall'),'F_coverage':support.get('accepted',0)/support['n'] if support.get('n',0)>0 else None,
+        'F_recall_all':sum(r['accepted'] and r['prediction']==3 and r['label']==3 for r in rows)/support['n'] if support.get('n',0)>0 else None,
+        'F_recall_forced':forced['per_class'].get('F',{}).get('recall'),
+        'coverage':native['coverage'],'selective_risk':native['selective_risk'],'aurc':forced['aurc_accepted'],
+        'ece':forced['ece_accepted'],'brier':forced['brier_accepted'],'average_tool_calls':native['average_tool_calls'],
+        'average_tool_cost':native['average_cost'],'mean_reward':native['average_reward'],
+        'latency':native['average_latency_ms'],'native':native,'forced':forced,'operating_points':points,
+        'cache_sha256':source.manifest['cache_sha256'],'split_sha256':source.manifest['split_sha256'],
+        'model_hashes':source.manifest['checkpoint_hashes'],
+        'confidence_protocol':'forced complete cohort max acquired-ensemble probability; stable descending order; AURC mean cumulative error',
+        'env_config':env_config or {},'reward':vars(reward) if reward else None}
+    write(folder/'predictions.json',rows);write(folder/'forced_predictions.json',forced_rows);write(folder/'metrics.json',value)
+    return value
+
+
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--protocol',choices=['nsv','nsvf','both'],default='both');args=parser.parse_args()
+    for protocol in (['nsv','nsvf'] if args.protocol=='both' else [args.protocol]):
+        # Evaluation waits for every prespecified main run, preventing outer-driven selection.
+        for fold in range(5):
+            for algorithm in ALGORITHMS:
+                for seed in SEEDS:
+                    result=ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/runs'/f'{algorithm}_seed{seed}/result.json'
+                    if not result.exists() or read(result)['status']!='Completed':raise RuntimeError('Freeze all main runs before outer evaluation')
+        for fold in range(5):
+            source=source_for(protocol,fold);root=ARTIFACTS/'nested_v2'/protocol/f'fold{fold}'
+            selected=methods(source,root/'baselines')
+            for algorithm in ALGORITHMS:
+                for seed in SEEDS:
+                    checkpoint=root/'runs'/f'{algorithm}_seed{seed}/best.pt'
+                    if sha256(checkpoint)!=read(checkpoint.parent/'result.json')['checkpoint_sha256']:raise ValueError('Policy checkpoint changed')
+                    policy=NeuralPolicy.load(checkpoint);selected.append((f'M_{algorithm}_seed{seed}',policy))
+                    if algorithm=='qr_dqn':
+                        risk=NeuralPolicy.load(checkpoint);risk.risk='cvar';risk.tau=.2;selected.append((f'M_cvar_qr_dqn_seed{seed}',risk))
+            for name,policy in selected:
+                seed=int(name.split('_seed')[-1]) if '_seed' in name else 42
+                method=name.split('_seed')[0]
+                result=evaluate_method(source,policy,root/'evaluation'/name,protocol,fold,method,seed)
+                print(protocol,fold,name,result['macro_f1'],result['coverage'],flush=True)
+    from .aggregate_results import main as aggregate
+    aggregate();update_status()
+
+
+if __name__=='__main__':main()

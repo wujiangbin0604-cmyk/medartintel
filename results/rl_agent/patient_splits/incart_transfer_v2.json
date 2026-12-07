@@ -1,0 +1,124 @@
+{
+  "version": "incart-patient-transfer-v2",
+  "seed": 20261207,
+  "source_sha256": "c0a3d7bfcda482e03f87b53467fe48759dcf1ddcc61f6c6fa39954db603f3710",
+  "partitions": {
+    "base_adaptation": [
+      "incart_patient_19",
+      "incart_patient_8",
+      "incart_patient_13",
+      "incart_patient_10",
+      "incart_patient_15",
+      "incart_patient_28",
+      "incart_patient_3",
+      "incart_patient_24"
+    ],
+    "policy_train": [
+      "incart_patient_17",
+      "incart_patient_21",
+      "incart_patient_2",
+      "incart_patient_12",
+      "incart_patient_26",
+      "incart_patient_9"
+    ],
+    "policy_validation": [
+      "incart_patient_32",
+      "incart_patient_30",
+      "incart_patient_1",
+      "incart_patient_23"
+    ],
+    "calibration": [
+      "incart_patient_5",
+      "incart_patient_25",
+      "incart_patient_18",
+      "incart_patient_16"
+    ],
+    "outer_evaluation": [
+      "incart_patient_11",
+      "incart_patient_7",
+      "incart_patient_27",
+      "incart_patient_20",
+      "incart_patient_29",
+      "incart_patient_22",
+      "incart_patient_6",
+      "incart_patient_14",
+      "incart_patient_31",
+      "incart_patient_4"
+    ]
+  },
+  "supports": {
+    "base_adaptation": [
+      37188,
+      1679,
+      4872,
+      18
+    ],
+    "policy_train": [
+      26630,
+      30,
+      2967,
+      83
+    ],
+    "policy_validation": [
+      16238,
+      163,
+      3488,
+      56
+    ],
+    "calibration": [
+      26477,
+      14,
+      1605,
+      33
+    ],
+    "outer_evaluation": [
+      46253,
+      65,
+      6973,
+      29
+    ]
+  },
+  "attempt": 1,
+  "label_budgets_per_class": [
+    10,
+    50,
+    200
+  ],
+  "interaction_budgets": [
+    2000,
+    10000,
+    25000
+  ],
+  "seed_policy": 42,
+  "source_fold": 0,
+  "source_algorithm": "dqn",
+  "groups": {
+    "T01": [
+      "frozen",
+      "frozen"
+    ],
+    "T02": [
+      "adapted",
+      "frozen"
+    ],
+    "T03": [
+      "frozen",
+      "finetuned"
+    ],
+    "T04": [
+      "adapted",
+      "finetuned"
+    ],
+    "T05": [
+      "scratch",
+      "scratch"
+    ]
+  },
+  "selection": "fixed count-only development role partition; original external outer patients unchanged; no model results consulted",
+  "neural_adaptation": "CNN and Fusion initialize source weights; fit a new scaler on target base-adaptation labels only; 12 epochs",
+  "classical_adaptation": "LR and RF refit on the same target labels for T02/T04 and T05; no warm-start claim",
+  "frozen_calibration": "T01/T03 preserve source scaler and source temperatures",
+  "adapted_calibration": "T02/T04/T05 use independent target calibration patients only",
+  "budget_scope": "per-class caps; report actual rare-class labels and actual unique adaptation patients; training and evaluation natural patients remain disjoint",
+  "split_sha256": "798030bca24b9db178f4ca104967ef8cf37c5b5246c16c19849c17f4b111e97f"
+}

@@ -40,7 +40,7 @@ def task(task_id,metadata,work):
 
 def config():
     return {'env_config':{'sampling':'patient_class'},'validation_sampling':'class_stratified',
-            'selection_metric':'class_mean_utility','validation_interval':5000}
+            'selection_metric':'class_mean_utility','validation_interval':5000,'validation_backend':'batch'}
 
 
 def source_for(protocol,fold):return EvidenceCache.load(ARTIFACTS/'nested_v2'/protocol/f'fold{fold}/cache')
@@ -98,6 +98,7 @@ def run_train(protocol,fold,algorithm,seed,steps):
         return train(source,folder,algorithm,steps,seed,config=config(),resume=(folder/'resume.pt').exists())
     return task(f'train_{protocol}_fold{fold}_{algorithm}_seed{seed}',{'stage':'train','protocol':protocol,'outer_fold':fold,'algorithm':algorithm,'seed':seed,
            'steps':steps,'split_sha256':source.manifest['split_sha256'],'cache_sha256':source.manifest['cache_sha256'],
+           'training_source_sha256':sha256(ROOT/'src/rl_agent/training/train.py'),
            'model_hashes':source.manifest['checkpoint_hashes'],'reward':{'correct':1,'incorrect':2,'abstention':.3,'cost_lambda':1},
            'config':config(),'result_path':str(folder.relative_to(ROOT))},work)
 

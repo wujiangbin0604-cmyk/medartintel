@@ -58,14 +58,18 @@ def select(policy,obs,mask,p,count,rng,forced=False):
 def evaluate_batch(policy,source,indices,budget=.5,reward=None,env_config=None,force_classification=False,batch_size=2048,seed=42):
     reward=reward or RewardConfig();config=env_config or {};costs=np.array(config.get('costs',COSTS))
     disabled=config.get('disabled',());hide=config.get('hide_features',())
+    if config.get('observation_uncalibrated') and not hasattr(source,'raw_arrays'):
+        with np.load(source.folder/'uncalibrated.npz',allow_pickle=False) as z:source.raw_arrays={k:z[k].copy() for k in z.files}
     rng=np.random.default_rng(seed);rows=[]
     for start in range(0,len(indices),batch_size):
         ids=np.asarray(indices[start:start+batch_size]);n=len(ids);t=time.perf_counter()
         evidence={a:source.arrays[f'tool_{a}'][ids] for a in range(7)}
+        obs_evidence={a:source.raw_arrays[f'tool_{a}'][ids] if a in (0,1,2,4) else evidence[a] for a in range(7)} if config.get('observation_uncalibrated') else None
         executed=np.zeros((n,7),bool);done=np.zeros(n,bool);accepted=np.zeros(n,bool)
         remaining=np.full(n,budget);cost=np.zeros(n);steps=np.zeros(n);paths=[[] for _ in ids]
         while not done.all():
             obs,p,count,entropy=observe(evidence,executed,remaining,budget,steps,cost,costs,hide)
+            if obs_evidence is not None:obs=observe(obs_evidence,executed,remaining,budget,steps,cost,costs,hide)[0]
             mask=np.ones((n,9),bool)
             for a in range(7):mask[:,a]=~executed[:,a]&(remaining+1e-8>=costs[a])&np.isfinite(evidence[a]).any(1)
             mask[:,4]&=executed[:,3];mask[:,7]=count>0
@@ -90,7 +94,7 @@ def evaluate_batch(policy,source,indices,budget=.5,reward=None,env_config=None,f
                'prediction':prediction,'probabilities':p[i].astype(float).tolist() if count[i] else None,'accepted':bool(accepted[i]),
                'cost':float(cost[i]),'tool_calls':int(executed[i].sum()),'episode_length':int(steps[i]),
                'reward':reward.terminal(prediction,label,bool(accepted[i]))-reward.cost_lambda*cost[i],
-               'latency_ms':elapsed,'estimated_tool_latency_ms':sum(source.manifest.get('tool_latency',{}).get(str(a),{}).get('p50_ms',0) for a in np.flatnonzero(executed[i])),
+               'latency_ms':elapsed,'estimated_tool_latency_ms':sum(source.manifest['tool_latency'][str(a)]['p50_ms'] for a in np.flatnonzero(executed[i])) if source.manifest.get('tool_latency') else None,
                'path':paths[i]})
     classes=source.manifest.get('classes',list('NSVF'));result=metrics(rows,classes)
     result['patients']={g:metrics([r for r in rows if r['patient_group']==g],classes) for g in sorted(set(source.groups[indices]))}
