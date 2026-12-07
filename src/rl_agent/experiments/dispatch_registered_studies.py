@@ -48,6 +48,24 @@ def run_one(job):
         return {"experiment_id": job["experiment_id"], "status": "Failed", "error": f"{type(exc).__name__}: {exc}", "log": str(log.relative_to(ROOT))}
 
 
+def json_safe(value):
+    """Convert artifact return values into state-file-safe JSON data."""
+    if isinstance(value, Path):
+        return str(value)
+    if isinstance(value, dict):
+        return {str(key): json_safe(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_safe(item) for item in value]
+    if value is None or isinstance(value, (str, int, float, bool)):
+        return value
+    if hasattr(value, "item"):
+        try:
+            return json_safe(value.item())
+        except (ValueError, TypeError):
+            pass
+    return str(value)
+
+
 def dispatch(jobs, workers, completed):
     pending = [job for job in jobs if status_of(job) != "Completed"]
     for job in jobs:
@@ -65,7 +83,7 @@ def dispatch(jobs, workers, completed):
             except Exception as exc:
                 result = {"experiment_id": job["experiment_id"], "status": "Failed", "error": f"{type(exc).__name__}: {exc}"}
             completed[result["experiment_id"]] = result["status"]
-            write(STATE, {"status": "Running", "completed": completed, "last_result": result})
+            write(STATE, json_safe({"status": "Running", "completed": completed, "last_result": result}))
             print(result["status"], result["experiment_id"], result.get("error", ""), flush=True)
             if result["status"] != "Completed":
                 failures.append(result)
