@@ -11,14 +11,14 @@ from src.rl_agent.common import ROOT,read,sha256,write
 
 def selected(update=False):
     tracked=set(subprocess.check_output(['git','ls-files','-z'],cwd=ROOT).decode('utf-8').split('\0'))
-    folders=['src','configs','checkpoints','data','research_extensions','results','reports','figures','web/backend',
+    folders=['src','configs','checkpoints','data','research_extensions','results','reports','figures','experiments','web/backend',
              'web/frontend/src','web/frontend/public','web/frontend/dist','web/frontend/scripts','web/frontend/tests','web/docs','deploy','tests','docs','paper']
     paths=set()
-    exclude={'.git','.venv','node_modules','__pycache__','.umi','.umi-production','runtime','browser-artifacts','tasks','tensorboard_from_history'}
+    exclude={'.git','.venv','node_modules','__pycache__','.umi','.umi-production','runtime','browser-artifacts','tasks','logs','tensorboard_from_history'}
     for folder in folders:
         if update and folder=='data':continue
         for path in (ROOT/folder).rglob('*'):
-            if not path.is_file() or set(path.parts)&exclude or path.suffix in ('.pyc','.sqlite3','.sqlite3-wal','.sqlite3-shm','.log','.pem','.key'):continue
+            if not path.is_file() or set(path.parts)&exclude or path.name.endswith('.tmp') or path.suffix in ('.pyc','.sqlite3','.sqlite3-wal','.sqlite3-shm','.log','.pem','.key'):continue
             rel=path.relative_to(ROOT).as_posix()
             if path.name.startswith('.env'):continue
             if rel.startswith('paper/') and rel not in tracked and not rel.startswith(('paper/draft/MedArtIntel_V7','paper/references/')):continue
