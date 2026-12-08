@@ -1,0 +1,906 @@
+{
+  "status": "Completed",
+  "comparisons": [
+    {
+      "protocol": "nsv",
+      "method": "B01_LR",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.6376185592619666,
+      "ci95": [
+        -0.9746800232217968,
+        -0.32300247741282867
+      ],
+      "wilcoxon_p": 0.0007294246461242437,
+      "paired_rank_biserial": -0.615931721194879,
+      "holm_adjusted_p": 0.030635835137218237
+    },
+    {
+      "protocol": "nsv",
+      "method": "B02_RF",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.20163984013173605,
+      "ci95": [
+        0.026796744946250315,
+        0.40759559588054095
+      ],
+      "wilcoxon_p": 0.0006844939780421555,
+      "paired_rank_biserial": 0.6187766714082503,
+      "holm_adjusted_p": 0.029433241055812687
+    },
+    {
+      "protocol": "nsv",
+      "method": "B03_CNN",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.603292933094637,
+      "ci95": [
+        -0.9294338219023413,
+        -0.2958410722887313
+      ],
+      "wilcoxon_p": 0.0028327552863629535,
+      "paired_rank_biserial": -0.55049786628734,
+      "holm_adjusted_p": 0.09631367973634042
+    },
+    {
+      "protocol": "nsv",
+      "method": "B05_Ensemble",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.24141302282470029,
+      "ci95": [
+        -0.4276891891521771,
+        -0.08279135725463961
+      ],
+      "wilcoxon_p": 0.0009368814789922908,
+      "paired_rank_biserial": -0.604551920341394,
+      "holm_adjusted_p": 0.03841214063868392
+    },
+    {
+      "protocol": "nsv",
+      "method": "B06_AllTools",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.3214130228247003,
+      "ci95": [
+        -0.5076891891521771,
+        -0.16279135725463972
+      ],
+      "wilcoxon_p": 4.364090273156762e-05,
+      "paired_rank_biserial": -0.7268847795163584,
+      "holm_adjusted_p": 0.002312967844773084
+    },
+    {
+      "protocol": "nsv",
+      "method": "B07_Random",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.667718552314086,
+      "ci95": [
+        -0.8145641227943826,
+        -0.4975178068646512
+      ],
+      "wilcoxon_p": 1.264706952497363e-07,
+      "paired_rank_biserial": -0.8862019914651493,
+      "holm_adjusted_p": 7.335300324484706e-06
+    },
+    {
+      "protocol": "nsv",
+      "method": "B08_Rule",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.4896055383870027,
+      "ci95": [
+        -0.7851065627521526,
+        -0.2087283165690844
+      ],
+      "wilcoxon_p": 0.0016086057148640975,
+      "paired_rank_biserial": -0.5789473684210527,
+      "holm_adjusted_p": 0.0627356228796998
+    },
+    {
+      "protocol": "nsv",
+      "method": "B09_Greedy",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.9387432980771427,
+      "ci95": [
+        -1.1608579097406344,
+        -0.6970626988235721
+      ],
+      "wilcoxon_p": 1.5555997379124165e-08,
+      "paired_rank_biserial": -0.9260312944523471,
+      "holm_adjusted_p": 9.333598427474499e-07
+    },
+    {
+      "protocol": "nsv",
+      "method": "B10_Supervised",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.17082829952555417,
+      "ci95": [
+        -0.32588635473631605,
+        -0.03388774790977566
+      ],
+      "wilcoxon_p": 0.006529042570036836,
+      "paired_rank_biserial": -0.5049786628733998,
+      "holm_adjusted_p": 0.19587127710110508
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.7233348769328917,
+      "ci95": [
+        -0.8920800969343821,
+        -0.5233410958926177
+      ],
+      "wilcoxon_p": 8.218921720981598e-07,
+      "paired_rank_biserial": -0.8435277382645804,
+      "holm_adjusted_p": 4.520406946539879e-05
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.1200419438382545,
+      "ci95": [
+        -0.447954620191927,
+        0.24021085030174455
+      ],
+      "wilcoxon_p": 0.6653440464724554,
+      "paired_rank_biserial": -0.08392603129445235,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.2337293385458887,
+      "ci95": [
+        -0.5339349398783726,
+        0.08891097639830783
+      ],
+      "wilcoxon_p": 0.27429112170648295,
+      "paired_rank_biserial": -0.20910384068278806,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.2154084211442512,
+      "ci95": [
+        0.04421361404423119,
+        0.36660977105267073
+      ],
+      "wilcoxon_p": 0.005618049297481775,
+      "paired_rank_biserial": 0.5135135135135135,
+      "holm_adjusted_p": 0.17415952822193503
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.5525065774073374,
+      "ci95": [
+        -0.7743930266346338,
+        -0.30059820811005905
+      ],
+      "wilcoxon_p": 0.0005642504402203485,
+      "paired_rank_biserial": -0.6273115220483642,
+      "holm_adjusted_p": 0.025391269809915684
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.11204688067066043,
+      "ci95": [
+        -0.20526259427274368,
+        -0.0344734895909429
+      ],
+      "wilcoxon_p": 0.0011958314280491322,
+      "paired_rank_biserial": -0.5931721194879089,
+      "holm_adjusted_p": 0.04783325712196529
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.4912460524239766,
+      "ci95": [
+        0.2015704673564953,
+        0.8008019573836239
+      ],
+      "wilcoxon_p": 0.01519277501211036,
+      "paired_rank_biserial": 0.45376955903271693,
+      "holm_adjusted_p": 0.36462660029064864
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.3775586577163425,
+      "ci95": [
+        0.12301451231292419,
+        0.6526382770302552
+      ],
+      "wilcoxon_p": 0.029801455457345583,
+      "paired_rank_biserial": 0.40825035561877665,
+      "holm_adjusted_p": 0.5662276536895661
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.8266964174064821,
+      "ci95": [
+        0.582285002689345,
+        1.0570678171603722
+      ],
+      "wilcoxon_p": 3.1478703022003174e-07,
+      "paired_rank_biserial": 0.8662873399715505,
+      "holm_adjusted_p": 1.7628073692321777e-05
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.0587814188548938,
+      "ci95": [
+        -0.0564804564050171,
+        0.1752803284272074
+      ],
+      "wilcoxon_p": 0.31604794978920836,
+      "paired_rank_biserial": 0.19203413940256045,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.11244401961089037,
+      "ci95": [
+        -0.21406108413033237,
+        -0.022148381296546525
+      ],
+      "wilcoxon_p": 0.0025367570342496037,
+      "paired_rank_biserial": -0.5561877667140825,
+      "holm_adjusted_p": 0.08878649619873613
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.4908489134837466,
+      "ci95": [
+        0.2114301968140621,
+        0.7967469572288699
+      ],
+      "wilcoxon_p": 0.02534491643018555,
+      "paired_rank_biserial": 0.41963015647226176,
+      "holm_adjusted_p": 0.5322432450338965
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.3771615187761126,
+      "ci95": [
+        0.14464939307792196,
+        0.6305826616857613
+      ],
+      "wilcoxon_p": 0.031012726394692436,
+      "paired_rank_biserial": 0.40540540540540543,
+      "holm_adjusted_p": 0.5662276536895661
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.8262992784662524,
+      "ci95": [
+        0.5975720473435762,
+        1.0413015700280948
+      ],
+      "wilcoxon_p": 1.264706952497363e-07,
+      "paired_rank_biserial": 0.8862019914651493,
+      "holm_adjusted_p": 7.335300324484706e-06
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.058384279914663814,
+      "ci95": [
+        -0.022496128298032467,
+        0.14979454365484426
+      ],
+      "wilcoxon_p": 0.6224952509219293,
+      "paired_rank_biserial": 0.0953058321479374,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.12792512704345646,
+      "ci95": [
+        -0.23739152582819786,
+        -0.0239142874428245
+      ],
+      "wilcoxon_p": 0.0021441297431010753,
+      "paired_rank_biserial": -0.5647226173541963,
+      "holm_adjusted_p": 0.07718867075163871
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.4753678060511806,
+      "ci95": [
+        0.20294698707997996,
+        0.774294152515079
+      ],
+      "wilcoxon_p": 0.013285016742884181,
+      "paired_rank_biserial": 0.4623044096728307,
+      "holm_adjusted_p": 0.33212541857210454
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.3616804113435464,
+      "ci95": [
+        0.1308724269049518,
+        0.6013721366835133
+      ],
+      "wilcoxon_p": 0.02333608386106789,
+      "paired_rank_biserial": 0.42532005689900426,
+      "holm_adjusted_p": 0.5133938449434936
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.8108181710336863,
+      "ci95": [
+        0.5979201678367108,
+        1.0095418487340495
+      ],
+      "wilcoxon_p": 7.243943400681019e-08,
+      "paired_rank_biserial": 0.8975817923186344,
+      "holm_adjusted_p": 4.273926606401801e-06
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.042903172482097754,
+      "ci95": [
+        -0.05036172932448481,
+        0.13979815930232373
+      ],
+      "wilcoxon_p": 0.4642457077279687,
+      "paired_rank_biserial": 0.14082503556187767,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "R01_ExpectedDP",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.0805457772036301,
+      "ci95": [
+        -0.17859857105246219,
+        0.009696410979086238
+      ],
+      "wilcoxon_p": 0.016591070889262483,
+      "paired_rank_biserial": -0.4480796586059744,
+      "holm_adjusted_p": 0.3815946304530371
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B01_LR",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.7340687895009584,
+      "ci95": [
+        -1.1182509911183156,
+        -0.32319696629811817
+      ],
+      "wilcoxon_p": 0.0017049971938831732,
+      "paired_rank_biserial": -0.5761024182076814,
+      "holm_adjusted_p": 0.06478989336756058
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B02_RF",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.5050096116478106,
+      "ci95": [
+        0.23734074051666879,
+        0.8087764811801023
+      ],
+      "wilcoxon_p": 0.0001306539779761806,
+      "paired_rank_biserial": 0.6870554765291608,
+      "holm_adjusted_p": 0.006532698898809031
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B03_CNN",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.326842068859211,
+      "ci95": [
+        -0.6689978766565345,
+        -0.0006710922375766613
+      ],
+      "wilcoxon_p": 0.06755298051575664,
+      "paired_rank_biserial": -0.3456614509246088,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B05_Ensemble",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.021785994029277563,
+      "ci95": [
+        -0.149031524612828,
+        0.22714791188450506
+      ],
+      "wilcoxon_p": 0.10051859231316485,
+      "paired_rank_biserial": -0.31152204836415365,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B06_AllTools",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.058214005970722585,
+      "ci95": [
+        -0.2290315246128281,
+        0.14714791188450493
+      ],
+      "wilcoxon_p": 0.009171640980639495,
+      "paired_rank_biserial": -0.4850640113798009,
+      "holm_adjusted_p": 0.26597758843854535
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B07_Random",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.3827427320104426,
+      "ci95": [
+        -0.6248291637332701,
+        -0.1069973248757235
+      ],
+      "wilcoxon_p": 0.005340199393685907,
+      "paired_rank_biserial": -0.5163584637268848,
+      "holm_adjusted_p": 0.17088638059794903
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B08_Rule",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.3495191909996782,
+      "ci95": [
+        -0.647543746042366,
+        -0.04830846981984215
+      ],
+      "wilcoxon_p": 0.009171640980639495,
+      "paired_rank_biserial": -0.4850640113798009,
+      "holm_adjusted_p": 0.26597758843854535
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B09_Greedy",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.5966253123973676,
+      "ci95": [
+        -0.8750024918029341,
+        -0.2954839108671276
+      ],
+      "wilcoxon_p": 0.00035424670204520226,
+      "paired_rank_biserial": -0.647226173541963,
+      "holm_adjusted_p": 0.016295348294079304
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B10_Supervised",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.09642835445668008,
+      "ci95": [
+        -0.07772474885902096,
+        0.302785240468018
+      ],
+      "wilcoxon_p": 0.42841404819046147,
+      "paired_rank_biserial": -0.15220483641536273,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.43328169726624394,
+      "ci95": [
+        -0.719136642406988,
+        -0.11362881069190368
+      ],
+      "wilcoxon_p": 0.01007952104555443,
+      "paired_rank_biserial": -0.4793741109530583,
+      "holm_adjusted_p": 0.2721470682299696
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.10643962840703289,
+      "ci95": [
+        -0.4398072360745473,
+        0.24426685483583077
+      ],
+      "wilcoxon_p": 0.893285383383045,
+      "paired_rank_biserial": -0.02702702702702703,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.0837625062665656,
+      "ci95": [
+        -0.3818498884918665,
+        0.23053362314779552
+      ],
+      "wilcoxon_p": 0.45513832481810823,
+      "paired_rank_biserial": -0.14366998577524892,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.1633436151311238,
+      "ci95": [
+        0.005070721270051816,
+        0.30398555750210976
+      ],
+      "wilcoxon_p": 0.02534491643018555,
+      "paired_rank_biserial": 0.41963015647226176,
+      "holm_adjusted_p": 0.5322432450338965
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.529710051722924,
+      "ci95": [
+        -0.7137443304425416,
+        -0.32112529326426265
+      ],
+      "wilcoxon_p": 4.736710980068892e-05,
+      "paired_rank_biserial": -0.7240398293029872,
+      "holm_adjusted_p": 0.002463089709635824
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.1638828584510156,
+      "ci95": [
+        -0.39636026302760274,
+        0.07717725592875585
+      ],
+      "wilcoxon_p": 0.05667693595751189,
+      "paired_rank_biserial": -0.35988620199146515,
+      "holm_adjusted_p": 0.9635079112777021
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.16295921040819536,
+      "ci95": [
+        -0.046409748581057446,
+        0.3909148902868654
+      ],
+      "wilcoxon_p": 0.5112330088595627,
+      "paired_rank_biserial": 0.12660028449502134,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.18563633254866263,
+      "ci95": [
+        -0.00618596990944316,
+        0.38449005444146067
+      ],
+      "wilcoxon_p": 0.10705992698785849,
+      "paired_rank_biserial": 0.3058321479374111,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.43274245394635213,
+      "ci95": [
+        0.22569444367404407,
+        0.6360883745053794
+      ],
+      "wilcoxon_p": 0.0006420698773581535,
+      "paired_rank_biserial": 0.6216216216216216,
+      "holm_adjusted_p": 0.028251074603758752
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.2603112129076957,
+      "ci95": [
+        -0.40249633500120496,
+        -0.13130959390291513
+      ],
+      "wilcoxon_p": 6.53609458822757e-05,
+      "paired_rank_biserial": -0.7126600284495022,
+      "holm_adjusted_p": 0.0033334082399960607
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.14752767838537037,
+      "ci95": [
+        -0.33171984836750357,
+        0.06085235630650245
+      ],
+      "wilcoxon_p": 0.003912558066076599,
+      "paired_rank_biserial": -0.5334281650071123,
+      "holm_adjusted_p": 0.12911441618052777
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.17931439047384065,
+      "ci95": [
+        -0.054755602417439854,
+        0.42371285736707726
+      ],
+      "wilcoxon_p": 0.4197080938902218,
+      "paired_rank_biserial": 0.155049786628734,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.2019915126143079,
+      "ci95": [
+        0.010987904690243851,
+        0.3847612504075963
+      ],
+      "wilcoxon_p": 0.0800417212449247,
+      "paired_rank_biserial": 0.3314366998577525,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.44909763401199737,
+      "ci95": [
+        0.2466045418831623,
+        0.6438946441328629
+      ],
+      "wilcoxon_p": 0.00015153083950281143,
+      "paired_rank_biserial": 0.6813655761024182,
+      "holm_adjusted_p": 0.00742501113563776
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.2439560328420504,
+      "ci95": [
+        -0.3656811538851914,
+        -0.13118978072249635
+      ],
+      "wilcoxon_p": 0.00017539653345011175,
+      "paired_rank_biserial": -0.6756756756756757,
+      "holm_adjusted_p": 0.008419033605605364
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.26615596393645313,
+      "ci95": [
+        -0.48113361879071675,
+        -0.03285367248144638
+      ],
+      "wilcoxon_p": 0.01007952104555443,
+      "paired_rank_biserial": -0.4793741109530583,
+      "holm_adjusted_p": 0.2721470682299696
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "reference": "B03_CNN",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.060686104922757875,
+      "ci95": [
+        -0.17470887017462103,
+        0.3154059614808385
+      ],
+      "wilcoxon_p": 0.9643358970351983,
+      "paired_rank_biserial": 0.00995732574679943,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "reference": "B08_Rule",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.08336322706322515,
+      "ci95": [
+        -0.13508801908486306,
+        0.30754912808482177
+      ],
+      "wilcoxon_p": 0.6871866595320171,
+      "paired_rank_biserial": 0.07823613086770982,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "reference": "B09_Greedy",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": 0.3304693484609146,
+      "ci95": [
+        0.1577291622415013,
+        0.5036743919108501
+      ],
+      "wilcoxon_p": 0.0019133702298859134,
+      "paired_rank_biserial": 0.5704125177809388,
+      "holm_adjusted_p": 0.0707946985057788
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "reference": "B10_Supervised",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.3625843183931332,
+      "ci95": [
+        -0.48644745796843564,
+        -0.23376828473899028
+      ],
+      "wilcoxon_p": 6.7362707341089845e-06,
+      "paired_rank_biserial": -0.786628733997155,
+      "holm_adjusted_p": 0.00036375861964188516
+    },
+    {
+      "protocol": "nsvf",
+      "method": "R01_ExpectedDP",
+      "reference": "B04_Fusion",
+      "estimand": "equal-patient task utility, seeds averaged within patient; patient CI excludes seed uncertainty",
+      "patients": 37,
+      "mean_difference": -0.4864777489150526,
+      "ci95": [
+        -0.7127270785112638,
+        -0.24776887573583545
+      ],
+      "wilcoxon_p": 0.00018856643873732537,
+      "paired_rank_biserial": -0.6728307254623044,
+      "holm_adjusted_p": 0.008862622620654292
+    }
+  ],
+  "family": "all prespecified protocol/method comparisons: all vs B04, RL additionally vs CNN, rule, greedy and supervised; joint Holm correction"
+}

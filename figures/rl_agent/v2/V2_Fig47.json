@@ -1,0 +1,567 @@
+{
+  "id": "V2_Fig47",
+  "title": "Patient generalization",
+  "caption": "Patient-level Macro F1; patients are the unit of display, not individual beats.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/formal_summary/patient_results.csv": "d899d6a12fbb50b2950b07fa5b50b0b02e91c091087aa88c2d653db47ebeea7a"
+  },
+  "rows": [
+    {
+      "patient": "subject_100",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4881539439838159
+    },
+    {
+      "patient": "subject_100",
+      "method": "M_dqn",
+      "macro_f1": 0.6398214882204594
+    },
+    {
+      "patient": "subject_100",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.38848849986737904
+    },
+    {
+      "patient": "subject_101",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4312267122837806
+    },
+    {
+      "patient": "subject_101",
+      "method": "M_dqn",
+      "macro_f1": 0.41139554614457
+    },
+    {
+      "patient": "subject_101",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.35941335319619555
+    },
+    {
+      "patient": "subject_103",
+      "method": "M_double_dqn",
+      "macro_f1": 0.2990195363160233
+    },
+    {
+      "patient": "subject_103",
+      "method": "M_dqn",
+      "macro_f1": 0.28067390945680304
+    },
+    {
+      "patient": "subject_103",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.3231992691163129
+    },
+    {
+      "patient": "subject_105",
+      "method": "M_double_dqn",
+      "macro_f1": 0.27642630418124625
+    },
+    {
+      "patient": "subject_105",
+      "method": "M_dqn",
+      "macro_f1": 0.28388363573258507
+    },
+    {
+      "patient": "subject_105",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.23198261408101245
+    },
+    {
+      "patient": "subject_106",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4957893665791787
+    },
+    {
+      "patient": "subject_106",
+      "method": "M_dqn",
+      "macro_f1": 0.49715940148817783
+    },
+    {
+      "patient": "subject_106",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.4315009258134216
+    },
+    {
+      "patient": "subject_108",
+      "method": "M_double_dqn",
+      "macro_f1": 0.38596859832155606
+    },
+    {
+      "patient": "subject_108",
+      "method": "M_dqn",
+      "macro_f1": 0.2686928931432889
+    },
+    {
+      "patient": "subject_108",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.2648515954444403
+    },
+    {
+      "patient": "subject_109",
+      "method": "M_double_dqn",
+      "macro_f1": 0.020037544710954456
+    },
+    {
+      "patient": "subject_109",
+      "method": "M_dqn",
+      "macro_f1": 0.0882938422678921
+    },
+    {
+      "patient": "subject_109",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.11075070639812776
+    },
+    {
+      "patient": "subject_112",
+      "method": "M_double_dqn",
+      "macro_f1": 0.14874733168416204
+    },
+    {
+      "patient": "subject_112",
+      "method": "M_dqn",
+      "macro_f1": 0.28908714499121657
+    },
+    {
+      "patient": "subject_112",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.12951559934318554
+    },
+    {
+      "patient": "subject_113",
+      "method": "M_double_dqn",
+      "macro_f1": 0.2491022446659837
+    },
+    {
+      "patient": "subject_113",
+      "method": "M_dqn",
+      "macro_f1": 0.24935765531842763
+    },
+    {
+      "patient": "subject_113",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.24868522703807666
+    },
+    {
+      "patient": "subject_114",
+      "method": "M_double_dqn",
+      "macro_f1": 0.5625648871976224
+    },
+    {
+      "patient": "subject_114",
+      "method": "M_dqn",
+      "macro_f1": 0.6086507081819118
+    },
+    {
+      "patient": "subject_114",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.533915460432886
+    },
+    {
+      "patient": "subject_115",
+      "method": "M_double_dqn",
+      "macro_f1": 0.07669185041489368
+    },
+    {
+      "patient": "subject_115",
+      "method": "M_dqn",
+      "macro_f1": 0.1524590961977879
+    },
+    {
+      "patient": "subject_115",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.16417325068440686
+    },
+    {
+      "patient": "subject_117",
+      "method": "M_double_dqn",
+      "macro_f1": 0.21610944639148588
+    },
+    {
+      "patient": "subject_117",
+      "method": "M_dqn",
+      "macro_f1": 0.13927565392354124
+    },
+    {
+      "patient": "subject_117",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.0617816091954023
+    },
+    {
+      "patient": "subject_118",
+      "method": "M_double_dqn",
+      "macro_f1": 0.2940404443841686
+    },
+    {
+      "patient": "subject_118",
+      "method": "M_dqn",
+      "macro_f1": 0.27378331348999124
+    },
+    {
+      "patient": "subject_118",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.3329939711977432
+    },
+    {
+      "patient": "subject_119",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4999508679986898
+    },
+    {
+      "patient": "subject_119",
+      "method": "M_dqn",
+      "macro_f1": 0.4997736274001702
+    },
+    {
+      "patient": "subject_119",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.4949584571685378
+    },
+    {
+      "patient": "subject_121",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4663410660353874
+    },
+    {
+      "patient": "subject_121",
+      "method": "M_dqn",
+      "macro_f1": 0.5496898707930213
+    },
+    {
+      "patient": "subject_121",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.4496968267249383
+    },
+    {
+      "patient": "subject_122",
+      "method": "M_double_dqn",
+      "macro_f1": 0.24743291008579113
+    },
+    {
+      "patient": "subject_122",
+      "method": "M_dqn",
+      "macro_f1": 0.24891302074538038
+    },
+    {
+      "patient": "subject_122",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.24995918367346937
+    },
+    {
+      "patient": "subject_124",
+      "method": "M_double_dqn",
+      "macro_f1": 0.48061403078200654
+    },
+    {
+      "patient": "subject_124",
+      "method": "M_dqn",
+      "macro_f1": 0.5377720304706195
+    },
+    {
+      "patient": "subject_124",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.46064841399652307
+    },
+    {
+      "patient": "subject_200",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4690799310271593
+    },
+    {
+      "patient": "subject_200",
+      "method": "M_dqn",
+      "macro_f1": 0.5334307985989247
+    },
+    {
+      "patient": "subject_200",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.4126225216475439
+    },
+    {
+      "patient": "subject_201_202",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4874873295248297
+    },
+    {
+      "patient": "subject_201_202",
+      "method": "M_dqn",
+      "macro_f1": 0.39259210823432905
+    },
+    {
+      "patient": "subject_201_202",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.3253255878884232
+    },
+    {
+      "patient": "subject_203",
+      "method": "M_double_dqn",
+      "macro_f1": 0.36596519897538193
+    },
+    {
+      "patient": "subject_203",
+      "method": "M_dqn",
+      "macro_f1": 0.31279242606553226
+    },
+    {
+      "patient": "subject_203",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.3176870810952657
+    },
+    {
+      "patient": "subject_205",
+      "method": "M_double_dqn",
+      "macro_f1": 0.5556847076396153
+    },
+    {
+      "patient": "subject_205",
+      "method": "M_dqn",
+      "macro_f1": 0.58665885137054
+    },
+    {
+      "patient": "subject_205",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.5434848046467586
+    },
+    {
+      "patient": "subject_207",
+      "method": "M_double_dqn",
+      "macro_f1": 0.15919060447694972
+    },
+    {
+      "patient": "subject_207",
+      "method": "M_dqn",
+      "macro_f1": 0.20795615272012968
+    },
+    {
+      "patient": "subject_207",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.14854446047679387
+    },
+    {
+      "patient": "subject_209",
+      "method": "M_double_dqn",
+      "macro_f1": 0.46489264477395753
+    },
+    {
+      "patient": "subject_209",
+      "method": "M_dqn",
+      "macro_f1": 0.44134905642742445
+    },
+    {
+      "patient": "subject_209",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.5057618748666491
+    },
+    {
+      "patient": "subject_210",
+      "method": "M_double_dqn",
+      "macro_f1": 0.3733704813923798
+    },
+    {
+      "patient": "subject_210",
+      "method": "M_dqn",
+      "macro_f1": 0.3893558214093504
+    },
+    {
+      "patient": "subject_210",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.3520377035621012
+    },
+    {
+      "patient": "subject_213",
+      "method": "M_double_dqn",
+      "macro_f1": 0.3193621491764169
+    },
+    {
+      "patient": "subject_213",
+      "method": "M_dqn",
+      "macro_f1": 0.31332525138843575
+    },
+    {
+      "patient": "subject_213",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.34525762048259234
+    },
+    {
+      "patient": "subject_214",
+      "method": "M_double_dqn",
+      "macro_f1": 0.3558886826609388
+    },
+    {
+      "patient": "subject_214",
+      "method": "M_dqn",
+      "macro_f1": 0.23105002830892668
+    },
+    {
+      "patient": "subject_214",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.3274013990831226
+    },
+    {
+      "patient": "subject_215",
+      "method": "M_double_dqn",
+      "macro_f1": 0.2607633038576078
+    },
+    {
+      "patient": "subject_215",
+      "method": "M_dqn",
+      "macro_f1": 0.20754305939180773
+    },
+    {
+      "patient": "subject_215",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.1802989911307609
+    },
+    {
+      "patient": "subject_220",
+      "method": "M_double_dqn",
+      "macro_f1": 0.32904963254012337
+    },
+    {
+      "patient": "subject_220",
+      "method": "M_dqn",
+      "macro_f1": 0.3366963986251693
+    },
+    {
+      "patient": "subject_220",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.35005308745760944
+    },
+    {
+      "patient": "subject_221",
+      "method": "M_double_dqn",
+      "macro_f1": 0.4847035504761898
+    },
+    {
+      "patient": "subject_221",
+      "method": "M_dqn",
+      "macro_f1": 0.48455017279724694
+    },
+    {
+      "patient": "subject_221",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.4714668530295151
+    },
+    {
+      "patient": "subject_222",
+      "method": "M_double_dqn",
+      "macro_f1": 0.30619838429293733
+    },
+    {
+      "patient": "subject_222",
+      "method": "M_dqn",
+      "macro_f1": 0.30919410529721486
+    },
+    {
+      "patient": "subject_222",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.19483155446208775
+    },
+    {
+      "patient": "subject_223",
+      "method": "M_double_dqn",
+      "macro_f1": 0.6782856661155601
+    },
+    {
+      "patient": "subject_223",
+      "method": "M_dqn",
+      "macro_f1": 0.6455868702479147
+    },
+    {
+      "patient": "subject_223",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.6166431354659088
+    },
+    {
+      "patient": "subject_228",
+      "method": "M_double_dqn",
+      "macro_f1": 0.5003242644751211
+    },
+    {
+      "patient": "subject_228",
+      "method": "M_dqn",
+      "macro_f1": 0.5108320152992321
+    },
+    {
+      "patient": "subject_228",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.4689419402043116
+    },
+    {
+      "patient": "subject_230",
+      "method": "M_double_dqn",
+      "macro_f1": 0.3667239531334154
+    },
+    {
+      "patient": "subject_230",
+      "method": "M_dqn",
+      "macro_f1": 0.4277819576940162
+    },
+    {
+      "patient": "subject_230",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.4321854078307412
+    },
+    {
+      "patient": "subject_231",
+      "method": "M_double_dqn",
+      "macro_f1": 0.43245966145603376
+    },
+    {
+      "patient": "subject_231",
+      "method": "M_dqn",
+      "macro_f1": 0.49214038531736265
+    },
+    {
+      "patient": "subject_231",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.3465648854961832
+    },
+    {
+      "patient": "subject_232",
+      "method": "M_double_dqn",
+      "macro_f1": 0.2651128653488169
+    },
+    {
+      "patient": "subject_232",
+      "method": "M_dqn",
+      "macro_f1": 0.14603371920975172
+    },
+    {
+      "patient": "subject_232",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.12079196017183255
+    },
+    {
+      "patient": "subject_233",
+      "method": "M_double_dqn",
+      "macro_f1": 0.43677708549515665
+    },
+    {
+      "patient": "subject_233",
+      "method": "M_dqn",
+      "macro_f1": 0.4221700785983029
+    },
+    {
+      "patient": "subject_233",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.42401529705107854
+    },
+    {
+      "patient": "subject_234",
+      "method": "M_double_dqn",
+      "macro_f1": 0.5400355168673852
+    },
+    {
+      "patient": "subject_234",
+      "method": "M_dqn",
+      "macro_f1": 0.47623731526663465
+    },
+    {
+      "patient": "subject_234",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.41341746943803737
+    }
+  ],
+  "png_dpi": 300
+}

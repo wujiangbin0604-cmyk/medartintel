@@ -1,0 +1,4 @@
+record_id,subject_id,split,sample_id,exclusion_reason
+208,subject_208,test,208:1,window_boundary
+208,subject_208,test,208:4,filter_edge_or_gap_guard
+208,subject_208,test,208:3034,filter_edge_or_gap_guard

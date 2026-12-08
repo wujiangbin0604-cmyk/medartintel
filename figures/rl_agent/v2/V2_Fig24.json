@@ -1,0 +1,162 @@
+{
+  "id": "V2_Fig24",
+  "title": "Tool frequency",
+  "caption": "Mean acquisition-tool calls per outer heartbeat, averaged across held-out folds and seeds.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed"
+  },
+  "rows": [
+    {
+      "protocol": "nsv",
+      "method": "B01_LR",
+      "average_tool_calls": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "B02_RF",
+      "average_tool_calls": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "B03_CNN",
+      "average_tool_calls": 1.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "B04_Fusion",
+      "average_tool_calls": 2.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "B05_Ensemble",
+      "average_tool_calls": 5.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "B06_AllTools",
+      "average_tool_calls": 7.0
+    },
+    {
+      "protocol": "nsv",
+      "method": "B07_Random",
+      "average_tool_calls": 2.601008989778099
+    },
+    {
+      "protocol": "nsv",
+      "method": "B08_Rule",
+      "average_tool_calls": 1.867873129358624
+    },
+    {
+      "protocol": "nsv",
+      "method": "B09_Greedy",
+      "average_tool_calls": 5.778805069481903
+    },
+    {
+      "protocol": "nsv",
+      "method": "B10_Supervised",
+      "average_tool_calls": 5.657493490425269
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "average_tool_calls": 1.4109271411761302
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "average_tool_calls": 3.464560649051787
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "average_tool_calls": 4.143812998235946
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "average_tool_calls": 3.522125442731044
+    },
+    {
+      "protocol": "nsv",
+      "method": "R01_ExpectedDP",
+      "average_tool_calls": 2.6394156858260347
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B01_LR",
+      "average_tool_calls": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B02_RF",
+      "average_tool_calls": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B03_CNN",
+      "average_tool_calls": 1.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B04_Fusion",
+      "average_tool_calls": 2.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B05_Ensemble",
+      "average_tool_calls": 5.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B06_AllTools",
+      "average_tool_calls": 7.0
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B07_Random",
+      "average_tool_calls": 2.6001733438979033
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B08_Rule",
+      "average_tool_calls": 2.5168222652355006
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B09_Greedy",
+      "average_tool_calls": 5.886407165523804
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B10_Supervised",
+      "average_tool_calls": 6.3720545827593265
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "average_tool_calls": 0.19328804074325823
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "average_tool_calls": 4.228069792205675
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "average_tool_calls": 4.706596248968423
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "average_tool_calls": 3.547961229644882
+    },
+    {
+      "protocol": "nsvf",
+      "method": "R01_ExpectedDP",
+      "average_tool_calls": 3.4387282381522
+    }
+  ],
+  "png_dpi": 300
+}

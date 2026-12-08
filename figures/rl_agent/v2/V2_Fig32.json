@@ -1,0 +1,1528 @@
+{
+  "id": "V2_Fig32",
+  "title": "Class conditioned transitions",
+  "caption": "Within-class action-transition probabilities, row-normalized within each fold before averaging; zero transitions are retained.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/policy_consistency_v2/nsvf/fold0/conditional_transitions.json": "484b73633f6563fe35c6ac34efde88147fa011f8a92b283e1b7bfc89cdcd3f81",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold1/conditional_transitions.json": "e6061475954975d04e451a291941e03a5ab91fedf87a5726b89aaf3a7bf8c5ab",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold2/conditional_transitions.json": "5faa73356b6bf96c4e9123e7f3d0a66ddaed089842994a286d21b78b719bcb39",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold3/conditional_transitions.json": "273223d986a35ef4d5731132f36796557c53efe9c4af3895e51c4264d683dd26",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold4/conditional_transitions.json": "1ca84aaae710e98ddb15f1bcafea4be8bf6e6393efbaefea13abc0de4b4e310a"
+  },
+  "rows": [
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ABSTAIN",
+      "probability": 0.06721763085399449
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ACCEPT",
+      "probability": 0.06776859504132231
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_RR",
+      "probability": 0.24444444444444446
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.08888888888888888
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_CNN",
+      "probability": 0.20769230769230768
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_FUSION",
+      "probability": 0.27471922017376565
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_LR",
+      "probability": 0.015384615384615385
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_RF",
+      "probability": 0.033884297520661154
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "ABSTAIN",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "ACCEPT",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.3033879781420765
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.01111111111111111
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "RUN_CNN",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "RUN_FUSION",
+      "probability": 0.42885245901639346
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "RUN_LR",
+      "probability": 0.08888888888888888
+    },
+    {
+      "class": "F",
+      "from": "ANALYZE_RR",
+      "to": "RUN_RF",
+      "probability": 0.16775956284153004
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "ABSTAIN",
+      "probability": 0.075
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "ACCEPT",
+      "probability": 0.3925320328934787
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.11669535283993115
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_RR",
+      "probability": 0.05555555555555556
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_CNN",
+      "probability": 0.10801300439854655
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_FUSION",
+      "probability": 0.061111111111111116
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_LR",
+      "probability": 0.11549053356282271
+    },
+    {
+      "class": "F",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_RF",
+      "probability": 0.07560240963855422
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "ABSTAIN",
+      "probability": 0.09586466165413535
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "ACCEPT",
+      "probability": 0.057518796992481205
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.06153846153846154
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_RR",
+      "probability": 0.1285714285714286
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "CHECK_QUALITY",
+      "probability": 0.20868517447464816
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "RUN_CNN",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "RUN_FUSION",
+      "probability": 0.18211875843454792
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "RUN_LR",
+      "probability": 0.06307113938692886
+    },
+    {
+      "class": "F",
+      "from": "RUN_CNN",
+      "to": "RUN_RF",
+      "probability": 0.2026315789473684
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "ABSTAIN",
+      "probability": 0.04
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "ACCEPT",
+      "probability": 0.31534798534798536
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "CHECK_QUALITY",
+      "probability": 0.2863247863247863
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "RUN_CNN",
+      "probability": 0.03241758241758242
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "RUN_FUSION",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "RUN_LR",
+      "probability": 0.21313797313797314
+    },
+    {
+      "class": "F",
+      "from": "RUN_FUSION",
+      "to": "RUN_RF",
+      "probability": 0.11277167277167277
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "ABSTAIN",
+      "probability": 0.02857142857142857
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "ACCEPT",
+      "probability": 0.08076923076923077
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.27399806076276667
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.16370394311570782
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "RUN_CNN",
+      "probability": 0.11442307692307692
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "RUN_FUSION",
+      "probability": 0.025
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "RUN_LR",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_LR",
+      "to": "RUN_RF",
+      "probability": 0.31353425985778927
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "ABSTAIN",
+      "probability": 0.2733333333333333
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "ACCEPT",
+      "probability": 0.2872121212121212
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "CHECK_QUALITY",
+      "probability": 0.18636363636363637
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "RUN_CNN",
+      "probability": 0.052000000000000005
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "RUN_FUSION",
+      "probability": 0.038181818181818185
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "RUN_LR",
+      "probability": 0.16290909090909092
+    },
+    {
+      "class": "F",
+      "from": "RUN_RF",
+      "to": "RUN_RF",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ABSTAIN",
+      "probability": 0.0516053662799133
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ACCEPT",
+      "probability": 0.09104118231845906
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_RR",
+      "probability": 0.3370504010459624
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.09470289665181235
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_CNN",
+      "probability": 0.1457146827945449
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_FUSION",
+      "probability": 0.12523451479562464
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_LR",
+      "probability": 0.03237127196392929
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_RF",
+      "probability": 0.12227968414975406
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "ABSTAIN",
+      "probability": 0.00010831628354796004
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "ACCEPT",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.20935753916167382
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.008597381955473602
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "RUN_CNN",
+      "probability": 0.0022293395273545328
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "RUN_FUSION",
+      "probability": 0.4161312458609069
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "RUN_LR",
+      "probability": 0.04779209991160767
+    },
+    {
+      "class": "N",
+      "from": "ANALYZE_RR",
+      "to": "RUN_RF",
+      "probability": 0.31578407729943553
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "ABSTAIN",
+      "probability": 0.12042600422750974
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "ACCEPT",
+      "probability": 0.3558574600487729
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.032345889803301636
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_RR",
+      "probability": 0.04060820946204936
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_CNN",
+      "probability": 0.19773014873274322
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_FUSION",
+      "probability": 0.08615899536674314
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_LR",
+      "probability": 0.09072497298701346
+    },
+    {
+      "class": "N",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_RF",
+      "probability": 0.07614831937186653
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "ABSTAIN",
+      "probability": 0.22585626057683905
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "ACCEPT",
+      "probability": 0.3064207645059319
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.05991888480822828
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_RR",
+      "probability": 0.007271079834051552
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "CHECK_QUALITY",
+      "probability": 0.1815502160410201
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "RUN_CNN",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "RUN_FUSION",
+      "probability": 0.09644185803660507
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "RUN_LR",
+      "probability": 0.030870860171300297
+    },
+    {
+      "class": "N",
+      "from": "RUN_CNN",
+      "to": "RUN_RF",
+      "probability": 0.09167007602602373
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "ABSTAIN",
+      "probability": 0.02873072064023292
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "ACCEPT",
+      "probability": 0.34609638856325453
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.01649258960385905
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "CHECK_QUALITY",
+      "probability": 0.29322910302378796
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "RUN_CNN",
+      "probability": 0.09941114135305917
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "RUN_FUSION",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "RUN_LR",
+      "probability": 0.14659230206552407
+    },
+    {
+      "class": "N",
+      "from": "RUN_FUSION",
+      "to": "RUN_RF",
+      "probability": 0.06944775475028227
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "ABSTAIN",
+      "probability": 0.05385131422479746
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "ACCEPT",
+      "probability": 0.07799504610008483
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.30491950762445225
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.1541262795836709
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "RUN_CNN",
+      "probability": 0.13855613386164856
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "RUN_FUSION",
+      "probability": 0.08376862852634856
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "RUN_LR",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "RUN_LR",
+      "to": "RUN_RF",
+      "probability": 0.1867830900789975
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "ABSTAIN",
+      "probability": 0.2645536886524503
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "ACCEPT",
+      "probability": 0.35151096414626004
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.01798945771469923
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "CHECK_QUALITY",
+      "probability": 0.040431392556069076
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "RUN_CNN",
+      "probability": 0.0949228619609059
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "RUN_FUSION",
+      "probability": 0.039404136548991976
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "RUN_LR",
+      "probability": 0.1911874984206235
+    },
+    {
+      "class": "N",
+      "from": "RUN_RF",
+      "to": "RUN_RF",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ABSTAIN",
+      "probability": 0.08562770562770562
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ACCEPT",
+      "probability": 0.12566469129575925
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_RR",
+      "probability": 0.37656675399393846
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.04257134451309209
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_CNN",
+      "probability": 0.1537253487253487
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_FUSION",
+      "probability": 0.17255411255411257
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_LR",
+      "probability": 0.021904761904761906
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_RF",
+      "probability": 0.021385281385281386
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "ABSTAIN",
+      "probability": 0.013131313131313133
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "ACCEPT",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.26432603686635947
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.14536541889483065
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "RUN_CNN",
+      "probability": 0.001836425353856664
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "RUN_FUSION",
+      "probability": 0.5462052541040249
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "RUN_LR",
+      "probability": 0.014065205329268863
+    },
+    {
+      "class": "S",
+      "from": "ANALYZE_RR",
+      "to": "RUN_RF",
+      "probability": 0.01507034632034632
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "ABSTAIN",
+      "probability": 0.39985107684170507
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "ACCEPT",
+      "probability": 0.11158860443402167
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.00988545643873655
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_RR",
+      "probability": 0.021568627450980392
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_CNN",
+      "probability": 0.18446564649231206
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_FUSION",
+      "probability": 0.05446688127987513
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_LR",
+      "probability": 0.053642859897632546
+    },
+    {
+      "class": "S",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_RF",
+      "probability": 0.16453084716473654
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "ABSTAIN",
+      "probability": 0.19223802580709454
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "ACCEPT",
+      "probability": 0.2562899405915685
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.02339518900343643
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "CHECK_QUALITY",
+      "probability": 0.1359004179746242
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "RUN_CNN",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "RUN_FUSION",
+      "probability": 0.00815408454408746
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "RUN_LR",
+      "probability": 0.1757889199558582
+    },
+    {
+      "class": "S",
+      "from": "RUN_CNN",
+      "to": "RUN_RF",
+      "probability": 0.20823342212333068
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "ABSTAIN",
+      "probability": 0.01590105054029859
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "ACCEPT",
+      "probability": 0.5090558393060489
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.006586646661665416
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "CHECK_QUALITY",
+      "probability": 0.1806418278092079
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "RUN_CNN",
+      "probability": 0.05949605048320904
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "RUN_FUSION",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "RUN_LR",
+      "probability": 0.17109752962716201
+    },
+    {
+      "class": "S",
+      "from": "RUN_FUSION",
+      "to": "RUN_RF",
+      "probability": 0.05722105557240812
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "ABSTAIN",
+      "probability": 0.16042257085020242
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "ACCEPT",
+      "probability": 0.0998011295361692
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.23684229012996139
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.28950722598118056
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "RUN_CNN",
+      "probability": 0.03626742369622687
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "RUN_FUSION",
+      "probability": 0.018468366979091565
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "RUN_LR",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "RUN_LR",
+      "to": "RUN_RF",
+      "probability": 0.15869099282716803
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "ABSTAIN",
+      "probability": 0.3901084034876678
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "ACCEPT",
+      "probability": 0.07338540711964159
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.13272311212814644
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "CHECK_QUALITY",
+      "probability": 0.01952530466712788
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "RUN_CNN",
+      "probability": 0.24430247484849393
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "RUN_FUSION",
+      "probability": 0.025280719493374487
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "RUN_LR",
+      "probability": 0.11467457825554787
+    },
+    {
+      "class": "S",
+      "from": "RUN_RF",
+      "to": "RUN_RF",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ABSTAIN",
+      "probability": 0.034635635792960515
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ACCEPT",
+      "probability": 0.16266965228908903
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_RR",
+      "probability": 0.19107598304407666
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.06789944163246783
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_CNN",
+      "probability": 0.29417718201912246
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_FUSION",
+      "probability": 0.10459712309145792
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_LR",
+      "probability": 0.09308135379660905
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_RF",
+      "probability": 0.05186362833421657
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "ABSTAIN",
+      "probability": 0.00321552933210814
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "ACCEPT",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.2713913852648934
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.08245270925160726
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "RUN_CNN",
+      "probability": 0.002373896831975092
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "RUN_FUSION",
+      "probability": 0.6040598648090924
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "RUN_LR",
+      "probability": 0.005660879237800454
+    },
+    {
+      "class": "V",
+      "from": "ANALYZE_RR",
+      "to": "RUN_RF",
+      "probability": 0.030845735272523267
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "ABSTAIN",
+      "probability": 0.021975027274298155
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "ACCEPT",
+      "probability": 0.1817965333599049
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.07113870493009565
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_RR",
+      "probability": 0.10907755064200622
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "CHECK_QUALITY",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_CNN",
+      "probability": 0.16738761959563492
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_FUSION",
+      "probability": 0.16807287079276634
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_LR",
+      "probability": 0.11745153792050504
+    },
+    {
+      "class": "V",
+      "from": "CHECK_QUALITY",
+      "to": "RUN_RF",
+      "probability": 0.1631001554847888
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "ABSTAIN",
+      "probability": 0.03478054835182999
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "ACCEPT",
+      "probability": 0.34661208031682855
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.08035097122252376
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "ANALYZE_RR",
+      "probability": 0.15571115370096117
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "CHECK_QUALITY",
+      "probability": 0.22162999687396767
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "RUN_CNN",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "RUN_FUSION",
+      "probability": 0.038263912620184394
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "RUN_LR",
+      "probability": 0.064805249577095
+    },
+    {
+      "class": "V",
+      "from": "RUN_CNN",
+      "to": "RUN_RF",
+      "probability": 0.05784608733660943
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "ABSTAIN",
+      "probability": 0.021005773378214763
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "ACCEPT",
+      "probability": 0.2997986148385997
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.019184963584954418
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "CHECK_QUALITY",
+      "probability": 0.2477842669619847
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "RUN_CNN",
+      "probability": 0.11666644524957251
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "RUN_FUSION",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "RUN_LR",
+      "probability": 0.11778308876020216
+    },
+    {
+      "class": "V",
+      "from": "RUN_FUSION",
+      "to": "RUN_RF",
+      "probability": 0.17777684722647175
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "ABSTAIN",
+      "probability": 0.0314823255156229
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "ACCEPT",
+      "probability": 0.15930807497616983
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.31236516752055693
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "ANALYZE_RR",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "CHECK_QUALITY",
+      "probability": 0.14753607217298245
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "RUN_CNN",
+      "probability": 0.04958414350614354
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "RUN_FUSION",
+      "probability": 0.051372820175116726
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "RUN_LR",
+      "probability": 0.0
+    },
+    {
+      "class": "V",
+      "from": "RUN_LR",
+      "to": "RUN_RF",
+      "probability": 0.24835139613340762
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "ABSTAIN",
+      "probability": 0.11332274758438074
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "ACCEPT",
+      "probability": 0.3654845847751747
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "ANALYZE_MORPHOLOGY",
+      "probability": 0.03982288046147881
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "ANALYZE_RR",
+      "probability": 0.0005018820577164366
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "CHECK_QUALITY",
+      "probability": 0.055376929056919585
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "RUN_CNN",
+      "probability": 0.10409216544287916
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "RUN_FUSION",
+      "probability": 0.0442670596631896
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "RUN_LR",
+      "probability": 0.277131750958261
+    },
+    {
+      "class": "V",
+      "from": "RUN_RF",
+      "to": "RUN_RF",
+      "probability": 0.0
+    }
+  ],
+  "png_dpi": 300
+}

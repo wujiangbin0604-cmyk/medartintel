@@ -17,7 +17,14 @@ def source():
 
 
 def test_gym_api(source):
-    check_env(CachedECGAnalysisEnv(source), skip_render_check=True)
+    env = CachedECGAnalysisEnv(source)
+    # The stock checker samples the full Discrete space and ignores the dynamic Action Mask.
+    # Override only its probe sampler so every sampled action remains legal in the current state.
+    def legal_sample(mask=None):
+        legal = np.flatnonzero(env.action_masks())
+        return int(env.np_random.choice(legal))
+    env.action_space.sample = legal_sample
+    check_env(env, skip_render_check=True)
 
 
 def test_reveal_mask_reward_and_privacy(source):

@@ -1,0 +1,119 @@
+[
+  {
+    "method": "StratifiedGroupKFold",
+    "folds": 5,
+    "outer_supports": [
+      [
+        16702,
+        380,
+        1370,
+        5
+      ],
+      [
+        15405,
+        1452,
+        1040,
+        17
+      ],
+      [
+        15207,
+        163,
+        892,
+        5
+      ],
+      [
+        15043,
+        313,
+        1216,
+        37
+      ],
+      [
+        14933,
+        443,
+        1298,
+        365
+      ]
+    ],
+    "F_evaluable_folds": 5
+  },
+  {
+    "method": "GroupKFold",
+    "folds": 5,
+    "outer_supports": [
+      [
+        14826,
+        496,
+        1511,
+        23
+      ],
+      [
+        17192,
+        67,
+        837,
+        13
+      ],
+      [
+        14736,
+        142,
+        1337,
+        377
+      ],
+      [
+        13370,
+        1557,
+        1650,
+        13
+      ],
+      [
+        17166,
+        489,
+        481,
+        3
+      ]
+    ],
+    "F_evaluable_folds": 5
+  },
+  {
+    "method": "ConstrainedGroupKFold",
+    "folds": 5,
+    "outer_supports": [
+      [
+        14696,
+        310,
+        1417,
+        366
+      ],
+      [
+        14304,
+        1512,
+        1334,
+        18
+      ],
+      [
+        16315,
+        309,
+        943,
+        18
+      ],
+      [
+        16618,
+        396,
+        992,
+        12
+      ],
+      [
+        15357,
+        224,
+        1130,
+        15
+      ]
+    ],
+    "F_evaluable_folds": 5
+  },
+  {
+    "method": "LeaveOnePatientGroupOut",
+    "folds": 37,
+    "F_evaluable_folds": 14,
+    "selection": "not selected: many single-patient folds lack rare classes"
+  }
+]

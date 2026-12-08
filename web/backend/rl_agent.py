@@ -22,6 +22,9 @@ from src.rl_agent.deployment.policy_registry import list_policies, load_policy
 from src.rl_agent.deployment.llm_provider import LLMProvider, LLMPolicy
 from research_extensions.rhythm_fusion.src.data import rhythm_at, event_positions
 from .task_scope import ScopedLiveECGAnalysisEnv
+from src.rl_agent.deployment.evidence_facts import FactRegistry
+from src.rl_agent.deployment.contracts import SessionSchema, SCHEMAS
+from src.rl_agent.deployment.task_acceptance import initial_status, requirement_met
 
 
 class SessionRequest(BaseModel):
@@ -37,6 +40,7 @@ class TaskRequest(BaseModel):
     mode: Literal["RULE_AGENT","RL_AGENT","LLM_AGENT","HYBRID_AGENT"] = "RL_AGENT"
     protocol: Literal['legacy','nsv','nsvf']='legacy'
     outer_fold:int=Field(default=0,ge=0,le=4)
+    task_kind: Literal['single_beat','compare','rr','conflict','multi_turn','report','budget','trace']='single_beat'
     required_tools:list[Literal['RUN_CNN','RUN_RF','RUN_LR','ANALYZE_RR','RUN_FUSION','CHECK_QUALITY','ANALYZE_MORPHOLOGY']]|None=Field(default=None,max_length=7)
 
 
@@ -84,7 +88,8 @@ def create_agent_router(service):
         with lock:
             task=tasks.get(task_id)
             if task is None:
-                path=ARTIFACTS/"tasks"/task_id/"task.json"
+                path=ARTIFACTS/"tasks_v3"/task_id/"task.json"
+                if not path.is_file():path=ARTIFACTS/"tasks"/task_id/"task.json"
                 # IDs are never interpreted as paths unless previously issued in this process.
                 if len(task_id)==32 and all(c in "0123456789abcdef" for c in task_id) and path.is_file():
                     task=read(path)
@@ -101,6 +106,12 @@ def create_agent_router(service):
 
     def execute(task,request):
         task_started=time.perf_counter()
+        active_stage='INITIALIZATION'
+        stage_started=task_started
+        task['stages']={}
+        task['completion']=initial_status()
+        registry=FactRegistry(task['task_id'])
+        has_previous=False
         try:
             folder=task_folder(request);c=cache(folder)
             i=c.lookup[request.heartbeat_id]
@@ -121,23 +132,32 @@ def create_agent_router(service):
                 with lock:
                     for previous_id in sessions[request.session_id]['task_ids'][-4:]:
                         previous=tasks.get(previous_id,{})
-                        if previous_id==task['task_id'] or previous.get('status')!='Completed':continue
+                        if previous_id==task['task_id'] or not previous.get('completion',{}).get('classification_completed',previous.get('status')=='Completed'):continue
+                        if previous.get('heartbeat_id')!=request.heartbeat_id:continue
                         previous_report=previous.get('report',{})
-                        compact={key:previous_report.get(key) for key in ('status','prediction','probabilities','tool_path','evidence')}
-                        compact['summary']=previous_report.get('llm_summary',{}).get('summary')
-                        conversation.extend([{'role':'user','content':previous['message']},
-                                             {'role':'assistant','content':json.dumps(compact,ensure_ascii=False)}])
+                        compact={key:previous_report.get(key) for key in ('status','prediction','probabilities','tool_path','evidence','budget','cost')}
+                        compact.update(task_id=previous_id,heartbeat_id=previous['heartbeat_id'])
+                        conversation.append({'state':compact})
+                        has_previous=True
+            if request.task_kind=='multi_turn' and not has_previous:
+                raise ValueError('Multi-turn update requires a valid previous decision for the same heartbeat')
             provider=LLMProvider(task['task_id']) if request.mode in ('HYBRID_AGENT','LLM_AGENT') else None
-            if request.mode=="HYBRID_AGENT":
+            if provider:
+                active_stage='TASK_PARSING';stage_started=time.perf_counter()
                 task["parsed_task"]=provider.parse(request.message,conversation)
                 task['llm_task_metadata']=provider.last_metadata
+                task['stages'][active_stage]={'status':'Completed','elapsed_ms':1000*(time.perf_counter()-stage_started)}
                 emit(task,'task_parsed',parsed_task=task['parsed_task'])
-            parsed=task.get('parsed_task',{});required=request.required_tools if request.required_tools is not None else parsed.get('requested_tools',[])
+            parsed=task.get('parsed_task',{});required=list(request.required_tools if request.required_tools is not None else parsed.get('requested_tools',[]))
+            if request.task_kind in ('compare','conflict'):required=list(dict.fromkeys(required+['RUN_CNN','RUN_RF']))
+            if request.task_kind=='rr':required=list(dict.fromkeys(required+['ANALYZE_RR']))
             # Explicit structured scope is authoritative; language can reduce the budget only.
             actual_budget=min(request.budget,parsed.get('requested_budget') or request.budget)
             env=ScopedLiveECGAnalysisEnv(source,budget=actual_budget,training=False,required_tools=required)
             task["waveform"]={k:signal[k] for k in ("record_id","annotation_sample","filtered_amplitude_mv","window_time_relative_seconds")}
             task["status"]="Running"
+            registry=FactRegistry(task['task_id'],c.manifest.get('classes',list('NSVF')))
+            active_stage='POLICY_EXECUTION';stage_started=time.perf_counter()
             obs,info=env.reset(seed=42)
             emit(task,"state_updated",**info)
             start=time.perf_counter()
@@ -149,6 +169,8 @@ def create_agent_router(service):
                         return
                 q,z=(policy.values(obs) if hasattr(policy,"values") else (None,None))
                 action=policy.select(obs,env.action_masks(),info)
+                if isinstance(policy,LLMPolicy):
+                    task.setdefault('llm_action_metadata',[]).append(policy.provider.last_metadata)
                 emit(task,"action_selected",step=env.steps+1,action=NAMES[action],action_mask=env.action_masks().tolist(),
                      q_values=q.tolist() if q is not None else None,quantiles=z.tolist() if z is not None and z.shape[-1]>1 else None,
                      state_summary=info["state_summary"],remaining_budget=env.remaining)
@@ -160,9 +182,16 @@ def create_agent_router(service):
                            tool_elapsed_ms=1000*(time.perf_counter()-t))
                 task["trajectory"].append(row)
                 if action<7:
+                    registry.record({'task_id':task['task_id'],'evidence_id':NAMES[action],'source_tool':NAMES[action],
+                        'status':'Completed','values':info['evidence'][NAMES[action]],'elapsed_ms':row['tool_elapsed_ms']})
+                    task['evidence_registry']=registry.export()
+                    task['completion']['tools_completed']=env.scope()['satisfied']
                     emit(task,"tool_completed",step=env.steps,action=NAMES[action],elapsed_ms=row["tool_elapsed_ms"],result=info["evidence"][NAMES[action]])
                     emit(task,"evidence_updated",step=env.steps,evidence=info["evidence"])
                 emit(task,"state_updated",step=env.steps,**info)
+            task['stages'][active_stage]={'status':'Completed','elapsed_ms':1000*(time.perf_counter()-stage_started)}
+            task['completion']['classification_completed']=True
+            task['completion']['tools_completed']=env.scope()['satisfied']
             task.update(result=info,elapsed_ms=1000*(time.perf_counter()-start))
             emit(task,"decision_completed",step=env.steps,**info)
             s=info["state_summary"]
@@ -174,23 +203,46 @@ def create_agent_router(service):
                    "model_versions":c.manifest["checkpoint_hashes"]}
             task['report']['classes']=c.manifest.get('classes',list('NSVF'))
             task['report']['calibration']='independent patient temperature calibration' if folder else 'legacy uncalibrated'
-            if request.mode in ('HYBRID_AGENT','LLM_AGENT'):
-                task["report"]["llm_summary"]=provider.report(info['evidence'],conversation,task=request.message,scope=env.scope(),classes=task['report']['classes'])
+            registry.successful.add('TASK')
+            for field,value,unit in [('cost',env.cost,'cost'),('budget',env.initial_budget,'cost'),
+                 ('remaining_budget',env.remaining,'cost'),('tool_calls',sum(x['action'] not in ('ACCEPT','ABSTAIN') for x in task['trajectory']),'count')]:
+                registry.add('CONTROLLER',field,value,unit,'TASK')
+            if task['trajectory'] and task['trajectory'][-1].get('q_values') is not None:
+                registry.successful.add('POLICY')
+                for name,value in zip(NAMES,task['trajectory'][-1]['q_values']):
+                    registry.add('RL_POLICY','action_value.'+name,value,'utility','POLICY')
+            task['evidence_registry']=registry.export()
+            task['stages']['EVIDENCE_REGISTRY']={'status':'Completed','elapsed_ms':0}
+            active_stage='REPORT_GENERATION';stage_started=time.perf_counter()
+            if provider:
+                task["report"]["llm_summary"]=provider.report(info['evidence'],conversation,task=request.message,scope=env.scope(),classes=task['report']['classes'],registry=registry)
+            else:
+                task["report"]["structured_report"]=registry.deterministic_report()
+            task['stages'][active_stage]={'status':'Completed','elapsed_ms':1000*(time.perf_counter()-stage_started)}
+            task['completion'].update(workflow_completed=True,report_completed=True,schema_valid=True,evidence_valid=True,numeric_consistent=True)
+            task['completion']['task_requirement_met']=requirement_met(request.task_kind,task,has_previous)
             task['end_to_end_ms']=1000*(time.perf_counter()-task_started)
             task['status']='Completed'
             emit(task,"report_generated",step=env.steps,report=task["report"])
         except Exception as exc:
             task.update(status="Failed",error=f"{type(exc).__name__}: {exc}")
-            emit(task,"failed",error=task["error"])
+            task['stages'][active_stage]={'status':'Failed','elapsed_ms':1000*(time.perf_counter()-stage_started),'error':task['error']}
+            if 'provider' in locals() and provider:
+                task['failed_provider_metadata']=provider.last_metadata
+            emit(task,"failed",error=task["error"],stage=active_stage,completion=task['completion'])
         finally:
             task['end_to_end_ms']=1000*(time.perf_counter()-task_started)
-            write(ARTIFACTS/"tasks"/task["task_id"]/"task.json",task)
+            write(ARTIFACTS/"tasks_v3"/task["task_id"]/"task.json",task)
 
     @router.post("/api/agent/sessions")
     def session(request:SessionRequest):
         sid=uuid4().hex
-        sessions[sid]={"session_id":sid,"title":request.title,"task_ids":[]}
+        sessions[sid]=SessionSchema(session_id=sid,title=request.title).model_dump()
         return sessions[sid]
+
+    @router.get("/api/agent/contracts")
+    def contracts():
+        return {'version':'agent-v3','schemas':{name:model.model_json_schema() for name,model in SCHEMAS.items()}}
 
     @router.get("/api/agent/samples")
     def samples(protocol:Literal['legacy','nsv','nsvf']='legacy',outer_fold:int=Query(default=0,ge=0,le=4)):
@@ -221,7 +273,8 @@ def create_agent_router(service):
             effective_policy="rule" if request.mode=="RULE_AGENT" else "llm" if request.mode=="LLM_AGENT" else request.policy_id
             t={"task_id":tid,"session_id":request.session_id,"policy_id":effective_policy,"status":"Queued",
                "message":request.message,"heartbeat_id":request.heartbeat_id,"mode":request.mode,
-               "protocol":request.protocol,"outer_fold":request.outer_fold,"events":[],"trajectory":[]}
+               "protocol":request.protocol,"outer_fold":request.outer_fold,"task_kind":request.task_kind,
+               "implementation_version":"agent-v3","completion":initial_status(),"events":[],"trajectory":[]}
             tasks[tid]=t
             if request.session_id: sessions[request.session_id]["task_ids"].append(tid)
             workers.submit(execute,t,request)

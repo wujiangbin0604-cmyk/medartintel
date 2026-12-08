@@ -1,0 +1,329 @@
+{
+  "status": "Completed",
+  "checks": [
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "bundle": "inner0",
+      "comparisons": 21,
+      "max_absolute_error": 2.980232238769531e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "bundle": "inner1",
+      "comparisons": 21,
+      "max_absolute_error": 1.4901161193847656e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "bundle": "inner2",
+      "comparisons": 21,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "bundle": "final",
+      "comparisons": 21,
+      "max_absolute_error": 5.960464477539063e-08,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "bundle": "inner0",
+      "comparisons": 21,
+      "max_absolute_error": 2.5331974029541016e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "bundle": "inner1",
+      "comparisons": 21,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "bundle": "inner2",
+      "comparisons": 21,
+      "max_absolute_error": 8.940696716308594e-08,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "bundle": "final",
+      "comparisons": 21,
+      "max_absolute_error": 4.76837158203125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "bundle": "inner0",
+      "comparisons": 21,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "bundle": "inner1",
+      "comparisons": 21,
+      "max_absolute_error": 5.960464477539063e-08,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "bundle": "inner2",
+      "comparisons": 21,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "bundle": "final",
+      "comparisons": 21,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "bundle": "inner0",
+      "comparisons": 21,
+      "max_absolute_error": 2.980232238769531e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "bundle": "inner1",
+      "comparisons": 21,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "bundle": "inner2",
+      "comparisons": 21,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "bundle": "final",
+      "comparisons": 21,
+      "max_absolute_error": 3.5762786865234375e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "bundle": "inner0",
+      "comparisons": 21,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "bundle": "inner1",
+      "comparisons": 21,
+      "max_absolute_error": 2.682209014892578e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "bundle": "inner2",
+      "comparisons": 21,
+      "max_absolute_error": 2.980232238769531e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "bundle": "final",
+      "comparisons": 21,
+      "max_absolute_error": 5.960464477539063e-08,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "bundle": "inner0",
+      "comparisons": 28,
+      "max_absolute_error": 3.2782554626464844e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "bundle": "inner1",
+      "comparisons": 28,
+      "max_absolute_error": 2.682209014892578e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "bundle": "inner2",
+      "comparisons": 28,
+      "max_absolute_error": 2.8312206268310547e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "bundle": "final",
+      "comparisons": 28,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "bundle": "inner0",
+      "comparisons": 28,
+      "max_absolute_error": 4.470348358154297e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "bundle": "inner1",
+      "comparisons": 28,
+      "max_absolute_error": 4.76837158203125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "bundle": "inner2",
+      "comparisons": 28,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "bundle": "final",
+      "comparisons": 28,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "bundle": "inner0",
+      "comparisons": 28,
+      "max_absolute_error": 1.7881393432617188e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "bundle": "inner1",
+      "comparisons": 28,
+      "max_absolute_error": 1.9371509552001953e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "bundle": "inner2",
+      "comparisons": 28,
+      "max_absolute_error": 8.940696716308594e-08,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "bundle": "final",
+      "comparisons": 28,
+      "max_absolute_error": 5.960464477539063e-08,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "bundle": "inner0",
+      "comparisons": 28,
+      "max_absolute_error": 2.384185791015625e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "bundle": "inner1",
+      "comparisons": 28,
+      "max_absolute_error": 1.4901161193847656e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "bundle": "inner2",
+      "comparisons": 28,
+      "max_absolute_error": 1.7881393432617188e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "bundle": "final",
+      "comparisons": 28,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "bundle": "inner0",
+      "comparisons": 28,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "bundle": "inner1",
+      "comparisons": 28,
+      "max_absolute_error": 1.9371509552001953e-07,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "bundle": "inner2",
+      "comparisons": 28,
+      "max_absolute_error": 8.940696716308594e-08,
+      "fit_prediction_patient_overlap": 0
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "bundle": "final",
+      "comparisons": 28,
+      "max_absolute_error": 1.043081283569336e-07,
+      "fit_prediction_patient_overlap": 0
+    }
+  ],
+  "model_bundles": 40,
+  "comparisons": 980,
+  "max_absolute_error": 4.76837158203125e-07,
+  "scope": "all ten caches and forty actual model bundles; class-conditioned real tool outputs; patient isolation and OOF-role class accounting"
+}

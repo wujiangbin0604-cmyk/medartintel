@@ -1,0 +1,78 @@
+{
+  "settings": {
+    "fit_id_hash": "e8b0b39b485352cb8126520cf9cbeb19afca20bbb614d9d47b5e0c4115a22bbc",
+    "target_id_hash": "3938ddc7999254e66f8f5fd6f9659517ae5d06d29b478b7b45000370f8ae58e2",
+    "classes": [
+      "N",
+      "S",
+      "V"
+    ],
+    "epochs": 12,
+    "seed": 20261226,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_100",
+    "subject_101",
+    "subject_103",
+    "subject_105",
+    "subject_112",
+    "subject_114",
+    "subject_115",
+    "subject_117",
+    "subject_118",
+    "subject_121",
+    "subject_124",
+    "subject_203",
+    "subject_205",
+    "subject_210",
+    "subject_213",
+    "subject_214",
+    "subject_215",
+    "subject_221",
+    "subject_222",
+    "subject_230",
+    "subject_231"
+  ],
+  "prediction_patients": [
+    "subject_106",
+    "subject_108",
+    "subject_109",
+    "subject_113",
+    "subject_119",
+    "subject_122",
+    "subject_200",
+    "subject_201_202",
+    "subject_207",
+    "subject_209",
+    "subject_220",
+    "subject_223",
+    "subject_228",
+    "subject_232",
+    "subject_233",
+    "subject_234"
+  ],
+  "actual_fit_samples": 47657,
+  "fit_class_counts": [
+    45319,
+    446,
+    1892
+  ],
+  "warnings": [],
+  "seconds": 222.21809710000525,
+  "timings": {
+    "A0": 91.33370809999178,
+    "A2": 90.17656349999015,
+    "lr": 3.9043022000114433,
+    "rf": 36.62339130000328
+  },
+  "hashes": {
+    "A0.pt": "bde750c16663517c306e6acf473198aa9acea56b2b0be01c7765875493a7304d",
+    "A2.pt": "1c61088a2fb772d522cdfa3e1343ff6e1651cde8e20b116202f670c2b262289e",
+    "history.json": "861101a4fef703da96f1b0056e89c9b1a63530a94a4386a2fbf4772d1cc3e750",
+    "lr.joblib": "1f923d204dfdcaaeca27cd0be47bc6b592af9a27a829527797403eebc73482db",
+    "predictions.npz": "fa7510eb833b4485624449ee614d178aa6c1a9c0f24da77abb2e2bfaa52d3b3e",
+    "rf.joblib": "ad697eb2026204e36eb5d8aa2bcc916c389b6c0180324691cccbba86cdda6403",
+    "scaler.json": "cebecf2d4f795a7f69afffc382b36f61419ee5f6d800d39fb970605d3cccf370"
+  }
+}

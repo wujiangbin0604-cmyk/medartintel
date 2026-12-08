@@ -1,0 +1,67 @@
+{
+  "id": "V2_Fig14",
+  "title": "Observed outer-policy action distribution",
+  "caption": "Action frequencies in actual NSVF outer trajectories, four learned seed-42 policies; includes terminal decisions.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed42/predictions.json.gz": "d79f0e454443fe6ee8f5b242a8c9dacdfd9c8d22633516504f6efa828ed02e6b",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed42/predictions.json.gz": "b1c31b97018f31d5593d72ce32c2c34f758cff3ab4a4a5ac2d6790d299cd8db1",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed42/predictions.json.gz": "d4b77d437f3f738f942df7d2f852e0e4551e03fd6ff1d763634fb45b343c916d",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed42/predictions.json.gz": "100a1e4c22cb92e1afe26424181af451b269254d24478042e2d5af9e0a8f52c8",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed42/predictions.json.gz": "67263b90f750d79abdfc2ab7513f1ebe34a700ac57e6e99d68f54db51076f3a0",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed42/predictions.json.gz": "633c36f0ea961c77db675e5b984aa7bcdd9b1388edea6e6491630aed398cc4ad",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed42/predictions.json.gz": "ae214a2b8f4bb02bec3c7d62a8ebec0f3e9bc18ed5bb2168495c3d9911c3ab81",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed42/predictions.json.gz": "3d5b26bde127c92e15087906a653c938e48ce351ac03f01227366e568a6ea73b",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed42/predictions.json.gz": "837b8cdd02694b66dca29457e657ecec19f9f811d7ff21068dd99c1829ea2cb2",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed42/predictions.json.gz": "c63281ce52978467cc5dd5b44edd4753997108937e34a6d25c9e59a4f13b0113",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed42/predictions.json.gz": "53cd51bb46bf8df86fb20dc24778b59c9e803bb8ac2751498a53ea64fafe6f9f",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed42/predictions.json.gz": "ecb1b4bd8aa6ebb6a01a62f5e1859fc2b1212306c22d09c2a50055404fc2a1bf",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed42/predictions.json.gz": "139b8c8e0ee49d31c59b5f9d31fb1fd1ff3d90c9f0bad490c632fddeecb65a0f",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed42/predictions.json.gz": "6d91f6bfa12aa34c994dc1e6d450af51930e3c00e69dece48c69b56288d29e9f",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed42/predictions.json.gz": "40dc819b3c7bbf7885a8bc136be4a442de0b4be90ac215686cd082396813374a",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed42/predictions.json.gz": "2160604eebd712bc8152385455446cbfd76de406d3f66fd8bb26db588fae48ef",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed42/predictions.json.gz": "47abd951160644f2742f94310fac0a962f3d071a2bbf90cb38ade58d7db492cf",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed42/predictions.json.gz": "ca6b1c099f711691ec3f483b0c7d2ed680b85b063a41fa80527f5ba8ddd0a89d",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed42/predictions.json.gz": "df9323db4e8e88e7486a3739a65cae3fc432f4bf4870d5c892d7ab64b6e0e9d9",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed42/predictions.json.gz": "8f2a8e02ca31353524b051ec75b832c10b3daacf6bb25cf6c323a47ec073e1b7"
+  },
+  "rows": [
+    {
+      "action": "RUN_CNN",
+      "count": 83068
+    },
+    {
+      "action": "RUN_RF",
+      "count": 189575
+    },
+    {
+      "action": "RUN_LR",
+      "count": 155653
+    },
+    {
+      "action": "ANALYZE_RR",
+      "count": 236760
+    },
+    {
+      "action": "RUN_FUSION",
+      "count": 153587
+    },
+    {
+      "action": "CHECK_QUALITY",
+      "count": 126821
+    },
+    {
+      "action": "ANALYZE_MORPHOLOGY",
+      "count": 141121
+    },
+    {
+      "action": "ACCEPT",
+      "count": 173122
+    },
+    {
+      "action": "ABSTAIN",
+      "count": 172022
+    }
+  ],
+  "png_dpi": 300
+}

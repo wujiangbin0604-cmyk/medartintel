@@ -1,0 +1,37 @@
+{
+  "status": "Completed",
+  "patients": [
+    "subject_207"
+  ],
+  "sample_count": 1844,
+  "class_support": [
+    1540,
+    97,
+    207,
+    0
+  ],
+  "tools": {
+    "0": {
+      "temperature": 20.085463683250435,
+      "nll_before": 2.1277088577765033,
+      "nll_after": 1.3872096949942
+    },
+    "1": {
+      "temperature": 9.133670070618543,
+      "nll_before": 2.019603844381041,
+      "nll_after": 1.2433911623216938
+    },
+    "2": {
+      "temperature": 20.085406169313142,
+      "nll_before": 2.9820874705081284,
+      "nll_after": 1.4223177837361067
+    },
+    "4": {
+      "temperature": 2.6870631205949578,
+      "nll_before": 1.3137720597183777,
+      "nll_after": 0.9526510404595573
+    }
+  },
+  "applied_to_current_policies": false,
+  "scope": "candidate transform only; deploy with a new calibrated-cache policy version after retraining"
+}

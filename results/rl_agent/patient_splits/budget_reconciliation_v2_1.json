@@ -1,0 +1,1228 @@
+{
+  "status": "Completed",
+  "outer_results_viewed": false,
+  "records": [
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 50000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold0\\budget_development\\double_dqn_seed9527\\steps50000_20261207T122043627560"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 50000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 50000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold1\\budget_development\\double_dqn_seed42\\steps50000_20261207T122043705752"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 50000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "ReuseOwnFoldSelectedPilot",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold2\\budget_development\\dqn_seed42\\steps50000_20261207T122043732828"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold2\\budget_development\\dqn_seed123\\steps50000_20261207T122043776954"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold2\\budget_development\\dqn_seed2026\\steps50000_20261207T122043791647"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold2\\budget_development\\dqn_seed3407\\steps50000_20261207T122043806649"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold2\\budget_development\\dqn_seed9527\\steps50000_20261207T122043821646"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 100000,
+      "action": "ReuseOwnFoldSelectedPilot",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold3\\budget_development\\dqn_seed42\\steps50000_20261207T122043851649"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold3\\budget_development\\dqn_seed123\\steps50000_20261207T122043918648"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold3\\budget_development\\dqn_seed2026\\steps50000_20261207T122043932654"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold3\\budget_development\\dqn_seed3407\\steps50000_20261207T122043947831"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold3\\budget_development\\dqn_seed9527\\steps50000_20261207T122043960826"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "ReuseOwnFoldSelectedPilot",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold4\\budget_development\\dqn_seed42\\steps50000_20261207T122043989828"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold4\\budget_development\\dqn_seed123\\steps50000_20261207T122044031828"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold4\\budget_development\\dqn_seed2026\\steps50000_20261207T122044045825"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold4\\budget_development\\dqn_seed3407\\steps50000_20261207T122044060831"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsv\\fold4\\budget_development\\dqn_seed9527\\steps50000_20261207T122044074031"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 100000,
+      "action": "ReuseOwnFoldSelectedPilot",
+      "archive": "results\\rl_agent\\nested_v2\\nsvf\\fold3\\budget_development\\dqn_seed42\\steps25000_20261207T122044340458"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsvf\\fold3\\budget_development\\dqn_seed123\\steps25000_20261207T122044420632"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsvf\\fold3\\budget_development\\dqn_seed2026\\steps25000_20261207T122044439365"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsvf\\fold3\\budget_development\\dqn_seed3407\\steps25000_20261207T122044454367"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 100000,
+      "action": "PreserveDevelopmentAndRetrain",
+      "archive": "results\\rl_agent\\nested_v2\\nsvf\\fold3\\budget_development\\dqn_seed9527\\steps25000_20261207T122044470368"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 100000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "ReuseDeterministicallyEquivalentRun"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "selected_steps": 25000,
+      "action": "TrainOrResume"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "settings": {
+    "fit_id_hash": "625b626ac4a12f81182be4a0d4aed9c6d298b545e007be984a49a9c064b4333c",
+    "target_id_hash": "13a7ff9e5666c1bc7fc8b988c79df5d1e82aad81fdcc89549915b23a9f27fd53",
+    "classes": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "epochs": 12,
+    "seed": 20261226,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_100",
+    "subject_101",
+    "subject_103",
+    "subject_105",
+    "subject_106",
+    "subject_112",
+    "subject_114",
+    "subject_115",
+    "subject_117",
+    "subject_118",
+    "subject_121",
+    "subject_122",
+    "subject_124",
+    "subject_203",
+    "subject_207",
+    "subject_210",
+    "subject_215",
+    "subject_221",
+    "subject_222",
+    "subject_230",
+    "subject_231"
+  ],
+  "prediction_patients": [
+    "subject_108",
+    "subject_109",
+    "subject_113",
+    "subject_119",
+    "subject_200",
+    "subject_201_202",
+    "subject_205",
+    "subject_209",
+    "subject_213",
+    "subject_214",
+    "subject_220",
+    "subject_223",
+    "subject_228",
+    "subject_232",
+    "subject_233",
+    "subject_234"
+  ],
+  "actual_fit_samples": 46255,
+  "fit_class_counts": [
+    43650,
+    513,
+    2071,
+    21
+  ],
+  "warnings": [],
+  "seconds": 213.81481799998437,
+  "timings": {
+    "A0": 81.09905019999132,
+    "A2": 92.40055660001235,
+    "lr": 6.362279900000431,
+    "rf": 33.81921180000063
+  },
+  "hashes": {
+    "A0.pt": "9afde2ace9339186887ceb16c9a1ae411ffb47ab6ffe89bf76dfab78ae778cb1",
+    "A2.pt": "a4a0a1391f6bf366d8df8af291abadcc26aa6d349f8992744ab95647cd1af493",
+    "history.json": "18c899a23bbe7f4bed9e385e6a8243d10a3a97ae33ec39b4e63c910b1d267ace",
+    "lr.joblib": "5363ff0926d564e6b911ba93bb6caf9ffdbed0d82d1ee7bb039e657dcca5c5ac",
+    "predictions.npz": "8985bdf56311a8579e919c5c12d422e4f3c5165684370fd1823531bfa8eedd51",
+    "rf.joblib": "131bd5e4ae3af22e68649cb73a3d0bc50c2827ff24a050d6664618173299f799",
+    "scaler.json": "28c8163601cd8d508956a1ffe933597721bf1e55efb775241007f9f994b095f1"
+  }
+}

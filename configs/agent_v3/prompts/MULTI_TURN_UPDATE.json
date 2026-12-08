@@ -1,0 +1,64 @@
+{
+  "stage": "MULTI_TURN_UPDATE",
+  "schema": "TaskSchema",
+  "system_prompt": "Update only the current task goal using the matching previous heartbeat state. Output TaskSchema only.",
+  "json_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "task_summary": {
+        "maxLength": 400,
+        "minLength": 1,
+        "title": "Task Summary",
+        "type": "string"
+      },
+      "intent": {
+        "enum": [
+          "analyze",
+          "compare",
+          "quality",
+          "report"
+        ],
+        "title": "Intent",
+        "type": "string"
+      },
+      "requested_tools": {
+        "items": {
+          "enum": [
+            "RUN_CNN",
+            "RUN_RF",
+            "RUN_LR",
+            "ANALYZE_RR",
+            "RUN_FUSION",
+            "CHECK_QUALITY",
+            "ANALYZE_MORPHOLOGY"
+          ],
+          "type": "string"
+        },
+        "maxItems": 7,
+        "title": "Requested Tools",
+        "type": "array"
+      },
+      "requested_budget": {
+        "anyOf": [
+          {
+            "exclusiveMinimum": 0,
+            "maximum": 2,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Requested Budget"
+      }
+    },
+    "required": [
+      "task_summary",
+      "intent"
+    ],
+    "title": "TaskSchema",
+    "type": "object"
+  },
+  "max_output_tokens": 768
+}

@@ -1,0 +1,12 @@
+source_stage,source,target_stage,target,F_count
+0,Raw F,1,Window excluded,3
+0,Raw F,1,Valid windows,800
+1,Valid windows,2,Untouched holdout,371
+1,Valid windows,2,Development,429
+1,Window excluded,2,Excluded,3
+2,Development,3,outer_evaluation,366
+2,Development,3,calibration,17
+2,Development,3,policy_validation,15
+2,Development,3,policy_train,31
+2,Excluded,3,Excluded,3
+2,Untouched holdout,3,Untouched,371

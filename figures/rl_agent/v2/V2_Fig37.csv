@@ -1,0 +1,16 @@
+probe,policy,auroc
+double_dqn_seed42/RR_utility,double_dqn_seed42,0.9303857732409841
+double_dqn_seed42/additional_model_utility,double_dqn_seed42,0.9354931396779879
+double_dqn_seed42/current_error,double_dqn_seed42,0.6615984282483579
+double_dqn_seed42/evidence_sufficiency,double_dqn_seed42,0.995544470496297
+double_dqn_seed42/model_conflict,double_dqn_seed42,0.9752720111396596
+dqn_seed42/RR_utility,dqn_seed42,0.9346681393302294
+dqn_seed42/additional_model_utility,dqn_seed42,0.9373708126331092
+dqn_seed42/current_error,dqn_seed42,0.7006868928349945
+dqn_seed42/evidence_sufficiency,dqn_seed42,0.9954287291130646
+dqn_seed42/model_conflict,dqn_seed42,0.9758437026661699
+qr_dqn_seed42/RR_utility,qr_dqn_seed42,0.9405883584693562
+qr_dqn_seed42/additional_model_utility,qr_dqn_seed42,0.9421976784404359
+qr_dqn_seed42/current_error,qr_dqn_seed42,0.6625201064277195
+qr_dqn_seed42/evidence_sufficiency,qr_dqn_seed42,0.9971311136294894
+qr_dqn_seed42/model_conflict,qr_dqn_seed42,0.9747802567800317

@@ -1,0 +1,182 @@
+{
+  "nsv/B01_LR": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.3304116056384082,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B02_RF": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.11545450430692603,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B03_CNN": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.6240666043023821,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B04_Fusion": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.22374014178621776,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B05_Ensemble": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.2640538379269658,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B06_AllTools": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.2640538379269658,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B07_Random": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.10694189317492529,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B08_Rule": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.2898371162604429,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B09_Greedy": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.18009445288911355,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/B10_Supervised": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.2739267149123773,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsv/M_cvar_qr_dqn": {
+    "seed_sd": 0.04185679479157882,
+    "outer_fold_sd": 0.083374279871442,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsv/M_double_dqn": {
+    "seed_sd": 0.07283840616223723,
+    "outer_fold_sd": 0.29787667643895754,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsv/M_dqn": {
+    "seed_sd": 0.03152496885859837,
+    "outer_fold_sd": 0.20908644192376732,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsv/M_qr_dqn": {
+    "seed_sd": 0.05066696736842061,
+    "outer_fold_sd": 0.2400049142066978,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsv/R01_ExpectedDP": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.2500645392776955,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B01_LR": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.3912619842919712,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B02_RF": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.1884830256173962,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B03_CNN": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.3044273872748707,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B04_Fusion": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.5816081384361006,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B05_Ensemble": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.30610774919808864,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B06_AllTools": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.3061077491980887,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B07_Random": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.05354754143968296,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B08_Rule": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.2200116090118424,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B09_Greedy": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.25997153405835727,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/B10_Supervised": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.19443758244190518,
+    "completed_runs": 5,
+    "outer_folds": 5
+  },
+  "nsvf/M_cvar_qr_dqn": {
+    "seed_sd": 0.006960301906267826,
+    "outer_fold_sd": 0.006960301906267827,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsvf/M_double_dqn": {
+    "seed_sd": 0.10039119516313408,
+    "outer_fold_sd": 0.09235254194082725,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsvf/M_dqn": {
+    "seed_sd": 0.08200838594078054,
+    "outer_fold_sd": 0.17477877531690345,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsvf/M_qr_dqn": {
+    "seed_sd": 0.09290569912897444,
+    "outer_fold_sd": 0.07290488843396821,
+    "completed_runs": 25,
+    "outer_folds": 5
+  },
+  "nsvf/R01_ExpectedDP": {
+    "seed_sd": 0.0,
+    "outer_fold_sd": 0.23071912316083656,
+    "completed_runs": 5,
+    "outer_folds": 5
+  }
+}

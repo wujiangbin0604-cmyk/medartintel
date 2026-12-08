@@ -1,0 +1,102 @@
+{
+  "A0": [
+    {
+      "epoch": 1,
+      "weighted_training_loss": 1.0349132529986937
+    },
+    {
+      "epoch": 2,
+      "weighted_training_loss": 0.8013748387833541
+    },
+    {
+      "epoch": 3,
+      "weighted_training_loss": 0.6919391625587425
+    },
+    {
+      "epoch": 4,
+      "weighted_training_loss": 0.6240796912489857
+    },
+    {
+      "epoch": 5,
+      "weighted_training_loss": 0.5849935076902837
+    },
+    {
+      "epoch": 6,
+      "weighted_training_loss": 0.5467861703086275
+    },
+    {
+      "epoch": 7,
+      "weighted_training_loss": 0.5121983490694633
+    },
+    {
+      "epoch": 8,
+      "weighted_training_loss": 0.4899200933301758
+    },
+    {
+      "epoch": 9,
+      "weighted_training_loss": 0.4615134101462673
+    },
+    {
+      "epoch": 10,
+      "weighted_training_loss": 0.4391185346036296
+    },
+    {
+      "epoch": 11,
+      "weighted_training_loss": 0.44132486516533276
+    },
+    {
+      "epoch": 12,
+      "weighted_training_loss": 0.42608652111865664
+    }
+  ],
+  "A2": [
+    {
+      "epoch": 1,
+      "weighted_training_loss": 0.9935808579724806
+    },
+    {
+      "epoch": 2,
+      "weighted_training_loss": 0.7211941335690449
+    },
+    {
+      "epoch": 3,
+      "weighted_training_loss": 0.5585588451238509
+    },
+    {
+      "epoch": 4,
+      "weighted_training_loss": 0.46523481625170016
+    },
+    {
+      "epoch": 5,
+      "weighted_training_loss": 0.39846690788871636
+    },
+    {
+      "epoch": 6,
+      "weighted_training_loss": 0.35365013017862057
+    },
+    {
+      "epoch": 7,
+      "weighted_training_loss": 0.33040595215733715
+    },
+    {
+      "epoch": 8,
+      "weighted_training_loss": 0.3045307891965094
+    },
+    {
+      "epoch": 9,
+      "weighted_training_loss": 0.2812603959757858
+    },
+    {
+      "epoch": 10,
+      "weighted_training_loss": 0.2729889836616104
+    },
+    {
+      "epoch": 11,
+      "weighted_training_loss": 0.2574711926469108
+    },
+    {
+      "epoch": 12,
+      "weighted_training_loss": 0.24876229650800008
+    }
+  ]
+}

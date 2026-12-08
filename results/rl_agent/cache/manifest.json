@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "samples": 86286,
+  "patient_groups": 37,
+  "protocol": {
+    "version": "v7-feasibility-fold0-v1",
+    "seed": 20261207,
+    "partitions": {
+      "base_fit": [
+        "subject_103",
+        "subject_105",
+        "subject_109",
+        "subject_112",
+        "subject_113",
+        "subject_115",
+        "subject_117",
+        "subject_119",
+        "subject_121",
+        "subject_122",
+        "subject_203",
+        "subject_205",
+        "subject_209",
+        "subject_210",
+        "subject_222",
+        "subject_223",
+        "subject_228",
+        "subject_231",
+        "subject_232",
+        "subject_233"
+      ],
+      "base_stop": [
+        "subject_100",
+        "subject_114",
+        "subject_124",
+        "subject_214",
+        "subject_215"
+      ],
+      "base_calibration_legacy": [
+        "subject_200",
+        "subject_213",
+        "subject_220",
+        "subject_234"
+      ],
+      "policy_train": [
+        "subject_221",
+        "subject_106",
+        "subject_230",
+        "subject_118"
+      ],
+      "policy_validation": [
+        "subject_201_202"
+      ],
+      "calibration": [
+        "subject_207"
+      ],
+      "outer_evaluation": [
+        "subject_101",
+        "subject_108"
+      ]
+    },
+    "scope": "retrospective single-base-fold feasibility; not new blind or external validation",
+    "decision": "arithmetic mean of acquired model probabilities in N/S/V/F order",
+    "original_test_opened": false
+  },
+  "classes": [
+    "N",
+    "S",
+    "V",
+    "F"
+  ],
+  "tool_latency": {
+    "0": {
+      "p50_ms": 0.23700000019744039,
+      "p95_ms": 0.8187599829398153,
+      "n": 20
+    },
+    "1": {
+      "p50_ms": 23.416500000166707,
+      "p95_ms": 51.76172999636039,
+      "n": 20
+    },
+    "2": {
+      "p50_ms": 0.2995000104419887,
+      "p95_ms": 0.7407600045553413,
+      "n": 20
+    },
+    "3": {
+      "p50_ms": 0.005700014298781753,
+      "p95_ms": 0.01274500245926903,
+      "n": 20
+    },
+    "4": {
+      "p50_ms": 0.2683500060811639,
+      "p95_ms": 0.6974650052143261,
+      "n": 20
+    },
+    "5": {
+      "p50_ms": 0.053400013712234795,
+      "p95_ms": 0.09530999232083566,
+      "n": 20
+    },
+    "6": {
+      "p50_ms": 0.08324999362230301,
+      "p95_ms": 0.14073999918764463,
+      "n": 20
+    }
+  },
+  "cache_live_max_absolute_error": {
+    "0": 5.960464477539063e-08,
+    "1": 0.0,
+    "2": 4.6193599700927734e-07,
+    "3": 0.0,
+    "4": 1.1920928955078125e-07,
+    "5": 0.0,
+    "6": 0.0
+  },
+  "source_sha256": "84c34c5e843f9d120eb54a4c9632c7da9f84b1af016104fbfc73920beb5367e8",
+  "checkpoint_hashes": {
+    "research_extensions/rhythm_fusion/results/cv_cpu_v1/fold0/seed20261118/A0/best.pt": "2aae4c21f109794aee0a107e507ab4585beb3190c3516896656b13ba1cd79a5b",
+    "research_extensions/rhythm_fusion/results/cv_cpu_v1/fold0/seed20261118/A2/best.pt": "c41d7d4e146fa1daa72873f846004d20cc8063800965580feb7321e0db93dc5c"
+  },
+  "cache_sha256": "b8162fe0d7870c35a2b0e872b7b0521d27247c3a60e7d20bec7273638abf1ae5",
+  "local_model_hashes": {
+    "lr.joblib": "2fc28fb2a8b4382e70fdca2608299d38e1c5f0892d952b0c8f2512fdf30d6400",
+    "rf.joblib": "3673a95914843b183f48a7a02c0f06761e768073b925700ce8513144b8294f16",
+    "models.json": "1ee7854a7f1302380d85b2674be3b56cf847b24119ecd3d1d4a3df4f428ecb5b"
+  }
+}

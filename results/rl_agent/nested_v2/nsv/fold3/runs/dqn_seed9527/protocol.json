@@ -1,0 +1,85 @@
+{
+  "algorithm": "dqn",
+  "seed": 9527,
+  "steps": 100000,
+  "config": {
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "batch_size": 128,
+    "buffer_size": 100000,
+    "learning_starts": 2000,
+    "target_update_interval": 1000,
+    "train_freq": 4,
+    "exploration_fraction": 0.3,
+    "final_eps": 0.05,
+    "quantiles": 50,
+    "budget": 0.5,
+    "risk": "mean",
+    "tau": 0.2,
+    "env_config": {
+      "sampling": "patient_class"
+    },
+    "validation_sampling": "class_stratified",
+    "selection_metric": "class_mean_utility",
+    "validation_interval": 5000,
+    "validation_backend": "batch"
+  },
+  "reward": {
+    "correct": 1.0,
+    "incorrect": 2.0,
+    "abstention": 0.3,
+    "cost_lambda": 1.0
+  },
+  "cache_sha256": "e92b9871e9674961e136143c721165182476906e928f91519519f72a3ee5fdca",
+  "protocol": {
+    "version": "nested_patient_v2",
+    "partitions": {
+      "policy_train": [
+        "subject_100",
+        "subject_101",
+        "subject_105",
+        "subject_106",
+        "subject_108",
+        "subject_109",
+        "subject_112",
+        "subject_113",
+        "subject_114",
+        "subject_115",
+        "subject_117",
+        "subject_118",
+        "subject_119",
+        "subject_124",
+        "subject_205",
+        "subject_207",
+        "subject_210",
+        "subject_213",
+        "subject_220",
+        "subject_222",
+        "subject_231",
+        "subject_234"
+      ],
+      "policy_validation": [
+        "subject_200",
+        "subject_201_202",
+        "subject_221",
+        "subject_228"
+      ],
+      "calibration": [
+        "subject_203",
+        "subject_214",
+        "subject_223",
+        "subject_232"
+      ],
+      "outer_evaluation": [
+        "subject_103",
+        "subject_121",
+        "subject_122",
+        "subject_209",
+        "subject_215",
+        "subject_230",
+        "subject_233"
+      ]
+    }
+  },
+  "selection": "class_mean_utility"
+}

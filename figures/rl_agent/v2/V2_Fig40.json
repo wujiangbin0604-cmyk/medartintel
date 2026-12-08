@@ -1,0 +1,51 @@
+{
+  "id": "V2_Fig40",
+  "title": "Intervention dose response",
+  "caption": "Hidden-state activation dose response on natural outer patients.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/intervention_v2/nsvf/fold0/summary.json": "da6b7b194d1012ea987712ee680b25ba212ded1ee0110d09bd87321f41a393b8",
+    "results/rl_agent/intervention_v2/nsvf/fold1/summary.json": "57b4b5c1fb5ea13c2719fbf2030a827b589c2766e8c267ff66e8548af7444b79",
+    "results/rl_agent/intervention_v2/nsvf/fold2/summary.json": "f1fee70390726194164789f1366c8e02b36158f797df35872ce636a2596f73e6",
+    "results/rl_agent/intervention_v2/nsvf/fold3/summary.json": "426e90017d801e35a82f8f54f0636883b818f88ac9ca52091d7566aff5e44f65",
+    "results/rl_agent/intervention_v2/nsvf/fold4/summary.json": "4c89de91834fb1292e09f7540190149ab3fd3bade9648032130ea30edf2ae2cb"
+  },
+  "rows": [
+    {
+      "dose": -2.0,
+      "reward_delta": -0.007009017626469753,
+      "action_change": 0.02515621666409889
+    },
+    {
+      "dose": -1.0,
+      "reward_delta": -0.004634929984833424,
+      "action_change": 0.01085210785433898
+    },
+    {
+      "dose": -0.5,
+      "reward_delta": -0.002492576316271002,
+      "action_change": 0.005790265072437243
+    },
+    {
+      "dose": 0.0,
+      "reward_delta": 0.0,
+      "action_change": 0.0
+    },
+    {
+      "dose": 0.5,
+      "reward_delta": 0.002818605319383084,
+      "action_change": 0.0048006734993739095
+    },
+    {
+      "dose": 1.0,
+      "reward_delta": 0.005752701891640966,
+      "action_change": 0.010330278752327804
+    },
+    {
+      "dose": 2.0,
+      "reward_delta": 0.01229283067398093,
+      "action_change": 0.022505294107307006
+    }
+  ],
+  "png_dpi": 300
+}

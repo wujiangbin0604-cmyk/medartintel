@@ -21,7 +21,12 @@ def selected(update=False):
             if not path.is_file() or set(path.parts)&exclude or path.name.endswith('.tmp') or path.suffix in ('.pyc','.sqlite3','.sqlite3-wal','.sqlite3-shm','.log','.pem','.key'):continue
             rel=path.relative_to(ROOT).as_posix()
             if path.name.startswith('.env'):continue
-            if rel.startswith('paper/') and rel not in tracked and not rel.startswith(('paper/draft/MedArtIntel_V7','paper/references/')):continue
+            if rel.startswith('results/') and path.suffix.lower() in ('.npz','.gz') and not rel.startswith('results/rl_agent/cache/'):
+                continue
+            if rel.startswith('results/') and path.suffix.lower()=='.pt' and (path.name in ('resume.pt','last.pt') or path.name.startswith('step_')):
+                continue
+            final_paper={'paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md','paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx','paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf'}
+            if rel.startswith('paper/') and rel not in tracked and not rel.startswith(('paper/draft/MedArtIntel_V7','paper/references/')) and rel not in final_paper:continue
             if 'runs' in path.parts and 'rl_agent' in path.parts:
                 parts=path.relative_to(ROOT).parts
                 run_index=parts.index('runs')
@@ -50,12 +55,12 @@ def build(output,update=False):
             if p.suffix=='.sh':data=data.replace(b'\r\n',b'\n')
             digest=hashlib.sha256(data).hexdigest()
             entries.append({'path':rel,'bytes':len(data),'sha256':digest})
-            info=zipfile.ZipInfo('ecg-ai/'+rel,(2026,12,7,0,0,0));info.create_system=3
+            info=zipfile.ZipInfo('ecg-ai/'+rel,(2026,12,8,0,0,0));info.create_system=3
             info.external_attr=(stat.S_IFREG|(0o755 if p.suffix=='.sh' else 0o644))<<16;info.compress_type=zipfile.ZIP_DEFLATED
             archive.writestr(info,data)
         manifest={'version':'MedArtIntel V7 round-two research','scope':'See docs/rl_agent/FINAL_ACCEPTANCE_V2.md for gate-by-gate evidence and limitations',
                   'base':'V6 required' if update else 'full V6 plus V7',
-                  'date_Asia_Shanghai':'2026-12-07','files':entries,'excludes':['private env','game/session databases','virtualenv','node_modules','interrupted runs']}
+                  'date_Asia_Shanghai':'2026-12-08','files':entries,'excludes':['private env','game/session databases','virtualenv','node_modules','interrupted runs','resumable/last/step checkpoint snapshots','recomputable per-sample NPZ/GZIP result caches except canonical RL evidence cache']}
         archive.writestr('ecg-ai/V7_DELIVERY_MANIFEST.json',json.dumps(manifest,ensure_ascii=False,indent=2).encode('utf-8'))
     with zipfile.ZipFile(output) as archive:
         assert archive.testzip() is None

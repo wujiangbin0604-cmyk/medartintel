@@ -1,0 +1,92 @@
+{
+  "id": "V2_Fig01",
+  "title": "Class distribution",
+  "caption": "Raw includes all 48 records. Mapped and valid use the 44-record cohort. Development excludes untouched original holdout.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/data_audit/class_flow.csv": "4a462dfa98dac75128c07d3f7346d448f72d2e46ba444b5384ddddc74b73697e"
+  },
+  "rows": [
+    {
+      "Class": "N",
+      "Stage": "Raw Annotation Count",
+      "Count": 90631
+    },
+    {
+      "Class": "S",
+      "Stage": "Raw Annotation Count",
+      "Count": 2781
+    },
+    {
+      "Class": "V",
+      "Stage": "Raw Annotation Count",
+      "Count": 7236
+    },
+    {
+      "Class": "F",
+      "Stage": "Raw Annotation Count",
+      "Count": 803
+    },
+    {
+      "Class": "N",
+      "Stage": "Mapped Count 44 Records",
+      "Count": 90125
+    },
+    {
+      "Class": "S",
+      "Stage": "Mapped Count 44 Records",
+      "Count": 2781
+    },
+    {
+      "Class": "V",
+      "Stage": "Mapped Count 44 Records",
+      "Count": 7009
+    },
+    {
+      "Class": "F",
+      "Stage": "Mapped Count 44 Records",
+      "Count": 803
+    },
+    {
+      "Class": "N",
+      "Stage": "Valid Window Count",
+      "Count": 89577
+    },
+    {
+      "Class": "S",
+      "Stage": "Valid Window Count",
+      "Count": 2761
+    },
+    {
+      "Class": "V",
+      "Stage": "Valid Window Count",
+      "Count": 6977
+    },
+    {
+      "Class": "F",
+      "Stage": "Valid Window Count",
+      "Count": 800
+    },
+    {
+      "Class": "N",
+      "Stage": "Development Count",
+      "Count": 77290
+    },
+    {
+      "Class": "S",
+      "Stage": "Development Count",
+      "Count": 2751
+    },
+    {
+      "Class": "V",
+      "Stage": "Development Count",
+      "Count": 5816
+    },
+    {
+      "Class": "F",
+      "Stage": "Development Count",
+      "Count": 429
+    }
+  ],
+  "png_dpi": 300
+}

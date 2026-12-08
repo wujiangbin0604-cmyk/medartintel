@@ -12,10 +12,10 @@ from ..common import ROOT,ARTIFACTS,read,write,sha256
 
 TITLES=['Class distribution','Patient class heatmap','F class sample flow','Outer patient partitions','Outer class support',
  'DQN seed reward','Double DQN seed reward','QR-DQN seed reward','Q loss','Exploration epsilon','Tool calls during training',
- 'Coverage during training','Risk during training','Training-stage action distribution','Macro-F1 comparison','Balanced accuracy',
+ 'Coverage during training','Risk during training','Observed outer-policy action distribution','Macro-F1 comparison','Balanced accuracy',
  'Class recall','F recall','F coverage','Risk coverage','AURC','Performance cost Pareto','Patient performance','Tool frequency',
  'Ablation heatmap','Error penalty sensitivity','Abstention cost sensitivity','Tool cost sensitivity','Classification abstention tradeoff',
- 'QR risk parameters','Tool transitions','Class conditioned transitions','Decision path Sankey','Seed action agreement','CKA similarity',
+ 'QR risk parameters','Tool transitions','Class conditioned transitions','Observed decision-path frequency','Seed action agreement','CKA similarity',
  'Hidden representation PCA','Linear probes','Concept intervention','Random direction controls','Intervention dose response',
  'External classification','Zero shot transfer','Few shot learning','Scratch reference','Noise robustness','Tool cost shift','Patient generalization']
 COLORS=['#2563eb','#7c3aed','#0d9488','#d97706']

@@ -1,0 +1,91 @@
+{
+  "id": "V2_Fig37",
+  "title": "Linear probes",
+  "caption": "Patient-independent outer probes of prespecified state concepts; decodability does not establish agent understanding.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/representation_v2/nsvf/fold0/probe_results.json": "720def42da1c3ebdeab180bb0dfc7127a06951bd864a380f8ebfc73bf686caf3",
+    "results/rl_agent/representation_v2/nsvf/fold1/probe_results.json": "136804c5e0dc9bdadd3fc6fa176ebb12ea19c96288cc268eee3689e29fb689d2",
+    "results/rl_agent/representation_v2/nsvf/fold2/probe_results.json": "62d253629b2116fe36f07d6983b1a28d5d76cced9839fa475df6a44ef5f36f9b",
+    "results/rl_agent/representation_v2/nsvf/fold3/probe_results.json": "b8ee023cc0ae8db2e3abc36f5be38df2658de1661533335b90ab1c51910a49d1",
+    "results/rl_agent/representation_v2/nsvf/fold4/probe_results.json": "7657c13d2638466127da788089504e94f55cd2e7ca2430447ed7904a91b68591"
+  },
+  "rows": [
+    {
+      "probe": "double_dqn_seed42/RR_utility",
+      "policy": "double_dqn_seed42",
+      "auroc": 0.9303857732409841
+    },
+    {
+      "probe": "double_dqn_seed42/additional_model_utility",
+      "policy": "double_dqn_seed42",
+      "auroc": 0.9354931396779879
+    },
+    {
+      "probe": "double_dqn_seed42/current_error",
+      "policy": "double_dqn_seed42",
+      "auroc": 0.6615984282483579
+    },
+    {
+      "probe": "double_dqn_seed42/evidence_sufficiency",
+      "policy": "double_dqn_seed42",
+      "auroc": 0.995544470496297
+    },
+    {
+      "probe": "double_dqn_seed42/model_conflict",
+      "policy": "double_dqn_seed42",
+      "auroc": 0.9752720111396596
+    },
+    {
+      "probe": "dqn_seed42/RR_utility",
+      "policy": "dqn_seed42",
+      "auroc": 0.9346681393302294
+    },
+    {
+      "probe": "dqn_seed42/additional_model_utility",
+      "policy": "dqn_seed42",
+      "auroc": 0.9373708126331092
+    },
+    {
+      "probe": "dqn_seed42/current_error",
+      "policy": "dqn_seed42",
+      "auroc": 0.7006868928349945
+    },
+    {
+      "probe": "dqn_seed42/evidence_sufficiency",
+      "policy": "dqn_seed42",
+      "auroc": 0.9954287291130646
+    },
+    {
+      "probe": "dqn_seed42/model_conflict",
+      "policy": "dqn_seed42",
+      "auroc": 0.9758437026661699
+    },
+    {
+      "probe": "qr_dqn_seed42/RR_utility",
+      "policy": "qr_dqn_seed42",
+      "auroc": 0.9405883584693562
+    },
+    {
+      "probe": "qr_dqn_seed42/additional_model_utility",
+      "policy": "qr_dqn_seed42",
+      "auroc": 0.9421976784404359
+    },
+    {
+      "probe": "qr_dqn_seed42/current_error",
+      "policy": "qr_dqn_seed42",
+      "auroc": 0.6625201064277195
+    },
+    {
+      "probe": "qr_dqn_seed42/evidence_sufficiency",
+      "policy": "qr_dqn_seed42",
+      "auroc": 0.9971311136294894
+    },
+    {
+      "probe": "qr_dqn_seed42/model_conflict",
+      "policy": "qr_dqn_seed42",
+      "auroc": 0.9747802567800317
+    }
+  ],
+  "png_dpi": 300
+}

@@ -1,0 +1,43 @@
+# Agent V3 错误修复记录
+
+日期：2026-12-08。版本：agent-v3（工作区未提交）。基线SHA：67f61f17d8d1160f90fd168fe4c5e07598c951bd。
+
+## 实际修复
+
+- Task/Action/Report/Evidence/ToolResult/Session 分为六类严格契约；五个调用阶段绑定自己的Schema和Prompt。
+- 旧assistant输出不再作为后续阶段示例。多轮只读取相同heartbeat的有效决策状态。
+- Provider按结束原因、完整JSON、语法、Pydantic、数值来源逐层校验。阶段输出预算不同。
+- 重试上限三次：正常生成、原Schema+实际校验错误重生成、紧凑上下文重生成；每次均重新申请预算。
+- 请求账本使用进程间文件锁，统一记录授权/已用/剩余请求、token、用量、耗时、重试与未知费用。未知金额不记为零。
+- Fact ID绑定task/evidence/field，核验单位、类别索引与数值；百分比由后端格式模块渲染。
+- 已完成分类、工具、轨迹与报告状态独立。报告失败保留真实已执行结果。
+- 非LLM方法输出确定性同契约报告；八类任务共享明确的验收条件和分母。
+- 原始失败、修复前复现、九类本地恢复回放、新API六次合成验证、实际工具本地集成分别保存。
+
+## 修复前后证据
+
+- 旧真实基准：31/40 完成，9/40失败，保留原文件不更名、不覆盖。
+- 最小复现：修复前3失败，接入V3后3通过。
+- 九类错误恢复：9/9本地重建输入恢复通过，首次0/9、重试9/9；真实API用量0。由于历史缺原始响应，不称为原始响应回放。
+- 新API：最多6次生成的授权测试已完成6次；合成输入6/6成功、无需重试。结论只用于接口结构化兼容性。
+- 完整关联回归、页面验证及40任务本地集成结果以 V3_ACCEPTANCE.json 为准。
+
+## 可复现位置
+
+- tests/agent/test_llm_reproduction.py
+- tests/agent/test_llm_contracts.py
+- tests/agent/test_hybrid_v3.py
+- src/rl_agent/experiments/replay_llm_failures.py
+- src/rl_agent/experiments/evaluate_agent_v3.py
+- src/rl_agent/experiments/evaluate_api_v3.py
+
+真实API脚本禁止覆盖已完成结果，且其硬请求预算已耗尽；重复执行必须使用新实验ID和新的授权。原始数值声明的来源/单位可验证；自由文本的临床语义没有人工裁定。
+
+
+## 双API真实重跑与V3.1修复
+
+首轮48项完整ECG任务：47项满足，1项DeepSeek LLM RR失败；保留原失败和全部掩码/响应。
+修复后独立9项动作相关回归均满足。Python 80 passed，浏览器4 passed。
+实际API用量：合成48次；完整ECG与修复共271次（含重试，硬上限360）。
+修改文件：contracts.py、provider_v3.py、web/backend/rl_agent.py、compare_api_v3.py、3个回归测试/页面配置及生成的阶段Prompt。
+指标独立复算通过；旧LLM基准及主科研输入hash保持不变。完整证据：API_RERUN_20261208_REPORT.md。

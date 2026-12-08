@@ -1,0 +1,3 @@
+﻿protocol,policy,action_agreement,transition_similarity,probe_auroc_h2_RR_utility,probe_increment_over_raw_h2,intervention_effect,zero_shot_macro_f1,few_shot_macro_f1_50_per_class_10k,transfer_efficiency,scope
+nsv,Double DQN pooled folds/seeds,0.3252777777777778,0.4979273560448999,0.9519268845421153,0.0013218972075369484,criterion not met (0/5 seed; 0/5 fold gates),0.568530613566946,0.5597443111152504,not established; single INCART outer cohort,descriptive; repeated seeds share patients
+nsvf,Double DQN pooled folds/seeds,0.38410714285714287,0.4639280161739764,0.9302460551094204,-0.004358187297169278,criterion not met (0/5 seed; 0/5 fold gates),0.43727761298016915,0.4427304029397049,not established; single INCART outer cohort,descriptive; repeated seeds share patients

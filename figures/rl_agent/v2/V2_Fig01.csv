@@ -1,0 +1,17 @@
+Class,Stage,Count
+N,Raw Annotation Count,90631
+S,Raw Annotation Count,2781
+V,Raw Annotation Count,7236
+F,Raw Annotation Count,803
+N,Mapped Count 44 Records,90125
+S,Mapped Count 44 Records,2781
+V,Mapped Count 44 Records,7009
+F,Mapped Count 44 Records,803
+N,Valid Window Count,89577
+S,Valid Window Count,2761
+V,Valid Window Count,6977
+F,Valid Window Count,800
+N,Development Count,77290
+S,Development Count,2751
+V,Development Count,5816
+F,Development Count,429

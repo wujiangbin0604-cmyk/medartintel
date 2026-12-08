@@ -1,0 +1,63 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "evidence_id": {
+      "title": "Evidence Id",
+      "type": "string"
+    },
+    "source_tool": {
+      "enum": [
+        "RUN_CNN",
+        "RUN_RF",
+        "RUN_LR",
+        "ANALYZE_RR",
+        "RUN_FUSION",
+        "CHECK_QUALITY",
+        "ANALYZE_MORPHOLOGY"
+      ],
+      "title": "Source Tool",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "Completed",
+        "Failed"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "values": {
+      "items": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Values",
+      "type": "array"
+    },
+    "elapsed_ms": {
+      "minimum": 0,
+      "title": "Elapsed Ms",
+      "type": "number"
+    }
+  },
+  "required": [
+    "task_id",
+    "evidence_id",
+    "source_tool",
+    "status",
+    "values",
+    "elapsed_ms"
+  ],
+  "title": "ToolResultSchema",
+  "type": "object"
+}

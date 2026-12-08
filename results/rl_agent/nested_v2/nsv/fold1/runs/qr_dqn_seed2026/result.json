@@ -1,0 +1,9 @@
+{
+  "status": "Completed",
+  "algorithm": "qr_dqn",
+  "seed": 2026,
+  "step": 50000,
+  "best_validation_utility": 0.2377083333333332,
+  "checkpoint_sha256": "9197a210954beff006dedd62368e05e118065c7184278b51edd9e5028fc1af57",
+  "elapsed_seconds": 145.13345890000346
+}

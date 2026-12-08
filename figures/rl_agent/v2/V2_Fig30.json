@@ -1,0 +1,113 @@
+{
+  "id": "V2_Fig30",
+  "title": "QR risk parameters",
+  "caption": "Outer risk-sensitive evaluation; inference-only risk settings and trained CVaR policies are kept as separate series.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/risk_sensitive_v2/nsv/summary.json": "3d0cf478a7fee6c6bcf31ee3f924931c3ec89090642d6aa16a86148bd11235f5",
+    "results/rl_agent/risk_sensitive_v2/nsvf/summary.json": "6cb4501e92312963a453a429ecbaad0fad075acf69d10974138aca406cda01c3"
+  },
+  "rows": [
+    {
+      "series": "cvar/inference_only",
+      "tau": 0.1,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -0.3258179037395309,
+      "mean_reward": -0.29830252325644774,
+      "coverage": 0.012250937631844337,
+      "risk_error": 0.048492557282400546
+    },
+    {
+      "series": "cvar/inference_only",
+      "tau": 0.2,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -0.42433041658741055,
+      "mean_reward": -0.2841061425319822,
+      "coverage": 0.04770955537317678,
+      "risk_error": 0.11715414515416249
+    },
+    {
+      "series": "cvar/inference_only",
+      "tau": 0.5,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -0.8840726385333442,
+      "mean_reward": -0.16489771886842813,
+      "coverage": 0.2492722531035191,
+      "risk_error": 0.13481737113545467
+    },
+    {
+      "series": "cvar/inference_only",
+      "tau": 1.0,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -1.8107784003175462,
+      "mean_reward": 0.06596228548045924,
+      "coverage": 0.6764113874683026,
+      "risk_error": 0.1948094020399652
+    },
+    {
+      "series": "cvar/training_and_inference",
+      "tau": 0.2,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": null,
+      "mean_reward": -0.24067303813196145,
+      "coverage": 0.13527175738047098,
+      "risk_error": 0.16045504515694511
+    },
+    {
+      "series": "mean/inference_only",
+      "tau": 1.0,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -1.8107784003175462,
+      "mean_reward": 0.06596228548045924,
+      "coverage": 0.6764113874683026,
+      "risk_error": 0.1948094020399652
+    },
+    {
+      "series": "quantile/inference_only",
+      "tau": 0.1,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -0.5601042461150825,
+      "mean_reward": -0.25368527989064427,
+      "coverage": 0.10074001553118948,
+      "risk_error": 0.12894228002162184
+    },
+    {
+      "series": "quantile/inference_only",
+      "tau": 0.2,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -0.9072675625791219,
+      "mean_reward": -0.14184589878729606,
+      "coverage": 0.27130776621078545,
+      "risk_error": 0.11384382794109066
+    },
+    {
+      "series": "quantile/inference_only",
+      "tau": 0.5,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -1.8464663453141006,
+      "mean_reward": 0.1298716760398558,
+      "coverage": 0.75636367576341,
+      "risk_error": 0.19419205497780867
+    },
+    {
+      "series": "quantile/inference_only",
+      "tau": 1.0,
+      "fold": 2.0,
+      "seed": 3025.0,
+      "lower_tail_return_10pct": -1.954441143747761,
+      "mean_reward": 0.11331796711331034,
+      "coverage": 0.9999988350419384,
+      "risk_error": 0.260928516713171
+    }
+  ],
+  "png_dpi": 300
+}

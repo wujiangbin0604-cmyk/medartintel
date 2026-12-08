@@ -1,0 +1,1867 @@
+{
+  "status": "Completed",
+  "verified_runs": 310,
+  "records": [
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B01_LR/metrics.json",
+      "sha256": "9a8dba530d2fc953d63dce9f464abc4ab55eefffb132d548edc99730afabe4e3",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B02_RF/metrics.json",
+      "sha256": "b1f37d79bd0fc70af46943136b1ce67373a573a899ab3ba234e296d5cc225b6a",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B03_CNN/metrics.json",
+      "sha256": "9c9a4632fb898b068630f529e607ef1babca30529899713def51020ae03f1a11",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B04_Fusion/metrics.json",
+      "sha256": "7c86b5fbf4f70c2ff5086df6b0f698b609fe91dbc03423bd4d0f03790e42e701",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "1a1d1dcb7f6e942b1102f292082ffc7f98333cd9b127704209453b9226300227",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B06_AllTools/metrics.json",
+      "sha256": "0cfc9275f7e60f02dcbfe3e89f0a30c6aa49676fcd62eb7c091a08c9611456dc",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B07_Random/metrics.json",
+      "sha256": "a1433b8d1cd33696b4640dc94d01ebf4cd73bb41e83428068d749b23b4a74586",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B08_Rule/metrics.json",
+      "sha256": "c07f70fa8748e661c689979b286234057a44e365553a966875ccf8fdfee92651",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B09_Greedy/metrics.json",
+      "sha256": "74d5a8e65f7afb2249c8457480a363f8353c1b8b0e77ef3b678d4f17f8375818",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/B10_Supervised/metrics.json",
+      "sha256": "04a2b5bfb446edceaed25d5cc46dbe8bb3acf8f72f42b6de9ac6341217d72dfb",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "7f691150cf863388c4af98eecbf4fb47770784dea1355812c8c17f7e52260ed6",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "0a4d87dbb65307d375817f5ca28fde2c76b95e5d53553c4e92daaa7c7722215c",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "d48d35b8580d3ca282c447d4d8d5153613e365d2de0e1fa0a61e4013012e9aff",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "d62131f8c29a2c279acdeac198d0ef24bdc363c4c1b00c3228263c738fcfe773",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "5ef37dad75ff6b414264cd3da0f2ce82594ea236008d5a9a5e0c0b5cecbf2145",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "eb8bcb65b3b4f18ca0b66e657440a3ecc4870ec32444e7c76fa913698f7fa5ca",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "08364c3df2f735c222cda7da262ea1fabcca12084235df6f8e34faaa51c56230",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "3472f7dcb94898f33ef56d2db332efb4d245ae3cda8d4be6a962d9141c062691",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "8ea6ce07efd88e3ccc3d9cd95aec17d2b5e45caca2d7d584a97b077a09e4345f",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "55026e14a66be860f2676847c05535e27a2dea32d8e7d228328d71a3cc3e502e",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "dddc6d736426c792f985dea34de381ceebe2a7b7e9d8e9c019806357b231fa3c",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "31583e85f2d84a23ac5a413ae53c99356664bc22c862c65f01549a5145c45316",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "372ee4d8da622cd26e1610b3b0da15bb728f6d86be8bb342654b414f4c9dcd50",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "34702fa5bf0ebf15f016e76265fd01a8e7fca99045ecae8e208adbe97372d1bf",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "a013a36b90741b8dfadf661d8e73e69d26be320445e707caf1339c8d3bd8bb98",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "2e559e49435f00e43bc91b9f5b13108b33ab9cbb6c0605dc78a3979289d69a04",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "f116bd548a0bc33789ca18408ca9481fcb9908f540d81d3bdcd71a7679084183",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "ac3ec7e752af1cc0c9e3531f53076bb7bb10997ad42c9fccc0ba6acc2958242f",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "ee394a9de487ab94bae03751197cf2c859e942df20a44e92e8cad35296e70ae0",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "c38d4ee1ad596eef4b4f603ef2712b4addfb1c6ee348b26dcebd3b8972333ade",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold0/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "b9892de49a12b034b45ff66bc7e2e437005ca7fbb9c08361a3c2c5bbf6995a80",
+      "status": "Verified",
+      "samples": 16423
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B01_LR/metrics.json",
+      "sha256": "edc4116a574b96e40334093a39ae0fd539c511a541c2b9d32ed97e3e1f176806",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B02_RF/metrics.json",
+      "sha256": "751deb75cd9397d4e8225582025f4eb6eb3a53456d47885fb8bd65452677f028",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B03_CNN/metrics.json",
+      "sha256": "b23a8dc208d3129b7f729fbd6aea9a3fbac65b753f37341b698b35d630d54222",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B04_Fusion/metrics.json",
+      "sha256": "a5132b68da2d5192ab437e9e582450a12e74ff9b0ea009abd5a4c5d3e1486381",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "4df1848507ff9fcfd0b9d9f377ecd0b6128b1c6d37bf32147797d5ac0b73d3df",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B06_AllTools/metrics.json",
+      "sha256": "9d2f6e44f8061b3566a0e8400d635c01d09bd33f2ddb331b7ba4906d4edb2493",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B07_Random/metrics.json",
+      "sha256": "20804fe4407c927a6a5998e3e82690105bfdfdb6bbe55264773a919861a2bde3",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B08_Rule/metrics.json",
+      "sha256": "b4d0d5880f22b21d9d32ff089c9d6de2acba5d9e63175a03a647567050bea1ce",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B09_Greedy/metrics.json",
+      "sha256": "02f421ab6d4aa98fc315cd04aebec177a7c3b92b24bf74332bb1aaa10f57595e",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/B10_Supervised/metrics.json",
+      "sha256": "a054f80f1787e6c4a24d44ed8f10cdacb257c19ccd751343c2cbe0e190242fb1",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "3c9941c3640d552a836e9fd8693f9efde4b0d4dd9256d87714c31f4e3e2d31b1",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "c6c857a624aac47a3b7dd67a5c171ec8f479c7e1f1b63e0dc7bfa0d726764f5b",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "ad10f1857e6412c2d09c15ded68e16bdb3609aaa5f8046175f19c4f08b8a0e83",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "dd0ab0c8e6293dbf712cbd8790c4328e617da08905cfaaa8f2d406f5b74fc118",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "57733a49659429b5137fa606a243c07911015dc165861632e9aca0c2fe17e24b",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "31dc9ad33ae8a761225f3f692edd4dee628a381fd7781da735d37898233a9259",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "48d6eece329b3415692d8df9a8720893f16abe53d82f51639e59d34fa870fcbe",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "8b2ac18edff7bf52a9dde4c37d29f8829f262611ddf25f8b9579e80ff93d72d1",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "13235abd78cdd717cf67b5ae4aa7778c3f63180f078550b44664f9642042c76b",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "af5cc08f4349ae185f61af917ceb78ab11b6f6d14b79a1d300394d1774e46f73",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "7a232c759df425840d6196ae2de40339a1b2ff8b43066662a51c8207b0d22dfc",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "3bb41c951810ed7561aadcf687f63ea6bbd2ec8e874a0578625a134229861df6",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "428f9fb5155d0fc9b29fcd449e1e1b19a55493834b03ade2d78c608af60fccf2",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "c7266326bd1deddcf40808418489ee438417af41ae355441fb6a7d90c75d6486",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "cbe941bbff9332c972cc1a7a770b0f878cd649680a7cd79e5ad4224014a600a3",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "2c1c5494d7aadbcd13c5b08badc48d4e0d40178cd951c30e1759645301fd3a91",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "695ab73be3b661e04f32d333eeca6fa24768d8dc14d37640feb57dca6ce05270",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "85bffc5eac6021a3d3019a38ac5df6cb0b2327d3f2be28370bd77fd1da33d0e3",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "e9cae1c87b09f7045c6cec49f55864e28bd0f22fa1a305211aa3ccef3c1960f2",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "e55f0d423a4ba37e9c94eb9b29485ef8d139b030d504ed0fd657509562e18ba9",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold1/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "f2b5022fbedf5d569adf5643e8d995e703c8c440226be738c9f51e3076d04948",
+      "status": "Verified",
+      "samples": 17150
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B01_LR/metrics.json",
+      "sha256": "afe1a4339c733041f6eae9001e28e46cdd79638abca01638c05ae7b6cb2c297c",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B02_RF/metrics.json",
+      "sha256": "2f4755560c8a44fa5436144c69105e524ab08cc04511f2e8771c73e7d7c01039",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B03_CNN/metrics.json",
+      "sha256": "8de9f74e3ec98f5a1f00b76a185267ba3dd5d2cd5535a81c80807c27d64d7a92",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B04_Fusion/metrics.json",
+      "sha256": "6d9d747bedac2871114693a5a221d982c8614ee85a0f4110fdba338dca85ce3e",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "5cba69dd05b03a877bec2a2350e38b542dbcdce0eee714037cdb355679cbb147",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B06_AllTools/metrics.json",
+      "sha256": "8de6ff50af6330383f11a7710e0c1f3536ba51d5dff9ac41c4c3a23560640352",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B07_Random/metrics.json",
+      "sha256": "eebd5d5e367ebbfdd0977751f8fa127af468e7db56d7e31bdb1ceb488c41631e",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B08_Rule/metrics.json",
+      "sha256": "7a22878e1fc0b0806ca1b7873c9ce5865c4bc7ab019b82df042db1a0f33d212b",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B09_Greedy/metrics.json",
+      "sha256": "d34d9da248bad90e08478bb92afaeec48e1f37206b22cd4d3f4245c1cdee0f9c",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/B10_Supervised/metrics.json",
+      "sha256": "5b646293d2d6774176e68408c87ea99caf3a1514436d81980eef2194f182c95d",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "a08f55c9369ca5d50a3fdf1c9699297d1bc03883766123060fbb3c1887fca89c",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "8daae567bc0d0000d09f4a813a0e724ffe1966b6ddb32d32b1737a19675c81f3",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "61c67541009369904587e8155edcb6891e3d6271eb6288febee805126bbfa16a",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "e7ebcf7e9f021fddce7701500e6638166ed5bfd0d68798b9e61ef07d53821aa2",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "d6b232a99c33120e70e7ce9f2a94743176dd86e5443b80873a1f3745c01bf50e",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "9593758b69b6220971e2f747755059aabe3031ca6c8a1afc98e07b1454a9a714",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "095384adb549d3bfddb82317022f867e3f0de5a2c772232af0595e997311140c",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "5eca6e08c1457c296aba6deb251eb7f67f4f5eae5168beb08d6f94921aa83d89",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "5ff1d98983fb18c2602e86159589b9ce21aea3cef3a9edd20a9efdefd4ca7c71",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "08f9283f4f664650b708037e8ca3bf50cffebaf1d138ef639b503fc30c5576f8",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "2421c14b9d6136300d42c2b4de302bcbc5f47d14fc4d2d97322815e79c86d35f",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "95fcf95fbeacc2246507482d529aa8a353d5bec7cfd18cfc081d37e8c2cb2b2f",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "bfda6e6f2c05f0a4d157974a47c0842d2e9a71e3ce01d98a7ca22c5eabfdf1b1",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "1e6daa5149db8b406bed353c4005d1899a54d490951495a0867f5c47ebc24197",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "76332f6b741a6fc47551f876322a0e6f2e7a91d8f85f4b3365858ad3281375c0",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "afdb01d6decce6e75b1898c4e8c934eef5323078c1a51bb77e249db0a6baf7c5",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "76c4db93ab3dfdf1103709fcc4537c9c9bd09f290d7acc053b5e45e805d39487",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "c2e956854b2c096e5f061b96e797141bffaa8efd85cabfb459a4df3c52fb8f62",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "7364d1821b2122d4eb4c0080e3f5c671ff8a3dadc603c2e5bbfafafca498ba24",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "928b2168a75039044a7378d6f42bc24c906f307221245458b0f835e3e7ca0739",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold2/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "57cdb23dc982e487612844eee84fb82bd558177785dd2d06c3a3a4ab1cbf0e6c",
+      "status": "Verified",
+      "samples": 17567
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B01_LR/metrics.json",
+      "sha256": "25363848f706c21f61a5e43d8230c21a9f97c6cbaafa1d95b30c1e3629e59aa3",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B02_RF/metrics.json",
+      "sha256": "946eef79cc89146db323d9fcb6c8462685416d59b9cdde34876a16b02c7cd4b8",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B03_CNN/metrics.json",
+      "sha256": "eeca553169918923675eb20b027830806cc745aed9cd09bbbc195fccf4e8a8d7",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B04_Fusion/metrics.json",
+      "sha256": "4b31ccbe149b87db3674766cfb77b39d5222f90f7abc555b1a42fa5cff8be2de",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "cea36d22e1d60f019c7040691f620f477718a8ad7b92438c088c6494e5dfd6a2",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B06_AllTools/metrics.json",
+      "sha256": "52cedc0d6141e8f099622c8c6098bd1670ff64f675ff74d79fa6dc103b26ac9b",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B07_Random/metrics.json",
+      "sha256": "4319fbb3129216d570cbbccfa8011a4e9303a3182c83e113306e0dfdc330d9c2",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B08_Rule/metrics.json",
+      "sha256": "8fa05de475e0719f1305f3aa63fd647ffd4b4992bda7f6f850008dca115aa901",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B09_Greedy/metrics.json",
+      "sha256": "aef1164645a48c643d14537c0132b34c3b4ed6995b8a1db7f7748b22ba1c6fe0",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/B10_Supervised/metrics.json",
+      "sha256": "62ea2805adc16825fffddfc42fe51fc468b003385b4692e8cb1e47360169ea54",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "8cf6e54536c5e09f3dd93eb664b9201978d0c2684f3cef2bc851af9e9e11a86d",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "951fa80718fbbec546c3c97919fc34ee2b4469317ea4e7b854dd4424935f16f5",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "32fe4a8e5be3860eb824d0e454aa1f702977bcb914fc760992e1ef2fbfc8a5f9",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "eefe7c855aac7ce575b6157966859474173065b28ce41c412f08c2bcb6f445f5",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "336ff5199d7719a0b10c2218274ae81a637d6d53b8d537ccf9bd36b81be8609a",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "38358b47d056a15fc3296432d18b3b5c224c077bc2abce383fb1e33972b3f165",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "c6d2c644de18710a0d3c5bdfe9662ae97bec2ee1764da70d824207060d2a5c84",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "a689fe69ba6ffa3bd20de002e2c33ef9e80f084e5f4723c5b8213a0091e1a9b2",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "470f36cf598ae3781da928898d072e39f16495fd31cd7374a9257d56332b23de",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "e7a584d92011c195ed9cc34e58fa31a808c5bd2b830f89bd14fb32e2ec90346d",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "700010c70572f021df4f34dddf4ffb716ab35b4a323984e88b6ea30a8d481fe2",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "4e16862d45e4ebd94720cb79a49cae7208dd01eb8df6a8889f598b0137415d19",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "621119e2d37a66a69d3b7c0e713b02345d437be461120442249a018a2443bf21",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "95035c9d30d7d92b3c6158f678c70543e5e59ecff9a644c2a92aeda418eea899",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "7c388ddc168bbee5206e1dd264f05c54ad04a8398acb3aaba9caf6d63b73bbaf",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "8c6bf9fb9bdb90bc283dd962b95a97d97f47e7d97ec088b9703b22a7af4d0361",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "1f42c9788e8f8076db7ab04a91eac0ecfc56a17478bdfc616bace47af510654c",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "51eb87ecacf40950fe860cf304b5ac4c74fa3719a355599c0b90ed1aeb42ef52",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "155d0879ba9a9eea1de622f35df1432e47c219cdd60eda145eaed4a237ec24fe",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "21d09a33c324cb1a9d3f293f35151a7e39cf888b3f508cb5d36b051f6c73e02d",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold3/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "35fb39ebc8b583fcf12514c13fb5977791ca12bcbe2dc15feeae2fa300bcf7ad",
+      "status": "Verified",
+      "samples": 18006
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B01_LR/metrics.json",
+      "sha256": "3118dc572efe14911ed62b28990cf978c0cc2b9286afdbedd8e72820907756fb",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B02_RF/metrics.json",
+      "sha256": "24321b4943be5e84ac21eeffb1ad17765b3b254837f44d09a123b59224e1b632",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B03_CNN/metrics.json",
+      "sha256": "cacc6a6b9097597fb2b9b28e2b2f7c4d446a4798bfbc29570098e9a7484257cf",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B04_Fusion/metrics.json",
+      "sha256": "5ae498dc1784a8378bbc2fe647db539abd1904d7c146c2817b62ca50aae907cf",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "01a57d9d23bcb6eb9630a71b140946fa1070003a518f3f2a094632a73927a5ca",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B06_AllTools/metrics.json",
+      "sha256": "a6d9aff88bbbd156f70683de6c64349e3431f5ac7ca8cbe276e99ab094078804",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B07_Random/metrics.json",
+      "sha256": "81a242ade48b61d7b086ba3599250f8696eb40654f8464b6644b18ee6800ffa2",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B08_Rule/metrics.json",
+      "sha256": "8ae05ff9fefe90fd7122ef3a3c1fef8ce636ec615d0b8f296aff14874d616eb8",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B09_Greedy/metrics.json",
+      "sha256": "b45f571eb79d0be033164227d6c425929c14c4168e7b7fe8cd3195f38b170d11",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/B10_Supervised/metrics.json",
+      "sha256": "5ca048360f8d59fdebb373a3ebd420f5d6063392483e1b5492dd4985db240d12",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "7f000a687f55a016e57a3203b69b5c6cde2833f0051fdeb7f8302b547f1e3eb0",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "8c35c9cc75d427fabeed9b35d2a402108841a546451b4bde23d4030025c93ee4",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "8d308b7d0d588848a6acc67ddb4ef58142937a60b723397d287149c26239154e",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "712eb809e3d2b03ee27178e47311b812ed5e0819a07815ef6c3f8d91d737e47f",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "b3d40c1b9ee4d0ef4d61e78ccf90641d969536e58e1929b77f12a7c3f28fc3e3",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "74615a1f3aec0cd2e803de85faed3831f3f7a88a7ce15d00249f8f41678cee82",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "2457171f732c4ec261212247609ceb7e4bdcaf95cd69c98c76f169cbf1369069",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "68a13cbe11de43250eda7196fe46010cb4a73d30540b1459d25bf4649a4d51e1",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "df311a223282750a31cf4b847640ca8b90e6e37b071933064955d11558d07402",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "07409914e95980394ef192c1989d8af7c6cebd9d84e94b412c5bdfb1f02d6cd8",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "c2568f19df51ba4f5ef8e87720d287e99561c22efc1754434f321dabfeef5a06",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "d20524000b642054ddd5eb4b2304aba6e85ece3f7c3eed0a8a03eac6db37f38b",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "002eb76eeecfb64ed34432732053ecf595754532741b6ce6b5062275ef14198d",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "9ae820e32c39cd560edf37b4961303b588c14bb62d8282f3dd0fab1b82ff7a80",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "f16ac20fb33bd5e8334000395fdbf4560aa8f72fbe8a43957f75e760562418a8",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "86a43ed9f9f14ed3897661c4899a8db5e47b013a820f0860d8be50821d192703",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "5132d3fea2b26a5fe36ed3f0ad3d9e3efe940d2a367d4a5e91a575fbfee2269f",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "1923e19554c99ea6ac74e9539adf5a2f104b2e8d6385e7ffee58021d6c6ac8bc",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "7c5882bedbc63b4d71d1a99e4745d1fa76b08306cb742ced84ff9235d49ef2d6",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "f09924d6da89f9a6c3f3772cc85093ffddb1cb82b8469fdbe7a452155ce64b2e",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsv/fold4/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "96870fdfc5d799dd49cfa37e625ec594d464ad842d3a57d572159ddede64ae5e",
+      "status": "Verified",
+      "samples": 16711
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B01_LR/metrics.json",
+      "sha256": "cf9e0a56c6cb3972d470c627426bbd1f7234db3793e56bee200abbf5d5f65ab4",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B02_RF/metrics.json",
+      "sha256": "08666529fb5200f53cf3d181bed423c7713ce75a763ff5e71ab6de0f96b7bab7",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B03_CNN/metrics.json",
+      "sha256": "4731aa02f7ff864c013b5f21bd88c4feb9a4aafeaad7e6ab4769fc38dab1b4e5",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B04_Fusion/metrics.json",
+      "sha256": "cd5a4f8b743461591540c40b6e676235c31f3d3aeefbcea9f23f3db517743140",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "6d42e04ffc45718ccb1bef9ff070fe8bb3cd916d4f6dea14645817e04b0bbfa4",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B06_AllTools/metrics.json",
+      "sha256": "37d1e9cb5d46d71843215bc4a75e70e8543b27f02f8493fe1fb85e65cfab2991",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B07_Random/metrics.json",
+      "sha256": "ec3e7b975a4410b47e5ceefa55ff49e720b94438f8ecc1d4d3a57a5221cfbd71",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B08_Rule/metrics.json",
+      "sha256": "7cec50d44dcd1a27e6024c46d4dd2fca5586c097c0927b43387b24804110df23",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B09_Greedy/metrics.json",
+      "sha256": "17bd18c0f9259f7a1c5a035fd2b43e695c6fc1114666aeeb5a0effb32a9899a8",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/B10_Supervised/metrics.json",
+      "sha256": "6f526d63a3a2d6fecd0be50ff5c48c2162471248bc015b369f98061df79f3bbf",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "c43147da1bab148db6e6b4fc3239cf427aed97463f628ef2dffd17b9c5b7a009",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "b092d0d6d1628a4eb93c7211e6854932b871336abdbeaf5955255ced66693d2c",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "6a947cbaab8be693f6a607cbb6a4d15eb243dbf3f85481f99a8877a48d7e6c95",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "b96008135230ac62a84c9b43872dfb0f9cb81de1254e88e1a8d8b2a5863b2254",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "572065f4331f89a2a2e0f728e4cb6ab14efacbfb3669402a612e487eb309d05f",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "521f3170dd421676753fcfdd0574c7076c116e458fedce4bc5865b3c5f2cda04",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "059a8c1507e3185fe35f462d05764bcba00c240c1dbc7fc1526f14b24d9c5381",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "93efa8a34817369127bcbb075fcf8f79f85373549682d5ccd4ea2c55db39f44c",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "a446ccf0fc8429708265d26044ab571f6967a8dd69c6e7926f22153fbec5ee3c",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "872b9d82f1518ae391a553388363e5cf63c7e6fc6aeb7b8d63fec6d3d17e438a",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "c3ac9c8bbf40e40e4b8ed00ce8eb3eca38aa2bb325610d62518da696684c13a1",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "8170e18387e7496913a293d3a56be0f4c907a9cf68f83d8af9897a72bca1a6f4",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "bdb8fd46127593befc98e10fe3915f7d3e175f2db3bb9b83557e7ac3a90f8914",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "a88ff2e173c7022096eb3b651f2c5958add62920c24ba329105b2d5c22e7891b",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "000ca65cf63b7bd22da4c5d3acb6f7efbb9a0415d1907feac2ce7ae09b24c297",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "3aa6caad1dbe024cb3276875f00a6a946cc036e42030770fcf7942fdcf0eacad",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "29f1c07a0969537d98bb31b07baf57eba96fa74b1b9d0ab756d5406048b80358",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "5acb1fa08a4cac4b5c2ac678a2933b7d0a74dad36a59a1149eddd6818b0d3489",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "b588ddb72f8aad109bbbc335d2d8a4ad015f8003133ad01aa7b05e144a31f8b6",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "3644606521524f1922f0c5f893a6b38f4f089054c0b33114ef68448a212460d5",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold0/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "6714e3527c8d8c6e781978b1a31594d502ee0648609c15f2f2d2748bd263cbb5",
+      "status": "Verified",
+      "samples": 16789
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B01_LR/metrics.json",
+      "sha256": "0377998246d9f4f3b49f1b662c57dd4afb7f74dde1a39774177d8a20964c83fd",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B02_RF/metrics.json",
+      "sha256": "af51e74e2b04182feb98cb11023685275e2d4b7fde3fa6070ee027fed25030ac",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B03_CNN/metrics.json",
+      "sha256": "faaa8a740e3bd854f75bd4fcffc0d3ff2e26691587c74225f4d95ba0e4144b94",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B04_Fusion/metrics.json",
+      "sha256": "31be5e01417a5d2bd131d3b62b23a8c0488cf6e7c5af6f39e5ccb1b25dc8d93d",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "2de84168335092da349460a3727f0da58dcce4db7397882f6d3ef91b400addf5",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B06_AllTools/metrics.json",
+      "sha256": "d1d5ab77ef6e0804e29ec27231c85eac1c7e7dd01b29ea4f252fa340616180ad",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B07_Random/metrics.json",
+      "sha256": "feffb92a59c8e2854683874682a3a8577696218b2d32fb0d4b000a055eec2bd4",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B08_Rule/metrics.json",
+      "sha256": "899277e4d517af162fc45f054484b10cc12813fe708ac60f162549a9cea67e36",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B09_Greedy/metrics.json",
+      "sha256": "8e603c05eaa5ae217b3817d950fe4a9a9bfa68650fee9363f863f5362a08ce03",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/B10_Supervised/metrics.json",
+      "sha256": "16577aeb05b664aefcdfaa3bb27a679ce696f47907bea5cbb77e58b406601efe",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "939b339f298d6c1d3b3c17208835dab07b348edd0a14d35cbfaf24c8dca303d1",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "48b9ca8cbe74d73df6bf7248a8a5d5d1e348d88ccc76ef2cdc9f5650234d094f",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "6b68a6d5749ed8759615bbc62c99f6036103d767541288c8c1cdd06b23ca3276",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "23435a26d30132e144f2194099ba88993afdea833b2749fa21a87861f462854e",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "e4486734bca5e7f644d22557e92297bf8f9f4fd3b9919488afb71c3d70cfbacf",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "f9b8f6d72c8e9bbdc140581068c18874f1153539f52640203f89454f2bd33bce",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "5302fcc4e7d4ab3fff2acea2a97cfa7d48b4f94a531276895e2d09f2ab9909c6",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "4999ba7a3105834ac10d74a699b041fef516df246a04fe9b5acabe547ce8a30b",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "437eb5d3d2ffcec24676f9409d0c9d7a700ace0d347c8f8bd645b515db5fee41",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "18797c2aa8aef89610c01485163690f5c0e53a7c859d5756fa51e7315fa9609a",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "c99b023ccf2bf6dab831e3bb2db8c9a689d476d5aca85c7f66265bf96aa769e2",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "3b09930931a0650fcbd2ff28fde122a3a93e3ebb47d872fd4f727f98f5e4855b",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "6bbcbdd7f571bc6b7a3b02ccadc01bfa59b0379ca279183b84f456b5bb196059",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "8c973193c4196fb256523327bf2ca9ebe6a95eccd9b554d6de414dd7ae243d16",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "9c6f65888e105317f1a090e2e7663de309aaa1bda32c7314501f2d80481bdf05",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "1ddf05c80de3be42c6efdf69f17bb1ee63e4e6b086ad0e1a141af184ac8ddb0e",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "f93d854d10d0296641c4215a9cc693a0651db0203e0771f31675f77e41c21a25",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "2298cb0289a770b709bef4285a0a75e2f2fae7057ed1c8586192fd498793ff1a",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "997b3c8c5a0a49929c83baf86fa5006e7e130888aec04b1a9a94547241156b43",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "f2b36466ead14095be13458f5eac932e5a312187c71953481f95349c5fde00f2",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold1/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "c8a478c056275afde2106f77c7f09d302a771286355f17d4109f493f1be6b291",
+      "status": "Verified",
+      "samples": 17168
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B01_LR/metrics.json",
+      "sha256": "e6e66589637341d0db7850314fad5c2670d7913c1fce8471626318c044b9420c",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B02_RF/metrics.json",
+      "sha256": "69933aafae2b7faeb49c31c7bc32bc33f5a3fbcbd9a7f0c6cd701dc3d360ca63",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B03_CNN/metrics.json",
+      "sha256": "9e0e05a66e0c8821f21f625e597a71579d60a1c823d38bbee3895d00608d8924",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B04_Fusion/metrics.json",
+      "sha256": "4421e415ebc16e7b389e90591fcd78af3927421f0f5715798b8777c53f51a4d2",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "66f424fa5d6e43859a023b4186ccdec560d8d131a5a436edafc3d061f70ad281",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B06_AllTools/metrics.json",
+      "sha256": "07394a0ea1b96bb70dc108b6d5b3e055d2ffa44b9d21906e23b2bbb2132380de",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B07_Random/metrics.json",
+      "sha256": "9c31f02cfbe06fc00121e3481d40656d8832309d706106fe223c86dc9a0b821c",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B08_Rule/metrics.json",
+      "sha256": "1dd8dd7938d57f14b6efbad52b59ccfd148c6e8983d10f0ab065fc6fb29ee2e5",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B09_Greedy/metrics.json",
+      "sha256": "75261402ce34b98fd090d357140977f9285c18c065930e6027e93e085b62b433",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/B10_Supervised/metrics.json",
+      "sha256": "4a57f6d463e661c4316cbee45b181e79669d0fdbc24fe3387133cd3e5d542d81",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "9e05a209f283b7474222c2d5c13e15329ab7f445a8306f4660276642747f076c",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "4927d0c5f4125f781bdc0cabb9cb36a11437198bf798f310ad44b104b53c40a0",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "9981e484a3c76c083059c105aa5b8598da4a1a23804ce5589d694d158703a164",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "4a913a21529159eca0e5b0435f39e0b7e22e129054de07e717c052e41fee5201",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "398188dfc2fae06b4160d08b399961b2cfaf9da852b99ec6b3730295928868c0",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "e499b26587f5297994ded22f49e469d6b6e76ede3c8ca5dd2b7911ab01561aa0",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "d077f40e1c1a3b44511fb618274ed70f710290fdba10b12ef2e87144592ddb92",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "cdc2bef0beea8b05316287b27ff600848872ea155c3e0d6c2a9c212667a238b4",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "d948a5e8aed4332ad6eb3c3b4079cfa1f8564be746383e0bf94d1b379569042b",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "415ef86537f529b398075d118c01913cc5419384f38f85403cf688d3c5fdfe47",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "59ef950f967b764b9471a3ba83b8286af2ccd55dc50d5942d8223181a0a18ad0",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "6a4ec67bd66ef0f12988ffd5824d25e122763a7b54a3d97c3028acfecfb66bea",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "5eef8317fbe1c9094736a9f66afadcf758e048f2c2e54140cdf65f37a750955c",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "7b14dfe996ddfb35efda755e1206458bb3bc4a9c42510da7efa35bb0334beefb",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "22fd57506a746b8f493f854cd986aca52cca2375e1b7f29eeab6702240ce1364",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "9dd91dba1214827b8dcaa581024145d335c3f5bfd6c0592f234bd582f9e0bd9c",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "9bebae524e67d8306e265d7634f38e12f91bc3c09e7ae6028097800fdf004eab",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "01b79474cb495003733d2691b7e20054f09aeed379d5e386d26b3f8d6d8938a8",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "ad801c22d510823782a02892f674cc9aa139e838c88844397b7feae22771f46c",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "536b9e9278c430a429512a4fc1822e541005abdfacb52ee530455fbec1323db5",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold2/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "a9287210575bc05b4b239029cbd81d642a462d4e488201844d1441949013c1c6",
+      "status": "Verified",
+      "samples": 17585
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B01_LR/metrics.json",
+      "sha256": "c329d4530c7e0469fa6e3c562452bd6c48e25c988f6644726f596a1ba46dd6d5",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B02_RF/metrics.json",
+      "sha256": "62f63044093d3fca884cddab1ca310b7af846307310961977cd3ef795befb9ee",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B03_CNN/metrics.json",
+      "sha256": "36a0f3ef5b7f32d4580faf42a17bff41fb35e9b6e50b5da70909effa03ea1177",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B04_Fusion/metrics.json",
+      "sha256": "0d27fb9f3fc3a72c5dd0adadef916ff63a807cd855c95c6e9ff6f394ebe52c99",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "11d925acb452d72426dcea6da677b50053dbf0f2a35bd042458c034f6c5d66f0",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B06_AllTools/metrics.json",
+      "sha256": "e067a064320fa739a60de745ecf9fd3c1605279c79192a9e3d7f14a62b9407cc",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B07_Random/metrics.json",
+      "sha256": "30fca4e8062693c40a9cf2ecd5565d8030859880eb5ffd6b9e61b7bc8c93ca3b",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B08_Rule/metrics.json",
+      "sha256": "bfe02de3241aee096311b834729de7a0a9c722754c7af66c5c7eed64dffb9ebc",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B09_Greedy/metrics.json",
+      "sha256": "bf7749ae62f31e5f10dd110a48f5aeabd81dccb4da0d5a17fd6e923bf4a96c77",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/B10_Supervised/metrics.json",
+      "sha256": "c0a8dc6c6f99cbe74fcbe52a612f2ccb64917f6d435b3c70b44c8e7202c2e8cb",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "2cb3379636ac37593dad715b690cdbfd8f06bae2062ccc0c9907908b707efd44",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "57e7b687bf829fe402f514dca666fd24f09ad173d9385fad5bbae056d06878c0",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "751cc1b8e3ce8198262620041d339deba122d5e5e7ebf7416846002813a38a10",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "98419a174f574716282b1ead6ce5368ab5d33a5cf84bb63da02a0be28010836d",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "cd48cc3eeb02de8bd15647324f3cf7073d07ac3a0917651f10059df23cd6efe6",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "783a3f47448068bbd097da84b7e38b2f218d65b436d1b2da8292f9a1966501b7",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "aa4a025462af36c28d82067e43300e1eafdd1fa7db9469073211cee388bd0b53",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "502d44e6757f55cbf56ea19bb3a130eab50a4251fbbbd98400ea8f8974b3440c",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "84e6457185a4d38a6b3684fcb2bf70e8405a7faf5e6c14ad10453678381251c2",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "ff7072830e86481b2e32684b5d3f925edba80470c2780052f19d03a0ab214bd9",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "862f6044e3f197300101d12b7adc2ea8bd4d2b6d436019b666e6a6620e2612e9",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "d69c8f47f2d367b31f7e809df2fed8b70885a4c6f4d481fc8d00d83ad708a0cf",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "ce08ef74b39ce3d4475b2a2ca006ccbb41e6939b797650f140f82dbb452639ce",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "edba4916e57ea6b704c0533c9d2e30684afa47780876e9dc34603288f07c341b",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "ff6401f806648f02dfd922bdf2e7c223f966a1934f2b42dfef6c65d5ad7e60a0",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "dd02325e6284e458fb9204bea78280536a0141dbbd1002264ebc00204e984f48",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "88566acfa4a983ceeb801a9b5e55bccf11bf540f6a766c1ebb8c6dd9a1024ed7",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "2c4933a2cad0ecc2675fe705c29fef499f137eea0062fd39d64cb406b29cbf77",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "654933a9b8cbdee3d5eb4025739c4d515a55bfcbbc8fdcf34de755df7e12daab",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "b560f2aaf2e32b7a385bb7be58a42264c9bec59a01c3c1f3f815f5d53ff603d2",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold3/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "89d3df1ebfb712ebf1c1fb2f7e836c0809fcbebb1893ed11886736b126552fe3",
+      "status": "Verified",
+      "samples": 18018
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B01_LR/metrics.json",
+      "sha256": "00cbad01861a6b5042303ba0660d044c19a2c49e4f1c0f5c4954dcded9bbae40",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B02_RF/metrics.json",
+      "sha256": "47f0a442cfc9b655edf3caa334140081561878003bd4bb3a6216e83730cb348f",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B03_CNN/metrics.json",
+      "sha256": "997199db465b91fdcf7f98f87b3f87a9f4611c97d293437fc4fc6282210bd273",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B04_Fusion/metrics.json",
+      "sha256": "0a73b757e9107e0e1c7b51b64c893b0efc335bac182036d210e77a6b50be3fbe",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B05_Ensemble/metrics.json",
+      "sha256": "8be6454992e3dd5158516c958fda406dcb4400d69876bf73270754a0728999b9",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B06_AllTools/metrics.json",
+      "sha256": "dbcd14643e7902cc8cf82a4834db9ad032fef403276ddb828bcee58942ae2f61",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B07_Random/metrics.json",
+      "sha256": "d43be591698b523488e7ce74aaac46ac2514e2968e481aa1b8d13d593ea03743",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B08_Rule/metrics.json",
+      "sha256": "91a801114ea75e7f1e8ca0b9001ca397d3ee5e232043f08f17c0dac11e3aaa46",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B09_Greedy/metrics.json",
+      "sha256": "fde2c823644f19e91d8728267d3720e25da395204dc49c89326477779e10d478",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/B10_Supervised/metrics.json",
+      "sha256": "1bdaa0a451afe2727e041e0825c495bbe4721e7881b410b9405a2a0c4173ede2",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed123/metrics.json",
+      "sha256": "52645a8b96db9751a78cfaf5b421abbeca24c90c0e17cc0c8a3478caac8858ad",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed2026/metrics.json",
+      "sha256": "9f38a365f98b5d58c90c1d90eb280a7168ce632f1da8da4cc5c3e13a8e795d76",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed3407/metrics.json",
+      "sha256": "1b945e32446084689a6b8e4cb8d5779f701dce141c416ce28b57c18795dc129f",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed42/metrics.json",
+      "sha256": "c5b3729f49af1c9b69927b3919d3db0d74a5efd06fff86f68472e178c3988096",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed9527/metrics.json",
+      "sha256": "05087adf24f325c130e08fe9aba0d33a34da66471b2da307d3b30325c4c12603",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed123/metrics.json",
+      "sha256": "4e4e407ec7be9ab6cb208bb0518d0b719a6f7a1bb34ef63393d4c82f6f69c202",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed2026/metrics.json",
+      "sha256": "741f4c386666174b67b1ff152c3b5ddacb6e6645c9a0cb5069d344a174839191",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed3407/metrics.json",
+      "sha256": "6b32be8ae5cee401421cd816c359eaef97634d4af815a5b2511435b0c0003c07",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed42/metrics.json",
+      "sha256": "40f23e6549fb775e015c0db2e4f391f99dd017e039bd848387f1ecc4dfc624e7",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed9527/metrics.json",
+      "sha256": "1a0fc52ce57d60b306dbc4e472525e0fb41a7e276cbc1575dd2ab54d0cab0a0f",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed123/metrics.json",
+      "sha256": "27b6087c27fb30f35ab250fd5b8726daeba890c754987df7400c9dd92e1e0903",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed2026/metrics.json",
+      "sha256": "88fa785877ed91cc9c274ee1d744117e377db8d11e97554f72d15e2aac9b797f",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed3407/metrics.json",
+      "sha256": "64548bb0eba2577edde6b50ba2e580abe34be7a793fe495921affecb2d889440",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed42/metrics.json",
+      "sha256": "edac1b75629df3d69d08a548ec0fd0753e48e27bbadee7f50d1c6c8f4bb364d2",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed9527/metrics.json",
+      "sha256": "8c6b45c1099c39cd4d794c758b2f1bf1200b26c3f42ea24ffc7a628a2aa6652c",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed123/metrics.json",
+      "sha256": "dc6b144885e9920c83ea431e52b985f40385498894607d90a04b09d2c8139377",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed2026/metrics.json",
+      "sha256": "aeff3414c0ebcd6d49914fc2fda4e0a891c1e221ce12aad8e23562e8ca1e944e",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed3407/metrics.json",
+      "sha256": "7e802b457cbc48ffd678865d876dc8c02b42ee4af5a66f57cfcef1c4e7e26d1a",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed42/metrics.json",
+      "sha256": "fa7175532b615e7e2b5f2bbaa3326aba20018e3d22002602d30cd43986600c64",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed9527/metrics.json",
+      "sha256": "abe7f54af023d335b32e74431ee2dd886fece60ae32928a4db6d703c614906eb",
+      "status": "Verified",
+      "samples": 16726
+    },
+    {
+      "path": "results/rl_agent/nested_v2/nsvf/fold4/evaluation/R01_ExpectedDP/metrics.json",
+      "sha256": "6afa93b9d59f9a4f9b695011a54109e73865d1c400f5b510d7f3414d58f0aec1",
+      "status": "Verified",
+      "samples": 16726
+    }
+  ],
+  "scope": "independent confusion, risk, calibration, reward, patient metrics and legal paths; no production metric import"
+}

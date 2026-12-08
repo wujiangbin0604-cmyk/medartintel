@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "samples": 85857,
+  "patient_groups": 37,
+  "classes": [
+    "N",
+    "S",
+    "V"
+  ],
+  "outer_fold": 1,
+  "smoke": false,
+  "protocol": {
+    "version": "nested_patient_v2",
+    "partitions": {
+      "policy_train": [
+        "subject_100",
+        "subject_101",
+        "subject_103",
+        "subject_105",
+        "subject_112",
+        "subject_114",
+        "subject_115",
+        "subject_117",
+        "subject_118",
+        "subject_121",
+        "subject_124",
+        "subject_203",
+        "subject_205",
+        "subject_210",
+        "subject_213",
+        "subject_214",
+        "subject_215",
+        "subject_221",
+        "subject_222",
+        "subject_230",
+        "subject_231"
+      ],
+      "policy_validation": [
+        "subject_106",
+        "subject_200",
+        "subject_209",
+        "subject_220"
+      ],
+      "calibration": [
+        "subject_122",
+        "subject_201_202",
+        "subject_207",
+        "subject_233"
+      ],
+      "outer_evaluation": [
+        "subject_108",
+        "subject_109",
+        "subject_113",
+        "subject_119",
+        "subject_223",
+        "subject_228",
+        "subject_232",
+        "subject_234"
+      ]
+    }
+  },
+  "split_sha256": "3c4c93a2f5fde12c6a86a1d54dde2ed79acd6b9500ae3c2c57c4913de2199fa9",
+  "checkpoint_hashes": {
+    "results/rl_agent/nested_v2/nsv/fold1/base/final/A0.pt": "bde750c16663517c306e6acf473198aa9acea56b2b0be01c7765875493a7304d",
+    "results/rl_agent/nested_v2/nsv/fold1/base/final/A2.pt": "1c61088a2fb772d522cdfa3e1343ff6e1651cde8e20b116202f670c2b262289e",
+    "results/rl_agent/nested_v2/nsv/fold1/base/final/lr.joblib": "1f923d204dfdcaaeca27cd0be47bc6b592af9a27a829527797403eebc73482db",
+    "results/rl_agent/nested_v2/nsv/fold1/base/final/rf.joblib": "ad697eb2026204e36eb5d8aa2bcc916c389b6c0180324691cccbba86cdda6403",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner0/A0.pt": "f65d28dad63df97b912081cc8fa80254d47962124ecf0b353904e13f014723f5",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner0/A2.pt": "41056d802e880c56b22a137788a165f190934f033ba76d3c307ea6ccf90463b5",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner0/lr.joblib": "b57169353bf6307e17d1c15746c44b7dfcf824e22f03281667547bf4ce288777",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner0/rf.joblib": "457446c8b59e21e8d85971cffb0a2a88ef94da8261374d6f7097ba5e232e10ac",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner1/A0.pt": "84d6dcf07a931fd5cc2174149a76fe83c9dc058b69c713875ef7784e55e8d63e",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner1/A2.pt": "5931792963195b91ea25dffcf6b14d75f9d36e7fb10c5260db79ccece8892624",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner1/lr.joblib": "f8d8e29ab1196ca6890745dbbbf3f8d7417cf431f86059a2c56b9f37ff83f079",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner1/rf.joblib": "f52b75d9431ee1327b2efb33bcef99ee87eae2786c73a0c3ecf89441ece78d2e",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner2/A0.pt": "22f327014925b1efb2a95c739811e566673f15872c47cba6a9a78b2ac63b1f94",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner2/A2.pt": "f6460b8777f3642950307a5cc9530c47822f5d67f8f7e7302dfb84a09ad5e7f2",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner2/lr.joblib": "84a962c8b7de8a2dc4de85f0b6cfd6e75c938c14965757979753013933a4d862",
+    "results/rl_agent/nested_v2/nsv/fold1/base/inner2/rf.joblib": "924d59ca52763849226a1bcf6bc58813bfeaa2fb5e5168533fda39856041e006"
+  },
+  "local_model_hashes": {
+    "lineage.json": "dcc811f5db42880ab7e0c5e950233d1f5783b67eb557a00f44ee6e16bc5c90c6",
+    "calibration.json": "bfb88019a8b3ad5ee88cd178700be4bd3215e0a40b48f6aa0c801617294fb4e7"
+  },
+  "cache_sha256": "c092cc65bd94a040ffd67ed9e1e0e9f579d2b7d642e090e0f4dd8febab6838ee",
+  "source_sha256": "84c34c5e843f9d120eb54a4c9632c7da9f84b1af016104fbfc73920beb5367e8",
+  "classification": "calibrated equal mean; OOF model per training patient",
+  "lineage_sha256": "dcc811f5db42880ab7e0c5e950233d1f5783b67eb557a00f44ee6e16bc5c90c6",
+  "tool_latency": {
+    "0": {
+      "n": 24,
+      "p50_ms": 0.4673999937949702,
+      "p95_ms": 0.6589200173038988,
+      "preprocessing_p50_ms": 0.035249991924501956,
+      "forward_or_feature_p50_ms": 0.4274499951861799,
+      "rr_feature_p50_ms": 0.0
+    },
+    "1": {
+      "n": 24,
+      "p50_ms": 24.46474999305792,
+      "p95_ms": 25.205664997338317,
+      "preprocessing_p50_ms": 0.006900008884258568,
+      "forward_or_feature_p50_ms": 24.456500017549843,
+      "rr_feature_p50_ms": 0.0
+    },
+    "2": {
+      "n": 24,
+      "p50_ms": 0.5610500084003434,
+      "p95_ms": 0.7278250181116163,
+      "preprocessing_p50_ms": 0.013949989806860685,
+      "forward_or_feature_p50_ms": 0.5471500189742073,
+      "rr_feature_p50_ms": 0.0
+    },
+    "3": {
+      "n": 24,
+      "p50_ms": 0.13744999887421727,
+      "p95_ms": 0.21071998489787794,
+      "preprocessing_p50_ms": 0.0016499980119988322,
+      "forward_or_feature_p50_ms": 0.00829999044071883,
+      "rr_feature_p50_ms": 0.1273500092793256
+    },
+    "4": {
+      "n": 24,
+      "p50_ms": 0.5928500031586736,
+      "p95_ms": 0.9177450061542912,
+      "preprocessing_p50_ms": 0.036950004869140685,
+      "forward_or_feature_p50_ms": 0.5543500010389835,
+      "rr_feature_p50_ms": 0.0
+    },
+    "5": {
+      "n": 24,
+      "p50_ms": 0.10849999671336263,
+      "p95_ms": 0.14939501124899832,
+      "preprocessing_p50_ms": 0.0015999976312741637,
+      "forward_or_feature_p50_ms": 0.10670001211110502,
+      "rr_feature_p50_ms": 0.0
+    },
+    "6": {
+      "n": 24,
+      "p50_ms": 0.0692999892635271,
+      "p95_ms": 0.10797001159517093,
+      "preprocessing_p50_ms": 0.001200009137392044,
+      "forward_or_feature_p50_ms": 0.06764999125152826,
+      "rr_feature_p50_ms": 0.0
+    }
+  },
+  "tool_timing_sha256": "98a863d0aace697b26c4cd168d4d09a324a5fa54f079c7c3aa4fee49435a6806"
+}

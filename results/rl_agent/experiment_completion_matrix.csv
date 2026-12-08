@@ -1,0 +1,22 @@
+﻿Experiment,Planned Runs,Completed Runs,Failed Runs,Evaluated Patients,Evaluated Heartbeats,Available Metrics,Result Path,Current Status
+ablation_retrain,110,110,0,,,protocol-specific artifacts,results/rl_agent/ablations_v2/,Completed
+baseline_fitting,10,10,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+budget_selection,10,10,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+cache,10,10,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+cost_generalization_training,24,24,0,,,protocol-specific artifacts,results/rl_agent/cost_shift_v2/,Completed
+development_sensitivity,210,210,0,,,protocol-specific artifacts,results/rl_agent/reward_sensitivity_v2/,Completed
+evaluate_ablation,2,2,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+evaluate_cost,2,2,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+evaluate_external,2,2,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+evaluate_rewards,2,2,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+evaluate_risk,2,2,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+external_adaptation,54,54,0,,,protocol-specific artifacts,results/rl_agent/external_v2/,Completed
+external_cache,14,14,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+knowledge,2,2,0,,,protocol-specific artifacts,"results/rl_agent/policy_consistency_v2/, representation_v2/, intervention_v2/",Completed
+llm,1,0,1,,,protocol-specific artifacts,results/rl_agent/llm/evaluation.json,CompletedWithFailures
+outer_evaluation,10,10,0,37 per protocol,"86,286 NSVF; 85,857 NSV, unique outer evaluation total","Macro-F1, balanced accuracy, class recall/coverage, coverage, risk, AURC, ECE, cost, reward, latency",results/rl_agent/nested_v2/{protocol}/fold*/evaluation/,Completed
+reward_confirmation,50,50,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+risk_sensitive_training,70,70,0,,,protocol-specific artifacts,results/rl_agent/risk_sensitive_v2/,Completed
+robustness,2,2,0,,,protocol-specific artifacts,results/rl_agent/robustness_v2/,Completed
+tool_timing,10,10,0,,,protocol-specific artifacts,results/rl_agent/,Completed
+train,150,150,0,,,protocol-specific artifacts,results/rl_agent/nested_v2/{protocol}/fold*/training/,Completed

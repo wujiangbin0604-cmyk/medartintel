@@ -1,0 +1,192 @@
+{
+  "id": "V2_Fig16",
+  "title": "Balanced accuracy",
+  "caption": "balanced_accuracy averaged over registered outer folds and seeds; each point derives from outer-patient predictions.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed"
+  },
+  "rows": [
+    {
+      "protocol": "nsv",
+      "method": "B01_LR",
+      "balanced_accuracy": 0.5022087840345126,
+      "series": "nsv/B01_LR"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B02_RF",
+      "balanced_accuracy": 0.5774733924017983,
+      "series": "nsv/B02_RF"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B03_CNN",
+      "balanced_accuracy": 0.5798687047635509,
+      "series": "nsv/B03_CNN"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B04_Fusion",
+      "balanced_accuracy": 0.7978738587984866,
+      "series": "nsv/B04_Fusion"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B05_Ensemble",
+      "balanced_accuracy": 0.7163337753394873,
+      "series": "nsv/B05_Ensemble"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B06_AllTools",
+      "balanced_accuracy": 0.7163337753394873,
+      "series": "nsv/B06_AllTools"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B07_Random",
+      "balanced_accuracy": 0.6033321824474507,
+      "series": "nsv/B07_Random"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B08_Rule",
+      "balanced_accuracy": 0.5980852349514232,
+      "series": "nsv/B08_Rule"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B09_Greedy",
+      "balanced_accuracy": 0.5539266170490729,
+      "series": "nsv/B09_Greedy"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B10_Supervised",
+      "balanced_accuracy": 0.7135983384066484,
+      "series": "nsv/B10_Supervised"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "balanced_accuracy": 0.7731491411623175,
+      "series": "nsv/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "balanced_accuracy": 0.749288380131219,
+      "series": "nsv/M_double_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "balanced_accuracy": 0.776932775249701,
+      "series": "nsv/M_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "balanced_accuracy": 0.7812231608806297,
+      "series": "nsv/M_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "R01_ExpectedDP",
+      "balanced_accuracy": 0.7808180012189118,
+      "series": "nsv/R01_ExpectedDP"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B01_LR",
+      "balanced_accuracy": 0.41683530172489974,
+      "series": "nsvf/B01_LR"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B02_RF",
+      "balanced_accuracy": 0.42097262713627004,
+      "series": "nsvf/B02_RF"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B03_CNN",
+      "balanced_accuracy": 0.4738150142630483,
+      "series": "nsvf/B03_CNN"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B04_Fusion",
+      "balanced_accuracy": 0.5462279051212762,
+      "series": "nsvf/B04_Fusion"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B05_Ensemble",
+      "balanced_accuracy": 0.5239380898638981,
+      "series": "nsvf/B05_Ensemble"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B06_AllTools",
+      "balanced_accuracy": 0.5239380898638981,
+      "series": "nsvf/B06_AllTools"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B07_Random",
+      "balanced_accuracy": 0.48551847612317145,
+      "series": "nsvf/B07_Random"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B08_Rule",
+      "balanced_accuracy": 0.46178918995496465,
+      "series": "nsvf/B08_Rule"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B09_Greedy",
+      "balanced_accuracy": 0.38880337255619085,
+      "series": "nsvf/B09_Greedy"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B10_Supervised",
+      "balanced_accuracy": 0.543750205111657,
+      "series": "nsvf/B10_Supervised"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "balanced_accuracy": 0.99966239027684,
+      "series": "nsvf/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "balanced_accuracy": 0.5922494705062389,
+      "series": "nsvf/M_double_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "balanced_accuracy": 0.5706167758489454,
+      "series": "nsvf/M_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "balanced_accuracy": 0.545284300334092,
+      "series": "nsvf/M_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "R01_ExpectedDP",
+      "balanced_accuracy": 0.5214392524209605,
+      "series": "nsvf/R01_ExpectedDP"
+    }
+  ],
+  "png_dpi": 300
+}

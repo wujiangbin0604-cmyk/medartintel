@@ -23,8 +23,8 @@ RUN python -m pip install --no-cache-dir --only-binary=:all: -r /tmp/requirement
 
 COPY . /app
 RUN useradd --uid 10001 --create-home --shell /usr/sbin/nologin ecg \
-    && mkdir -p /app/web/runtime \
-    && chown ecg:ecg /app/web/runtime \
+    && mkdir -p /app/web/runtime /app/results/rl_agent \
+    && chown -R ecg:ecg /app/web/runtime /app/results/rl_agent \
     && python deploy/ubuntu22/verify_bundle.py --files-only
 
 USER ecg

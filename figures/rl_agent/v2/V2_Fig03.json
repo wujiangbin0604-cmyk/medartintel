@@ -1,0 +1,93 @@
+{
+  "id": "V2_Fig03",
+  "title": "F class sample flow",
+  "caption": "Ribbon widths are proportional to F counts. Original holdout remains unused; V2 fold 0 roles partition all 429 development F beats.",
+  "config": {
+    "protocol": "nsvf",
+    "fold": 0
+  },
+  "sources": {
+    "results/rl_agent/data_audit/class_flow.csv": "4a462dfa98dac75128c07d3f7346d448f72d2e46ba444b5384ddddc74b73697e",
+    "results/rl_agent/patient_splits/nsvf_nested_v2.json": "07f776269b1c91498f2a4b9dee96b511fdc242ba06142e480087e9ef62a8088d"
+  },
+  "rows": [
+    {
+      "source_stage": 0,
+      "source": "Raw F",
+      "target_stage": 1,
+      "target": "Window excluded",
+      "F_count": 3
+    },
+    {
+      "source_stage": 0,
+      "source": "Raw F",
+      "target_stage": 1,
+      "target": "Valid windows",
+      "F_count": 800
+    },
+    {
+      "source_stage": 1,
+      "source": "Valid windows",
+      "target_stage": 2,
+      "target": "Untouched holdout",
+      "F_count": 371
+    },
+    {
+      "source_stage": 1,
+      "source": "Valid windows",
+      "target_stage": 2,
+      "target": "Development",
+      "F_count": 429
+    },
+    {
+      "source_stage": 1,
+      "source": "Window excluded",
+      "target_stage": 2,
+      "target": "Excluded",
+      "F_count": 3
+    },
+    {
+      "source_stage": 2,
+      "source": "Development",
+      "target_stage": 3,
+      "target": "outer_evaluation",
+      "F_count": 366
+    },
+    {
+      "source_stage": 2,
+      "source": "Development",
+      "target_stage": 3,
+      "target": "calibration",
+      "F_count": 17
+    },
+    {
+      "source_stage": 2,
+      "source": "Development",
+      "target_stage": 3,
+      "target": "policy_validation",
+      "F_count": 15
+    },
+    {
+      "source_stage": 2,
+      "source": "Development",
+      "target_stage": 3,
+      "target": "policy_train",
+      "F_count": 31
+    },
+    {
+      "source_stage": 2,
+      "source": "Excluded",
+      "target_stage": 3,
+      "target": "Excluded",
+      "F_count": 3
+    },
+    {
+      "source_stage": 2,
+      "source": "Untouched holdout",
+      "target_stage": 3,
+      "target": "Untouched",
+      "F_count": 371
+    }
+  ],
+  "png_dpi": 300
+}

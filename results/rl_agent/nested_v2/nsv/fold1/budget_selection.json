@@ -1,0 +1,51 @@
+{
+  "status": "Completed",
+  "version": "per-outer-budget-v2.1",
+  "selected_steps": 50000,
+  "development_fold": 1,
+  "algorithm": "dqn",
+  "seed": 42,
+  "candidates": [
+    {
+      "steps": 25000,
+      "score": 0.1225520833333333,
+      "checkpoint_sha256": "3e3110d4ed0fde6458cf4c39b957c40d2ed9799756c777d6b10f57af0111a5ae"
+    },
+    {
+      "steps": 50000,
+      "score": 0.28023437500000004,
+      "checkpoint_sha256": "6d3c969f3980a4e93fc7a5f0a27c22eabf7cde8e6c762fd9486a5c147c45cd7f"
+    },
+    {
+      "steps": 100000,
+      "score": 0.28432291666666665,
+      "checkpoint_sha256": "baed36494ab0094cce471f7c33a6b91b4d5edac4df35d0727bebdf853089d1ec"
+    }
+  ],
+  "selection_scope": "only this outer fold validation patients; outer results unopened",
+  "config": {
+    "env_config": {
+      "sampling": "patient_class"
+    },
+    "validation_sampling": "class_stratified",
+    "selection_metric": "class_mean_utility",
+    "validation_interval": 5000,
+    "validation_backend": "batch"
+  },
+  "validation_patients": [
+    "subject_106",
+    "subject_200",
+    "subject_209",
+    "subject_220"
+  ],
+  "excluded_outer_patients": [
+    "subject_108",
+    "subject_109",
+    "subject_113",
+    "subject_119",
+    "subject_223",
+    "subject_228",
+    "subject_232",
+    "subject_234"
+  ]
+}

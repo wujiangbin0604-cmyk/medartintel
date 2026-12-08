@@ -1,0 +1,21 @@
+{
+  "version": "V7 Round2 / Agent V3.1",
+  "date": "2026-12-08",
+  "python_tests": 80,
+  "python_failures": 0,
+  "browser_passed": 4,
+  "browser_failures": 0,
+  "full_api_tasks": 48,
+  "full_api_requirements_met": 47,
+  "targeted_regression_tasks": 9,
+  "targeted_regression_met": 9,
+  "integrity": {
+    "original_llm": true,
+    "patient_results.csv": true,
+    "method_outer_seed.csv": true,
+    "patient_statistics.json": true,
+    "variability.json": true
+  },
+  "summary": "results/rl_agent/publication/api_benchmark_summary.json",
+  "source": "Derived public summary of immutable local experiment artifacts; no raw API request or credential included."
+}

@@ -1,0 +1,80 @@
+{
+  "settings": {
+    "fit_id_hash": "d6d06a96ae8a3c9b402881a129e639a420480021ae067cd678aaaf10821fbe27",
+    "target_id_hash": "a2dbb57ffb96d7f9bc0bf26fd5dae13a86cb0a1337c62a537593d7bb9c88af37",
+    "classes": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "epochs": 12,
+    "seed": 20261216,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_100",
+    "subject_103",
+    "subject_105",
+    "subject_108",
+    "subject_109",
+    "subject_112",
+    "subject_115",
+    "subject_118",
+    "subject_119",
+    "subject_121",
+    "subject_122",
+    "subject_124",
+    "subject_205",
+    "subject_210",
+    "subject_215",
+    "subject_220",
+    "subject_221",
+    "subject_222",
+    "subject_228",
+    "subject_230",
+    "subject_231",
+    "subject_234"
+  ],
+  "prediction_patients": [
+    "subject_101",
+    "subject_106",
+    "subject_113",
+    "subject_114",
+    "subject_117",
+    "subject_200",
+    "subject_201_202",
+    "subject_203",
+    "subject_207",
+    "subject_209",
+    "subject_213",
+    "subject_214",
+    "subject_223",
+    "subject_232",
+    "subject_233"
+  ],
+  "actual_fit_samples": 49889,
+  "fit_class_counts": [
+    47515,
+    552,
+    1791,
+    31
+  ],
+  "warnings": [],
+  "seconds": 235.20008310000412,
+  "timings": {
+    "A0": 95.92363100001239,
+    "A2": 96.86736069998005,
+    "lr": 9.418577500007814,
+    "rf": 32.85711430001538
+  },
+  "hashes": {
+    "A0.pt": "c9c3499e0cf573fd851e82a9f4309a2c1b8e67bd736209c9700d582b18b08655",
+    "A2.pt": "1bde82dae761f4d579fb27ef745c062eb5b34a10512a4f83a9ee6f7007947dca",
+    "history.json": "d05ba766c3844e2606bddac537ce036d86fcaff3aa27dad8f26cffa379a0b5f3",
+    "lr.joblib": "613da2bc5702409b98c88068d7473b264412c22584e4edaee8ab9ff1381e16ff",
+    "predictions.npz": "4ffc959faeedbc11ab89a74512cf0c7591e7398981ce88f34a1aa7ab5d4b89c8",
+    "rf.joblib": "ba47687585fa2fb1a4e9ca5000c22d3128d2940fb75241e14d1a961b0749fb32",
+    "scaler.json": "ba871c2b13bf2f11ccfdc3e8c36661f80af27c7126a477e273c2140af8c15aea"
+  }
+}

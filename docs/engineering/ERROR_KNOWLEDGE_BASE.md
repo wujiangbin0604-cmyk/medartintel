@@ -1,0 +1,26 @@
+# MedArtIntel 错误知识库
+
+开始新开发任务前读取本文件和 AGENT_DEVELOPMENT_RULES.md。工程修复版本为 agent-v3；历史研究版本仍为 nested_v2。
+
+| Error ID | 错误/模块 | 根因或证据结论 | 受影响任务 | 修复与回归 |
+|---|---|---|---|---|
+| LLM-001 | Task/Report Schema 混用；provider_v2 | 原消息构建把此前 assistant 的执行报告结构作为新阶段示例。最小复现确认跨阶段消息继承；历史原始响应未留存，不能断言它是所有历史错配的唯一原因 | LLM multi_turn、Hybrid rr | 阶段枚举绑定实际Pydantic Schema；上下文仅以受限状态数据进入user payload。test_task_report_schema_isolation / test_stage_context_isolation |
+| LLM-002 | JSON未闭合或缺分隔符；provider_v2 | 原实现直接json.loads且忽略finish_reason，统一512输出上限。历史4次格式错误没有原始响应/finish_reason，因此截断原因未证实 | Hybrid multi_turn/report/budget/trace | finish_reason→完整性→JSON→Schema→语义校验；独立阶段token预算；保存原文/位置/usage。test_truncated_json_response等 |
+| LLM-003 | Report must cite an actual numeric fact | Prompt给出空claims示例且语义错误发生在调用恢复机制之外；没有唯一字段/单位/任务绑定 | LLM single_beat/trace，Hybrid single_beat | Fact Registry、fact_id/task/evidence/field/unit、后端数字格式；错误反馈重生成。test_report_requires_numeric_fact等 |
+| LLM-004 | LLM失败审计信息不足；provider_v2 | usage仅保存请求摘要和用量，不保存原文与结束原因 | 所有失败类型 | V3每次请求独立JSON审计；test_failed_response_metadata |
+| AGENT-005 | 整体Failed覆盖了阶段成功 | 原任务只有全局状态，报告失败时缺少独立分类/报告完成标记；原分类结果实际仍保存在report中 | 所有报告失败任务、评测分母 | 八个完成标志、阶段状态/耗时、task-specific门控；test_report_failure_preserves_decision / test_failed_task_accounting |
+| EVAL-006 | 非LLM方法报告/多轮要求缺少统一实现 | 原评测report/trace依赖llm_summary，multi_turn限定LLM模式；规则方法即使已分类仍无法满足完整系统要求 | Rule/DQN/QR-DQN report/trace/multi_turn | 确定性同契约报告、同目标心拍上下文、统一task_kind/分母。新结果只记录为本地完整系统集成，不改旧基准 |
+| BUDGET-007 | Windows并发预算锁PermissionError | 独占创建锁文件在Windows竞争时可抛PermissionError而非FileExistsError；新回归重现 | 并发请求预算 | 同时处理两种竞争异常，超时失败关闭，跨实例共享文件账本。test_request_budget_enforcement |
+
+完整旧失败记录：results/rl_agent/llm_v3/original_failures.json。
+复现修复前3失败：results/rl_agent/llm_v3/before.log / before.xml。
+九类恢复回放：results/rl_agent/llm_v3/historical_replay/evaluation.json，标记为“由错误签名重建的本地输入”，不是历史原始响应，也不是新真实API性能。
+
+所有修复当前未提交；基线Commit SHA：67f61f17d8d1160f90fd168fe4c5e07598c951bd。
+
+
+## 2026-12-08 完整API重跑新增错误
+
+- LLM-008：DeepSeek在已执行RR后重复选择RR。实际ActionSchema仍包含被mask禁用的动作；修复为当前状态合法枚举子集，并明确已执行工具。永久测试：test_action_schema_excludes_executed_tools、test_repeat_tool_response_recovers_with_narrowed_schema。原始请求和失败在完整ECG基准中保留；修复结果在独立V3.1目录。
+- AGENT-009：工具完成标记延后到终止才记录，导致后续动作失败时已完成工具被误计。修复为真实工具成功后立即更新。永久测试：test_failed_next_action_preserves_completed_tool_goal。
+- 计数与完整结果见API_RERUN_20261208_REPORT.md；工作区未提交，基线commit保持67f61f17d8d1160f90fd168fe4c5e07598c951bd。

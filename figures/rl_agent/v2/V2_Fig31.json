@@ -1,0 +1,281 @@
+{
+  "id": "V2_Fig31",
+  "title": "Tool transitions",
+  "caption": "Observed action-to-action counts from held-out outer Double DQN trajectories.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/policy_consistency_v2/nsvf/fold0/double_dqn_seed42_transitions.json": "576f561c08fbb82c159c9bc28431ec846f051bea5010baf64f59082538a18b1d",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold1/double_dqn_seed42_transitions.json": "1d5e4e402a51ab3e8e6577b1d30322ef5fe0d78f49ec2e387bfd447c47876a54",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold2/double_dqn_seed42_transitions.json": "4180dfb8940662b23aea1b4a2b3c47a0d7a0df83b1590c934556379679476fe9",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold3/double_dqn_seed42_transitions.json": "54c497eb3222bdb93c4f935b71c8c4f5e91a247d41e1a9bbbe251636e946b5c0",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold4/double_dqn_seed42_transitions.json": "f6926f5d420d05d736c2f73a305e4ed602cf9ae87c7a6f6eeb1a3cddb469b7d2"
+  },
+  "rows": [
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ABSTAIN",
+      "count": 1421
+    },
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ACCEPT",
+      "count": 3465
+    },
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "ANALYZE_RR",
+      "count": 28387
+    },
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "CHECK_QUALITY",
+      "count": 6132
+    },
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_CNN",
+      "count": 6916
+    },
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_FUSION",
+      "count": 8315
+    },
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_LR",
+      "count": 2446
+    },
+    {
+      "from": "ANALYZE_MORPHOLOGY",
+      "to": "RUN_RF",
+      "count": 7991
+    },
+    {
+      "from": "ANALYZE_RR",
+      "to": "ABSTAIN",
+      "count": 53
+    },
+    {
+      "from": "ANALYZE_RR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "count": 17878
+    },
+    {
+      "from": "ANALYZE_RR",
+      "to": "CHECK_QUALITY",
+      "count": 1279
+    },
+    {
+      "from": "ANALYZE_RR",
+      "to": "RUN_CNN",
+      "count": 195
+    },
+    {
+      "from": "ANALYZE_RR",
+      "to": "RUN_FUSION",
+      "count": 35821
+    },
+    {
+      "from": "ANALYZE_RR",
+      "to": "RUN_LR",
+      "count": 3789
+    },
+    {
+      "from": "ANALYZE_RR",
+      "to": "RUN_RF",
+      "count": 25459
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "ABSTAIN",
+      "count": 2624
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "ACCEPT",
+      "count": 14401
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_MORPHOLOGY",
+      "count": 607
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "ANALYZE_RR",
+      "count": 3608
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "RUN_CNN",
+      "count": 7662
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "RUN_FUSION",
+      "count": 2826
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "RUN_LR",
+      "count": 3294
+    },
+    {
+      "from": "CHECK_QUALITY",
+      "to": "RUN_RF",
+      "count": 4603
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "ABSTAIN",
+      "count": 6949
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "ACCEPT",
+      "count": 6054
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "ANALYZE_MORPHOLOGY",
+      "count": 3145
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "ANALYZE_RR",
+      "count": 944
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "CHECK_QUALITY",
+      "count": 5812
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "RUN_FUSION",
+      "count": 3909
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "RUN_LR",
+      "count": 1472
+    },
+    {
+      "from": "RUN_CNN",
+      "to": "RUN_RF",
+      "count": 2786
+    },
+    {
+      "from": "RUN_FUSION",
+      "to": "ABSTAIN",
+      "count": 1046
+    },
+    {
+      "from": "RUN_FUSION",
+      "to": "ACCEPT",
+      "count": 18372
+    },
+    {
+      "from": "RUN_FUSION",
+      "to": "ANALYZE_MORPHOLOGY",
+      "count": 708
+    },
+    {
+      "from": "RUN_FUSION",
+      "to": "CHECK_QUALITY",
+      "count": 17823
+    },
+    {
+      "from": "RUN_FUSION",
+      "to": "RUN_CNN",
+      "count": 3795
+    },
+    {
+      "from": "RUN_FUSION",
+      "to": "RUN_LR",
+      "count": 10575
+    },
+    {
+      "from": "RUN_FUSION",
+      "to": "RUN_RF",
+      "count": 4252
+    },
+    {
+      "from": "RUN_LR",
+      "to": "ABSTAIN",
+      "count": 1593
+    },
+    {
+      "from": "RUN_LR",
+      "to": "ACCEPT",
+      "count": 4720
+    },
+    {
+      "from": "RUN_LR",
+      "to": "ANALYZE_MORPHOLOGY",
+      "count": 24172
+    },
+    {
+      "from": "RUN_LR",
+      "to": "CHECK_QUALITY",
+      "count": 5473
+    },
+    {
+      "from": "RUN_LR",
+      "to": "RUN_CNN",
+      "count": 7478
+    },
+    {
+      "from": "RUN_LR",
+      "to": "RUN_FUSION",
+      "count": 3106
+    },
+    {
+      "from": "RUN_LR",
+      "to": "RUN_RF",
+      "count": 6975
+    },
+    {
+      "from": "RUN_RF",
+      "to": "ABSTAIN",
+      "count": 7791
+    },
+    {
+      "from": "RUN_RF",
+      "to": "ACCEPT",
+      "count": 17797
+    },
+    {
+      "from": "RUN_RF",
+      "to": "ANALYZE_MORPHOLOGY",
+      "count": 1395
+    },
+    {
+      "from": "RUN_RF",
+      "to": "ANALYZE_RR",
+      "count": 2
+    },
+    {
+      "from": "RUN_RF",
+      "to": "CHECK_QUALITY",
+      "count": 3106
+    },
+    {
+      "from": "RUN_RF",
+      "to": "RUN_CNN",
+      "count": 5025
+    },
+    {
+      "from": "RUN_RF",
+      "to": "RUN_FUSION",
+      "count": 2594
+    },
+    {
+      "from": "RUN_RF",
+      "to": "RUN_LR",
+      "count": 14356
+    }
+  ],
+  "png_dpi": 300
+}

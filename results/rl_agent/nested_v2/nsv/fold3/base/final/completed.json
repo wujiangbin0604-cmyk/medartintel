@@ -1,0 +1,78 @@
+{
+  "settings": {
+    "fit_id_hash": "9e43064d6a6278c009a60431c8136c0b97d54a5fdd97642fe11506ee5e578248",
+    "target_id_hash": "afb5da7544d88ff6cda188034e3c3e10f60ba1be5a50a4787cdb94f9077d48d4",
+    "classes": [
+      "N",
+      "S",
+      "V"
+    ],
+    "epochs": 12,
+    "seed": 20261246,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_100",
+    "subject_101",
+    "subject_105",
+    "subject_106",
+    "subject_108",
+    "subject_109",
+    "subject_112",
+    "subject_113",
+    "subject_114",
+    "subject_115",
+    "subject_117",
+    "subject_118",
+    "subject_119",
+    "subject_124",
+    "subject_205",
+    "subject_207",
+    "subject_210",
+    "subject_213",
+    "subject_220",
+    "subject_222",
+    "subject_231",
+    "subject_234"
+  ],
+  "prediction_patients": [
+    "subject_103",
+    "subject_121",
+    "subject_122",
+    "subject_200",
+    "subject_201_202",
+    "subject_203",
+    "subject_209",
+    "subject_214",
+    "subject_215",
+    "subject_221",
+    "subject_223",
+    "subject_228",
+    "subject_230",
+    "subject_232",
+    "subject_233"
+  ],
+  "actual_fit_samples": 47190,
+  "fit_class_counts": [
+    44643,
+    689,
+    1858
+  ],
+  "warnings": [],
+  "seconds": 242.70774419998634,
+  "timings": {
+    "A0": 94.19224649999524,
+    "A2": 109.59614670000155,
+    "lr": 5.033489199995529,
+    "rf": 33.71503510000184
+  },
+  "hashes": {
+    "A0.pt": "f39ed21b4c3b88f6e5e41cf3c34b3711e726df039c64bf4c2e7b6dc3b98e3d6c",
+    "A2.pt": "8a9d3f1fd3f992323fda1b542845c1975d769b019be8a968142a47da215f3ad0",
+    "history.json": "dac6722880b555b241e27d99124ab766f03418ab30b1f10020abafc151ccf6ec",
+    "lr.joblib": "147814b38edea6990462008f91cdddbe7569be5545a3c9dce6f42278f3159c6c",
+    "predictions.npz": "5584cd77b1bf92122606e4192816c319987b7801201872ef832964a0ae586de5",
+    "rf.joblib": "5be5c4808b60717305445997af1aa458b49a1dd934666216b3cfb110afa0917d",
+    "scaler.json": "feed7de751632b4f0897753c094e2e37fe9177d8e78d93a251b4d3f5d727c175"
+  }
+}

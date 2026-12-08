@@ -1,2 +1,3 @@
-"""Compatible entry point for the schema-validated V2 provider."""
-from .provider_v2 import LLMProvider, LLMPolicy
+"""Stable entry point; V2 remains available for historical reproduction only."""
+from .provider_v3 import LLMProvider, LLMPolicy
+

@@ -1,0 +1,80 @@
+{
+  "settings": {
+    "fit_id_hash": "05fc419a460996e7c43739dc9625a14a59cc145487d7c8cf1dfebf823a5bcbaf",
+    "target_id_hash": "060c7b4480207d282fb09ed1ee18a7b56ff972fa757b1fd7f091a8284706782f",
+    "classes": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "epochs": 12,
+    "seed": 20261256,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_100",
+    "subject_101",
+    "subject_103",
+    "subject_106",
+    "subject_108",
+    "subject_109",
+    "subject_112",
+    "subject_117",
+    "subject_121",
+    "subject_122",
+    "subject_124",
+    "subject_200",
+    "subject_201_202",
+    "subject_205",
+    "subject_207",
+    "subject_214",
+    "subject_215",
+    "subject_222",
+    "subject_228",
+    "subject_230",
+    "subject_231",
+    "subject_234"
+  ],
+  "prediction_patients": [
+    "subject_105",
+    "subject_113",
+    "subject_114",
+    "subject_115",
+    "subject_118",
+    "subject_119",
+    "subject_203",
+    "subject_209",
+    "subject_210",
+    "subject_213",
+    "subject_220",
+    "subject_221",
+    "subject_223",
+    "subject_232",
+    "subject_233"
+  ],
+  "actual_fit_samples": 50217,
+  "fit_class_counts": [
+    46811,
+    655,
+    2724,
+    27
+  ],
+  "warnings": [],
+  "seconds": 233.576430599991,
+  "timings": {
+    "A0": 114.46219120000023,
+    "A2": 82.8490834000113,
+    "lr": 5.908838000003016,
+    "rf": 30.223705499985954
+  },
+  "hashes": {
+    "A0.pt": "fe17345f8dfb3628105ea3f437b9209feb8e29fb6f651f66ec7a84d8300a9115",
+    "A2.pt": "e805a742d986b84da7281e28c332db717471edd1b32fca99a09e94838f2c6b33",
+    "history.json": "956559898ebf9006ebeebb3641367478862e7a006136e4a13e19102998b241b3",
+    "lr.joblib": "3fa6e40bb3118d059a972a498885994a8ac01c0e7bc6f0160342505913154ea8",
+    "predictions.npz": "6b3d889ca4f372d96e7820383b609fa7a3059ea400b665a897210dddd4498189",
+    "rf.joblib": "72e69725d38aecfcbdcdfaa91058f9bdbfecb42b28cd0bcf573c619b06e4981e",
+    "scaler.json": "0122e9e530db578647dd2e5a034b81f7e2591399af0ae5b24e1443e90ad95653"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "settings": {
+    "fit_id_hash": "1b2f5fd20108fd5ac314320285fb8a0c9797e3ed19bb69b2b341396874ab08d8",
+    "target_id_hash": "158d01b9bc4b82d20da7e13b0743ebc8898df6bb744102708b67bab1b8e16e27",
+    "classes": [
+      "N",
+      "S",
+      "V"
+    ],
+    "epochs": 12,
+    "seed": 20261256,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_100",
+    "subject_101",
+    "subject_103",
+    "subject_106",
+    "subject_108",
+    "subject_109",
+    "subject_112",
+    "subject_113",
+    "subject_115",
+    "subject_117",
+    "subject_119",
+    "subject_121",
+    "subject_122",
+    "subject_124",
+    "subject_207",
+    "subject_213",
+    "subject_215",
+    "subject_222",
+    "subject_228",
+    "subject_230",
+    "subject_231",
+    "subject_234"
+  ],
+  "prediction_patients": [
+    "subject_105",
+    "subject_114",
+    "subject_118",
+    "subject_200",
+    "subject_201_202",
+    "subject_203",
+    "subject_205",
+    "subject_209",
+    "subject_210",
+    "subject_214",
+    "subject_220",
+    "subject_221",
+    "subject_223",
+    "subject_232",
+    "subject_233"
+  ],
+  "actual_fit_samples": 47230,
+  "fit_class_counts": [
+    44735,
+    473,
+    2022
+  ],
+  "warnings": [],
+  "seconds": 238.65204240000458,
+  "timings": {
+    "A0": 88.15388299999177,
+    "A2": 110.41845169998123,
+    "lr": 4.135777300019981,
+    "rf": 35.75620199998957
+  },
+  "hashes": {
+    "A0.pt": "a301575a050c871bff9fdfe3a6dc624740e361c1de0815ccbbdaa604952a6a92",
+    "A2.pt": "27aae0e11b0560e6f3ba736872c7ca424cc43dc13c679f3097299976cdc27d98",
+    "history.json": "280164f4b723292d5bfc654b8a24563aabbffe93ca3a4aeeef71ca7f1d01ea8c",
+    "lr.joblib": "a94d510f91aa6b038f8b0f8fa040f4d01a127916a1951a229fac769d2a94f6f2",
+    "predictions.npz": "49315c8416de025aff2ce0f85db7d6ab467b341d0b505a7953b6dbe0848341c5",
+    "rf.joblib": "0ee483eb96c4500ad47366f95c0b6b6a6e4499cbdeec30f6b2c3a80fc0d88248",
+    "scaler.json": "4085331ac6edbd6a25c2dddac19cfaa43573e24f517a33996c1ab988e35a8d90"
+  }
+}

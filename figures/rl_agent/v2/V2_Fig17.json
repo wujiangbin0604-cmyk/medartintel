@@ -1,0 +1,191 @@
+{
+  "id": "V2_Fig17",
+  "title": "Class recall",
+  "caption": "NSVF accepted-decision per-class recall averaged over held-out folds and seeds.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed123/metrics.json": "c43147da1bab148db6e6b4fc3239cf427aed97463f628ef2dffd17b9c5b7a009",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed2026/metrics.json": "b092d0d6d1628a4eb93c7211e6854932b871336abdbeaf5955255ced66693d2c",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed3407/metrics.json": "6a947cbaab8be693f6a607cbb6a4d15eb243dbf3f85481f99a8877a48d7e6c95",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "b96008135230ac62a84c9b43872dfb0f9cb81de1254e88e1a8d8b2a5863b2254",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed9527/metrics.json": "572065f4331f89a2a2e0f728e4cb6ab14efacbfb3669402a612e487eb309d05f",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed123/metrics.json": "521f3170dd421676753fcfdd0574c7076c116e458fedce4bc5865b3c5f2cda04",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed2026/metrics.json": "059a8c1507e3185fe35f462d05764bcba00c240c1dbc7fc1526f14b24d9c5381",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed3407/metrics.json": "93efa8a34817369127bcbb075fcf8f79f85373549682d5ccd4ea2c55db39f44c",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed42/metrics.json": "a446ccf0fc8429708265d26044ab571f6967a8dd69c6e7926f22153fbec5ee3c",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed9527/metrics.json": "872b9d82f1518ae391a553388363e5cf63c7e6fc6aeb7b8d63fec6d3d17e438a",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed123/metrics.json": "c3ac9c8bbf40e40e4b8ed00ce8eb3eca38aa2bb325610d62518da696684c13a1",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed2026/metrics.json": "8170e18387e7496913a293d3a56be0f4c907a9cf68f83d8af9897a72bca1a6f4",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed3407/metrics.json": "bdb8fd46127593befc98e10fe3915f7d3e175f2db3bb9b83557e7ac3a90f8914",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed42/metrics.json": "a88ff2e173c7022096eb3b651f2c5958add62920c24ba329105b2d5c22e7891b",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed9527/metrics.json": "000ca65cf63b7bd22da4c5d3acb6f7efbb9a0415d1907feac2ce7ae09b24c297",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed123/metrics.json": "3aa6caad1dbe024cb3276875f00a6a946cc036e42030770fcf7942fdcf0eacad",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed2026/metrics.json": "29f1c07a0969537d98bb31b07baf57eba96fa74b1b9d0ab756d5406048b80358",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed3407/metrics.json": "5acb1fa08a4cac4b5c2ac678a2933b7d0a74dad36a59a1149eddd6818b0d3489",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed42/metrics.json": "b588ddb72f8aad109bbbc335d2d8a4ad015f8003133ad01aa7b05e144a31f8b6",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed9527/metrics.json": "3644606521524f1922f0c5f893a6b38f4f089054c0b33114ef68448a212460d5",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed123/metrics.json": "939b339f298d6c1d3b3c17208835dab07b348edd0a14d35cbfaf24c8dca303d1",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed2026/metrics.json": "48b9ca8cbe74d73df6bf7248a8a5d5d1e348d88ccc76ef2cdc9f5650234d094f",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed3407/metrics.json": "6b68a6d5749ed8759615bbc62c99f6036103d767541288c8c1cdd06b23ca3276",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "23435a26d30132e144f2194099ba88993afdea833b2749fa21a87861f462854e",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed9527/metrics.json": "e4486734bca5e7f644d22557e92297bf8f9f4fd3b9919488afb71c3d70cfbacf",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed123/metrics.json": "f9b8f6d72c8e9bbdc140581068c18874f1153539f52640203f89454f2bd33bce",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed2026/metrics.json": "5302fcc4e7d4ab3fff2acea2a97cfa7d48b4f94a531276895e2d09f2ab9909c6",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed3407/metrics.json": "4999ba7a3105834ac10d74a699b041fef516df246a04fe9b5acabe547ce8a30b",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed42/metrics.json": "437eb5d3d2ffcec24676f9409d0c9d7a700ace0d347c8f8bd645b515db5fee41",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed9527/metrics.json": "18797c2aa8aef89610c01485163690f5c0e53a7c859d5756fa51e7315fa9609a",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed123/metrics.json": "c99b023ccf2bf6dab831e3bb2db8c9a689d476d5aca85c7f66265bf96aa769e2",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed2026/metrics.json": "3b09930931a0650fcbd2ff28fde122a3a93e3ebb47d872fd4f727f98f5e4855b",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed3407/metrics.json": "6bbcbdd7f571bc6b7a3b02ccadc01bfa59b0379ca279183b84f456b5bb196059",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed42/metrics.json": "8c973193c4196fb256523327bf2ca9ebe6a95eccd9b554d6de414dd7ae243d16",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed9527/metrics.json": "9c6f65888e105317f1a090e2e7663de309aaa1bda32c7314501f2d80481bdf05",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed123/metrics.json": "1ddf05c80de3be42c6efdf69f17bb1ee63e4e6b086ad0e1a141af184ac8ddb0e",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed2026/metrics.json": "f93d854d10d0296641c4215a9cc693a0651db0203e0771f31675f77e41c21a25",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed3407/metrics.json": "2298cb0289a770b709bef4285a0a75e2f2fae7057ed1c8586192fd498793ff1a",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed42/metrics.json": "997b3c8c5a0a49929c83baf86fa5006e7e130888aec04b1a9a94547241156b43",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed9527/metrics.json": "f2b36466ead14095be13458f5eac932e5a312187c71953481f95349c5fde00f2",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed123/metrics.json": "9e05a209f283b7474222c2d5c13e15329ab7f445a8306f4660276642747f076c",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed2026/metrics.json": "4927d0c5f4125f781bdc0cabb9cb36a11437198bf798f310ad44b104b53c40a0",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed3407/metrics.json": "9981e484a3c76c083059c105aa5b8598da4a1a23804ce5589d694d158703a164",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "4a913a21529159eca0e5b0435f39e0b7e22e129054de07e717c052e41fee5201",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed9527/metrics.json": "398188dfc2fae06b4160d08b399961b2cfaf9da852b99ec6b3730295928868c0",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed123/metrics.json": "e499b26587f5297994ded22f49e469d6b6e76ede3c8ca5dd2b7911ab01561aa0",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed2026/metrics.json": "d077f40e1c1a3b44511fb618274ed70f710290fdba10b12ef2e87144592ddb92",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed3407/metrics.json": "cdc2bef0beea8b05316287b27ff600848872ea155c3e0d6c2a9c212667a238b4",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed42/metrics.json": "d948a5e8aed4332ad6eb3c3b4079cfa1f8564be746383e0bf94d1b379569042b",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed9527/metrics.json": "415ef86537f529b398075d118c01913cc5419384f38f85403cf688d3c5fdfe47",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed123/metrics.json": "59ef950f967b764b9471a3ba83b8286af2ccd55dc50d5942d8223181a0a18ad0",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed2026/metrics.json": "6a4ec67bd66ef0f12988ffd5824d25e122763a7b54a3d97c3028acfecfb66bea",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed3407/metrics.json": "5eef8317fbe1c9094736a9f66afadcf758e048f2c2e54140cdf65f37a750955c",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed42/metrics.json": "7b14dfe996ddfb35efda755e1206458bb3bc4a9c42510da7efa35bb0334beefb",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed9527/metrics.json": "22fd57506a746b8f493f854cd986aca52cca2375e1b7f29eeab6702240ce1364",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed123/metrics.json": "9dd91dba1214827b8dcaa581024145d335c3f5bfd6c0592f234bd582f9e0bd9c",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed2026/metrics.json": "9bebae524e67d8306e265d7634f38e12f91bc3c09e7ae6028097800fdf004eab",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed3407/metrics.json": "01b79474cb495003733d2691b7e20054f09aeed379d5e386d26b3f8d6d8938a8",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed42/metrics.json": "ad801c22d510823782a02892f674cc9aa139e838c88844397b7feae22771f46c",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed9527/metrics.json": "536b9e9278c430a429512a4fc1822e541005abdfacb52ee530455fbec1323db5",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed123/metrics.json": "2cb3379636ac37593dad715b690cdbfd8f06bae2062ccc0c9907908b707efd44",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed2026/metrics.json": "57e7b687bf829fe402f514dca666fd24f09ad173d9385fad5bbae056d06878c0",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed3407/metrics.json": "751cc1b8e3ce8198262620041d339deba122d5e5e7ebf7416846002813a38a10",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "98419a174f574716282b1ead6ce5368ab5d33a5cf84bb63da02a0be28010836d",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed9527/metrics.json": "cd48cc3eeb02de8bd15647324f3cf7073d07ac3a0917651f10059df23cd6efe6",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed123/metrics.json": "783a3f47448068bbd097da84b7e38b2f218d65b436d1b2da8292f9a1966501b7",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed2026/metrics.json": "aa4a025462af36c28d82067e43300e1eafdd1fa7db9469073211cee388bd0b53",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed3407/metrics.json": "502d44e6757f55cbf56ea19bb3a130eab50a4251fbbbd98400ea8f8974b3440c",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed42/metrics.json": "84e6457185a4d38a6b3684fcb2bf70e8405a7faf5e6c14ad10453678381251c2",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed9527/metrics.json": "ff7072830e86481b2e32684b5d3f925edba80470c2780052f19d03a0ab214bd9",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed123/metrics.json": "862f6044e3f197300101d12b7adc2ea8bd4d2b6d436019b666e6a6620e2612e9",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed2026/metrics.json": "d69c8f47f2d367b31f7e809df2fed8b70885a4c6f4d481fc8d00d83ad708a0cf",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed3407/metrics.json": "ce08ef74b39ce3d4475b2a2ca006ccbb41e6939b797650f140f82dbb452639ce",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed42/metrics.json": "edba4916e57ea6b704c0533c9d2e30684afa47780876e9dc34603288f07c341b",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed9527/metrics.json": "ff6401f806648f02dfd922bdf2e7c223f966a1934f2b42dfef6c65d5ad7e60a0",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed123/metrics.json": "dd02325e6284e458fb9204bea78280536a0141dbbd1002264ebc00204e984f48",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed2026/metrics.json": "88566acfa4a983ceeb801a9b5e55bccf11bf540f6a766c1ebb8c6dd9a1024ed7",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed3407/metrics.json": "2c4933a2cad0ecc2675fe705c29fef499f137eea0062fd39d64cb406b29cbf77",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed42/metrics.json": "654933a9b8cbdee3d5eb4025739c4d515a55bfcbbc8fdcf34de755df7e12daab",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed9527/metrics.json": "b560f2aaf2e32b7a385bb7be58a42264c9bec59a01c3c1f3f815f5d53ff603d2",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed123/metrics.json": "52645a8b96db9751a78cfaf5b421abbeca24c90c0e17cc0c8a3478caac8858ad",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed2026/metrics.json": "9f38a365f98b5d58c90c1d90eb280a7168ce632f1da8da4cc5c3e13a8e795d76",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed3407/metrics.json": "1b945e32446084689a6b8e4cb8d5779f701dce141c416ce28b57c18795dc129f",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "c5b3729f49af1c9b69927b3919d3db0d74a5efd06fff86f68472e178c3988096",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed9527/metrics.json": "05087adf24f325c130e08fe9aba0d33a34da66471b2da307d3b30325c4c12603",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed123/metrics.json": "4e4e407ec7be9ab6cb208bb0518d0b719a6f7a1bb34ef63393d4c82f6f69c202",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed2026/metrics.json": "741f4c386666174b67b1ff152c3b5ddacb6e6645c9a0cb5069d344a174839191",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed3407/metrics.json": "6b32be8ae5cee401421cd816c359eaef97634d4af815a5b2511435b0c0003c07",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed42/metrics.json": "40f23e6549fb775e015c0db2e4f391f99dd017e039bd848387f1ecc4dfc624e7",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed9527/metrics.json": "1a0fc52ce57d60b306dbc4e472525e0fb41a7e276cbc1575dd2ab54d0cab0a0f",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed123/metrics.json": "27b6087c27fb30f35ab250fd5b8726daeba890c754987df7400c9dd92e1e0903",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed2026/metrics.json": "88fa785877ed91cc9c274ee1d744117e377db8d11e97554f72d15e2aac9b797f",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed3407/metrics.json": "64548bb0eba2577edde6b50ba2e580abe34be7a793fe495921affecb2d889440",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed42/metrics.json": "edac1b75629df3d69d08a548ec0fd0753e48e27bbadee7f50d1c6c8f4bb364d2",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed9527/metrics.json": "8c6b45c1099c39cd4d794c758b2f1bf1200b26c3f42ea24ffc7a628a2aa6652c",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed123/metrics.json": "dc6b144885e9920c83ea431e52b985f40385498894607d90a04b09d2c8139377",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed2026/metrics.json": "aeff3414c0ebcd6d49914fc2fda4e0a891c1e221ce12aad8e23562e8ca1e944e",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed3407/metrics.json": "7e802b457cbc48ffd678865d876dc8c02b42ee4af5a66f57cfcef1c4e7e26d1a",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed42/metrics.json": "fa7175532b615e7e2b5f2bbaa3326aba20018e3d22002602d30cd43986600c64",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed9527/metrics.json": "abe7f54af023d335b32e74431ee2dd886fece60ae32928a4db6d703c614906eb"
+  },
+  "rows": [
+    {
+      "method": "M_cvar_qr_dqn",
+      "class": "F",
+      "recall": 0.0
+    },
+    {
+      "method": "M_cvar_qr_dqn",
+      "class": "N",
+      "recall": 0.9993247805536799
+    },
+    {
+      "method": "M_cvar_qr_dqn",
+      "class": "S",
+      "recall": 0.0
+    },
+    {
+      "method": "M_cvar_qr_dqn",
+      "class": "V",
+      "recall": 1.0
+    },
+    {
+      "method": "M_double_dqn",
+      "class": "F",
+      "recall": 0.04183162393162393
+    },
+    {
+      "method": "M_double_dqn",
+      "class": "N",
+      "recall": 0.7644934498848331
+    },
+    {
+      "method": "M_double_dqn",
+      "class": "S",
+      "recall": 0.5951500611319814
+    },
+    {
+      "method": "M_double_dqn",
+      "class": "V",
+      "recall": 0.940846915643525
+    },
+    {
+      "method": "M_dqn",
+      "class": "F",
+      "recall": 0.03734235329351867
+    },
+    {
+      "method": "M_dqn",
+      "class": "N",
+      "recall": 0.8077819736925946
+    },
+    {
+      "method": "M_dqn",
+      "class": "S",
+      "recall": 0.4921848979831532
+    },
+    {
+      "method": "M_dqn",
+      "class": "V",
+      "recall": 0.9451578784265152
+    },
+    {
+      "method": "M_qr_dqn",
+      "class": "F",
+      "recall": 0.06237579451043874
+    },
+    {
+      "method": "M_qr_dqn",
+      "class": "N",
+      "recall": 0.6916062894595219
+    },
+    {
+      "method": "M_qr_dqn",
+      "class": "S",
+      "recall": 0.4852228449196666
+    },
+    {
+      "method": "M_qr_dqn",
+      "class": "V",
+      "recall": 0.9419322724467412
+    }
+  ],
+  "png_dpi": 300
+}

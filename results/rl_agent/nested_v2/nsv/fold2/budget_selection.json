@@ -1,0 +1,46 @@
+{
+  "status": "Completed",
+  "version": "per-outer-budget-v2.1",
+  "selected_steps": 25000,
+  "development_fold": 2,
+  "algorithm": "dqn",
+  "seed": 42,
+  "candidates": [
+    {
+      "steps": 25000,
+      "score": 0.28648437499999996,
+      "checkpoint_sha256": "ae83fb4a9d45eb00ed0554b87e6766480951202fcee666ebf32efe96e0d1c056"
+    },
+    {
+      "steps": 50000,
+      "score": 0.25880208333333327,
+      "checkpoint_sha256": "5420b772fbdb6d038cd7c7a95c2ba1aada39dae7e0e8ee8984e466c3ae2489e9"
+    }
+  ],
+  "selection_scope": "only this outer fold validation patients; outer results unopened",
+  "config": {
+    "env_config": {
+      "sampling": "patient_class"
+    },
+    "validation_sampling": "class_stratified",
+    "selection_metric": "class_mean_utility",
+    "validation_interval": 5000,
+    "validation_backend": "batch"
+  },
+  "validation_patients": [
+    "subject_201_202",
+    "subject_203",
+    "subject_209",
+    "subject_233"
+  ],
+  "excluded_outer_patients": [
+    "subject_100",
+    "subject_112",
+    "subject_115",
+    "subject_124",
+    "subject_200",
+    "subject_205",
+    "subject_222",
+    "subject_231"
+  ]
+}

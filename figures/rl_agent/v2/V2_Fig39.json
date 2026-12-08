@@ -1,0 +1,91 @@
+{
+  "id": "V2_Fig39",
+  "title": "Random direction controls",
+  "caption": "Random/equal-norm control interventions averaged over registered folds; these are functional controls, not causal medical evidence.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/intervention_v2/nsvf/fold0/summary.json": "da6b7b194d1012ea987712ee680b25ba212ded1ee0110d09bd87321f41a393b8",
+    "results/rl_agent/intervention_v2/nsvf/fold1/summary.json": "57b4b5c1fb5ea13c2719fbf2030a827b589c2766e8c267ff66e8548af7444b79",
+    "results/rl_agent/intervention_v2/nsvf/fold2/summary.json": "f1fee70390726194164789f1366c8e02b36158f797df35872ce636a2596f73e6",
+    "results/rl_agent/intervention_v2/nsvf/fold3/summary.json": "426e90017d801e35a82f8f54f0636883b818f88ac9ca52091d7566aff5e44f65",
+    "results/rl_agent/intervention_v2/nsvf/fold4/summary.json": "4c89de91834fb1292e09f7540190149ab3fd3bade9648032130ea30edf2ae2cb"
+  },
+  "rows": [
+    {
+      "mode": "equal_norm_projection",
+      "random_control": 0,
+      "reward_delta": -0.0004052595415961659
+    },
+    {
+      "mode": "equal_norm_projection",
+      "random_control": 1,
+      "reward_delta": 0.0017027920237468633
+    },
+    {
+      "mode": "equal_norm_projection",
+      "random_control": 2,
+      "reward_delta": 0.0007591361373330691
+    },
+    {
+      "mode": "equal_norm_projection",
+      "random_control": 3,
+      "reward_delta": 0.0008074347446368875
+    },
+    {
+      "mode": "equal_norm_projection",
+      "random_control": 4,
+      "reward_delta": 8.868127433161229e-05
+    },
+    {
+      "mode": "random_activation",
+      "random_control": 0,
+      "reward_delta": 0.00024393123287787025
+    },
+    {
+      "mode": "random_activation",
+      "random_control": 1,
+      "reward_delta": -1.5543176808186917e-05
+    },
+    {
+      "mode": "random_activation",
+      "random_control": 2,
+      "reward_delta": -0.00011714813118904042
+    },
+    {
+      "mode": "random_activation",
+      "random_control": 3,
+      "reward_delta": 0.00011075089151217632
+    },
+    {
+      "mode": "random_activation",
+      "random_control": 4,
+      "reward_delta": -0.00014250149317963085
+    },
+    {
+      "mode": "random_projection",
+      "random_control": 0,
+      "reward_delta": 0.00447175782179136
+    },
+    {
+      "mode": "random_projection",
+      "random_control": 1,
+      "reward_delta": 0.006607374336155633
+    },
+    {
+      "mode": "random_projection",
+      "random_control": 2,
+      "reward_delta": 0.001983143607653245
+    },
+    {
+      "mode": "random_projection",
+      "random_control": 3,
+      "reward_delta": 0.00352103046249623
+    },
+    {
+      "mode": "random_projection",
+      "random_control": 4,
+      "reward_delta": -0.00025276050063127026
+    }
+  ],
+  "png_dpi": 300
+}

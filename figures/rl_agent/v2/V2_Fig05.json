@@ -1,0 +1,993 @@
+{
+  "id": "V2_Fig05",
+  "title": "Outer class support",
+  "caption": "Natural outer class counts, with complete training/validation/calibration support in the companion CSV.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/patient_splits/nsv_nested_v2.json": "55c35848180da0d73729c57a2e49648dca7cde19c540888d6e2e5a8194af502a",
+    "results/rl_agent/patient_splits/nsvf_nested_v2.json": "07f776269b1c91498f2a4b9dee96b511fdc242ba06142e480087e9ef62a8088d"
+  },
+  "rows": [
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 47515
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 552
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 1791
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 8926
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 464
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 918
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6153
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1425
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "calibration",
+      "Class": "V",
+      "count": 1690
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 14696
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 310
+    },
+    {
+      "protocol": "nsv",
+      "fold": 0,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 1417
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 45319
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 446
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 1892
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 7775
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 507
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 1341
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "calibration",
+      "Class": "N",
+      "count": 9892
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "calibration",
+      "Class": "S",
+      "count": 286
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "calibration",
+      "Class": "V",
+      "count": 1249
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 14304
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 1512
+    },
+    {
+      "protocol": "nsv",
+      "fold": 1,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 1334
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 43894
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 398
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 2672
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 11010
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 574
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 1487
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6071
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1470
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "calibration",
+      "Class": "V",
+      "count": 714
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 16315
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 309
+    },
+    {
+      "protocol": "nsv",
+      "fold": 2,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 943
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 44643
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 689
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 1858
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 9102
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 215
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 1794
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6927
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1451
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "calibration",
+      "Class": "V",
+      "count": 1172
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 16618
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 396
+    },
+    {
+      "protocol": "nsv",
+      "fold": 3,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 992
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 44735
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 473
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 2022
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 10298
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 638
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 946
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6900
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1416
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "calibration",
+      "Class": "V",
+      "count": 1718
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 15357
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 224
+    },
+    {
+      "protocol": "nsv",
+      "fold": 4,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 1130
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 47515
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 552
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 1791
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_train",
+      "Class": "F",
+      "count": 31
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 8926
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 464
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 918
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "policy_validation",
+      "Class": "F",
+      "count": 15
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6153
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1425
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "calibration",
+      "Class": "V",
+      "count": 1690
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "calibration",
+      "Class": "F",
+      "count": 17
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 14696
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 310
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 1417
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 0,
+      "role": "outer_evaluation",
+      "Class": "F",
+      "count": 366
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 43650
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 513
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 2071
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_train",
+      "Class": "F",
+      "count": 21
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 10890
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 592
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 693
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "policy_validation",
+      "Class": "F",
+      "count": 366
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "calibration",
+      "Class": "N",
+      "count": 8446
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "calibration",
+      "Class": "S",
+      "count": 134
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "calibration",
+      "Class": "V",
+      "count": 1718
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "calibration",
+      "Class": "F",
+      "count": 24
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 14304
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 1512
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 1334
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 1,
+      "role": "outer_evaluation",
+      "Class": "F",
+      "count": 18
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 44346
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 748
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 2344
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_train",
+      "Class": "F",
+      "count": 33
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 9825
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 306
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 899
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "policy_validation",
+      "Class": "F",
+      "count": 366
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6804
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1388
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "calibration",
+      "Class": "V",
+      "count": 1630
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "calibration",
+      "Class": "F",
+      "count": 12
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 16315
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 309
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 943
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 2,
+      "role": "outer_evaluation",
+      "Class": "F",
+      "count": 18
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 44708
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 632
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 3114
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_train",
+      "Class": "F",
+      "count": 19
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 9922
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 289
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 925
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "policy_validation",
+      "Class": "F",
+      "count": 31
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6042
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1434
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "calibration",
+      "Class": "V",
+      "count": 785
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "calibration",
+      "Class": "F",
+      "count": 367
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 16618
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 396
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 992
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 3,
+      "role": "outer_evaluation",
+      "Class": "F",
+      "count": 12
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_train",
+      "Class": "N",
+      "count": 46811
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_train",
+      "Class": "S",
+      "count": 655
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_train",
+      "Class": "V",
+      "count": 2724
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_train",
+      "Class": "F",
+      "count": 27
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_validation",
+      "Class": "N",
+      "count": 8631
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_validation",
+      "Class": "S",
+      "count": 469
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_validation",
+      "Class": "V",
+      "count": 1299
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "policy_validation",
+      "Class": "F",
+      "count": 25
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "calibration",
+      "Class": "N",
+      "count": 6491
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "calibration",
+      "Class": "S",
+      "count": 1403
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "calibration",
+      "Class": "V",
+      "count": 663
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "calibration",
+      "Class": "F",
+      "count": 362
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "outer_evaluation",
+      "Class": "N",
+      "count": 15357
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "outer_evaluation",
+      "Class": "S",
+      "count": 224
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "outer_evaluation",
+      "Class": "V",
+      "count": 1130
+    },
+    {
+      "protocol": "nsvf",
+      "fold": 4,
+      "role": "outer_evaluation",
+      "Class": "F",
+      "count": 15
+    }
+  ],
+  "png_dpi": 300
+}

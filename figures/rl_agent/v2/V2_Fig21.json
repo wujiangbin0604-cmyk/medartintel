@@ -1,0 +1,192 @@
+{
+  "id": "V2_Fig21",
+  "title": "AURC",
+  "caption": "aurc averaged over registered outer folds and seeds; each point derives from outer-patient predictions.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed"
+  },
+  "rows": [
+    {
+      "protocol": "nsv",
+      "method": "B01_LR",
+      "aurc": 0.36420698802320794,
+      "series": "nsv/B01_LR"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B02_RF",
+      "aurc": 0.044133738793170244,
+      "series": "nsv/B02_RF"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B03_CNN",
+      "aurc": 0.31617121625150474,
+      "series": "nsv/B03_CNN"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B04_Fusion",
+      "aurc": 0.07821492976488167,
+      "series": "nsv/B04_Fusion"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B05_Ensemble",
+      "aurc": 0.07627660131165,
+      "series": "nsv/B05_Ensemble"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B06_AllTools",
+      "aurc": 0.07627660131165,
+      "series": "nsv/B06_AllTools"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B07_Random",
+      "aurc": 0.14874715960793217,
+      "series": "nsv/B07_Random"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B08_Rule",
+      "aurc": 0.3087831688909269,
+      "series": "nsv/B08_Rule"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B09_Greedy",
+      "aurc": 0.16563779775069717,
+      "series": "nsv/B09_Greedy"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B10_Supervised",
+      "aurc": 0.06762208615353742,
+      "series": "nsv/B10_Supervised"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "aurc": 0.09442119001421574,
+      "series": "nsv/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "aurc": 0.10137142924193134,
+      "series": "nsv/M_double_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "aurc": 0.10043008276545687,
+      "series": "nsv/M_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "aurc": 0.10994452177650695,
+      "series": "nsv/M_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "R01_ExpectedDP",
+      "aurc": 0.07194749303735337,
+      "series": "nsv/R01_ExpectedDP"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B01_LR",
+      "aurc": 0.5031281419856077,
+      "series": "nsvf/B01_LR"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B02_RF",
+      "aurc": 0.04833969827543465,
+      "series": "nsvf/B02_RF"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B03_CNN",
+      "aurc": 0.3717835875133624,
+      "series": "nsvf/B03_CNN"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B04_Fusion",
+      "aurc": 0.1908730220040752,
+      "series": "nsvf/B04_Fusion"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B05_Ensemble",
+      "aurc": 0.09477421989272636,
+      "series": "nsvf/B05_Ensemble"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B06_AllTools",
+      "aurc": 0.09477421989272636,
+      "series": "nsvf/B06_AllTools"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B07_Random",
+      "aurc": 0.18088675368127466,
+      "series": "nsvf/B07_Random"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B08_Rule",
+      "aurc": 0.349875111140054,
+      "series": "nsvf/B08_Rule"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B09_Greedy",
+      "aurc": 0.16398834632140263,
+      "series": "nsvf/B09_Greedy"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B10_Supervised",
+      "aurc": 0.08796879684603286,
+      "series": "nsvf/B10_Supervised"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "aurc": 0.11092822480077728,
+      "series": "nsvf/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "aurc": 0.16243194611326836,
+      "series": "nsvf/M_double_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "aurc": 0.13023337601697343,
+      "series": "nsvf/M_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "aurc": 0.1312405714704852,
+      "series": "nsvf/M_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "R01_ExpectedDP",
+      "aurc": 0.15418365063236297,
+      "series": "nsvf/R01_ExpectedDP"
+    }
+  ],
+  "png_dpi": 300
+}

@@ -1,0 +1,22 @@
+{
+  "status": "Completed",
+  "raw_records": 48,
+  "development_beats": 86286,
+  "development_patients": 37,
+  "development_class_counts": [
+    77290,
+    2751,
+    5816,
+    429
+  ],
+  "F_patients": 14,
+  "F_complete_RR": 429,
+  "F_complete_predictions": 429,
+  "F_lost_in_cache": 0,
+  "metadata_sha256": "1e4695468191536bf46ea271a84e04d6e82ec918811bd256e5b5ffba697f6c95",
+  "limitations": [
+    "Preprocessed Count means target annotations passing boundary/guard checks; no independent per-annotation post-filter stage exists.",
+    "Original test metadata counted only; test.npz and test predictions not opened.",
+    "Raw Other includes nonbeat annotations; annotation kind is separately retained."
+  ]
+}

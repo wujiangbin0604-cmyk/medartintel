@@ -1,0 +1,68 @@
+{
+  "$defs": {
+    "FactSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "task_id": {
+          "title": "Task Id",
+          "type": "string"
+        },
+        "source_tool": {
+          "title": "Source Tool",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_id",
+        "evidence_id",
+        "task_id",
+        "source_tool",
+        "field",
+        "value",
+        "unit"
+      ],
+      "title": "FactSchema",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "task_id": {
+      "title": "Task Id",
+      "type": "string"
+    },
+    "facts": {
+      "items": {
+        "$ref": "#/$defs/FactSchema"
+      },
+      "title": "Facts",
+      "type": "array"
+    }
+  },
+  "required": [
+    "task_id",
+    "facts"
+  ],
+  "title": "EvidenceSchema",
+  "type": "object"
+}

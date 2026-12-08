@@ -1,0 +1,406 @@
+{
+  "id": "V2_Fig34",
+  "title": "Seed action agreement",
+  "caption": "Action and exact decision-path agreement on identical legal held-out patient states.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/policy_consistency_v2/nsvf/fold0/agreement.csv": "ef08f21407b97b6b7f2ee1406bdb559cc9eb2e926c3d7f4733f638828dcfcfac",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold1/agreement.csv": "8c48746b71d83bb543c625a7bcd3263620737534834f68ddb141827c72a0e761",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold2/agreement.csv": "1788d4c85e9257a7bbc00c7072eb0365e03c394b837a5b2a8d70fe43ad8c9356",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold3/agreement.csv": "41018c124b5111166834f5dc2de0be749b56eb686f472c5931063c9b626134ae",
+    "results/rl_agent/policy_consistency_v2/nsvf/fold4/agreement.csv": "30769d9fd33a5dfbba61f5c45daa47b6ab795c9e7088bc59f8a8972b1ee71071"
+  },
+  "rows": [
+    {
+      "pair": "double_dqn_seed123 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.33169642857142856
+    },
+    {
+      "pair": "double_dqn_seed2026 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.2825892857142857
+    },
+    {
+      "pair": "double_dqn_seed3407 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.46473214285714287
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed123",
+      "agreement": "top1_agreement",
+      "value": 0.5321428571428571
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed2026",
+      "agreement": "top1_agreement",
+      "value": 0.23616071428571428
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed3407",
+      "agreement": "top1_agreement",
+      "value": 0.38571428571428573
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed9527",
+      "agreement": "top1_agreement",
+      "value": 0.43526785714285715
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed123",
+      "agreement": "top1_agreement",
+      "value": 0.36339285714285713
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed2026",
+      "agreement": "top1_agreement",
+      "value": 0.48928571428571427
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed3407",
+      "agreement": "top1_agreement",
+      "value": 0.23839285714285716
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.34237532997695197
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed9527",
+      "agreement": "top1_agreement",
+      "value": 0.5071428571428571
+    },
+    {
+      "pair": "double_dqn_seed9527 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.4004464285714286
+    },
+    {
+      "pair": "dqn_seed123 vs double_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.45669642857142856
+    },
+    {
+      "pair": "dqn_seed123 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.37857142857142856
+    },
+    {
+      "pair": "dqn_seed2026 vs double_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.5473214285714286
+    },
+    {
+      "pair": "dqn_seed2026 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.5241071428571429
+    },
+    {
+      "pair": "dqn_seed3407 vs double_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.3450892857142857
+    },
+    {
+      "pair": "dqn_seed3407 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.29598214285714286
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed123",
+      "agreement": "top1_agreement",
+      "value": 0.484375
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed2026",
+      "agreement": "top1_agreement",
+      "value": 0.24553571428571427
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed3407",
+      "agreement": "top1_agreement",
+      "value": 0.3977678571428571
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.3153833044845845
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed9527",
+      "agreement": "top1_agreement",
+      "value": 0.3352678571428571
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed123",
+      "agreement": "top1_agreement",
+      "value": 0.38660714285714287
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed2026",
+      "agreement": "top1_agreement",
+      "value": 0.4941964285714286
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed3407",
+      "agreement": "top1_agreement",
+      "value": 0.35848214285714286
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed9527",
+      "agreement": "top1_agreement",
+      "value": 0.45714285714285713
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed123",
+      "agreement": "top1_agreement",
+      "value": 0.3125
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed2026",
+      "agreement": "top1_agreement",
+      "value": 0.309375
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed3407",
+      "agreement": "top1_agreement",
+      "value": 0.2642857142857143
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.3616619516023464
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed9527",
+      "agreement": "top1_agreement",
+      "value": 0.4544642857142857
+    },
+    {
+      "pair": "dqn_seed9527 vs double_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.46383928571428573
+    },
+    {
+      "pair": "dqn_seed9527 vs qr_dqn_seed42",
+      "agreement": "top1_agreement",
+      "value": 0.39419642857142856
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed123",
+      "agreement": "top1_agreement",
+      "value": 0.403125
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed2026",
+      "agreement": "top1_agreement",
+      "value": 0.5276785714285714
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed3407",
+      "agreement": "top1_agreement",
+      "value": 0.34151785714285715
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed9527",
+      "agreement": "top1_agreement",
+      "value": 0.4392857142857143
+    },
+    {
+      "pair": "double_dqn_seed123 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.024718565727559712
+    },
+    {
+      "pair": "double_dqn_seed2026 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "double_dqn_seed3407 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.05384477931979272
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed123",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.020370480671868484
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed2026",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed3407",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.03514205729942224
+    },
+    {
+      "pair": "double_dqn_seed42 vs double_dqn_seed9527",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0559890404431473
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed123",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.014056822919768897
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed2026",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.00047650247185657276
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed3407",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.01377010888595855
+    },
+    {
+      "pair": "double_dqn_seed42 vs qr_dqn_seed9527",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.02841145988444815
+    },
+    {
+      "pair": "double_dqn_seed9527 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.3325391625469057
+    },
+    {
+      "pair": "dqn_seed123 vs double_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.011852998987432247
+    },
+    {
+      "pair": "dqn_seed123 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.011852998987432247
+    },
+    {
+      "pair": "dqn_seed2026 vs double_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.048603252129370424
+    },
+    {
+      "pair": "dqn_seed2026 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0406813985347549
+    },
+    {
+      "pair": "dqn_seed3407 vs double_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "dqn_seed3407 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed123",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.00047650247185657276
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed2026",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed3407",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.022752993031151348
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.03652877522673222
+    },
+    {
+      "pair": "dqn_seed42 vs double_dqn_seed9527",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.01578414438024897
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed123",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0017868842694621478
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed2026",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.051343141342545716
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed3407",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "dqn_seed42 vs dqn_seed9527",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.019893978200011913
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed123",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.019298350110191195
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed2026",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0005956280898207159
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed3407",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.02385076445161426
+    },
+    {
+      "pair": "dqn_seed42 vs qr_dqn_seed9527",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.027101078086842575
+    },
+    {
+      "pair": "dqn_seed9527 vs double_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.015545893144320685
+    },
+    {
+      "pair": "dqn_seed9527 vs qr_dqn_seed42",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.009530049437131455
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed123",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.04741199594972899
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed2026",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.030079218535946157
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed3407",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.0
+    },
+    {
+      "pair": "qr_dqn_seed42 vs qr_dqn_seed9527",
+      "agreement": "full_outer_path_exact_agreement",
+      "value": 0.05223658347727679
+    }
+  ],
+  "png_dpi": 300
+}

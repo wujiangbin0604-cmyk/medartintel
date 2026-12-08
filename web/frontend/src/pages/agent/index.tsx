@@ -21,6 +21,7 @@ export default function Agent() {
   const [busy,setBusy] = useState(false), [history,setHistory] = useState<any[]>([]), [comparisons,setComparisons] = useState<any[]>([]);
   const [protocol,setProtocol]=useState('legacy'),[fold,setFold]=useState(0),[mode,setMode]=useState('RL_AGENT');
   const [ig,setIg]=useState<any>(),[tau,setTau]=useState(.2);
+  const [taskKind,setTaskKind]=useState('single_beat');
   const stream = useRef<EventSource>(), session = useRef<string>(), alive = useRef(true);
   const activeTask=useRef<string>(),generation=useRef(0);
   useEffect(() => {
@@ -47,7 +48,7 @@ export default function Agent() {
     const version=++generation.current;activeTask.current=undefined;
     setBusy(true);setError('');setSteps([]);setEvents([]);setComparisons([]);setIg(undefined);stream.current?.close();
     try {
-      const t=await post<any>('/api/agent/tasks',{session_id:session.current,heartbeat_id:beat,policy_id:policy,budget,message,mode,protocol,outer_fold:fold});
+      const t=await post<any>('/api/agent/tasks',{session_id:session.current,heartbeat_id:beat,policy_id:policy,budget,message,mode,protocol,outer_fold:fold,task_kind:taskKind});
       if(version!==generation.current)return;
       activeTask.current=t.task_id;
       setTask(t);setHistory(h => [{...t,beat,policy},...h]);
@@ -92,7 +93,11 @@ export default function Agent() {
       <aside className="agent-controls"><h2>任务与上下文</h2><label>研究协议<Select aria-label="Agent协议" value={protocol} onChange={v=>{setProtocol(v);setPolicy('rule');setTask(undefined);setSteps([]);setIg(undefined);}} options={[{value:'legacy',label:'原型开发协议'},{value:'nsv',label:'正式 N/S/V'},{value:'nsvf',label:'正式 N/S/V/F'}]}/></label>{protocol!=='legacy'?<label>外层折<Select aria-label="Agent外层折" value={fold} onChange={v=>{setFold(v);setPolicy('rule');}} options={[0,1,2,3,4].map(value=>({value,label:`Fold ${value}`}))}/></label>:null}<label>Agent模式<Select aria-label="Agent模式" value={mode} onChange={setMode} options={['RULE_AGENT','RL_AGENT','LLM_AGENT','HYBRID_AGENT'].map(value=>({value,label:value}))}/></label><label>真实心拍<Select aria-label="Agent真实心拍" showSearch value={beat||undefined} onChange={setBeat} options={samples.map(s=>({value:s.heartbeat_id,label:`记录 ${s.record_id} / ${s.annotation_sample}`}))} /></label>
         <label>证据获取策略<Select aria-label="Agent策略" value={policy} onChange={setPolicy} options={availablePolicies.map(p=>({value:p.policy_id,label:p.policy_id}))} /></label>
         <label>分析预算<InputNumber aria-label="分析预算" value={budget} min={.02} max={2} step={.05} onChange={v=>setBudget(v||.5)} /></label>
-        <div className="agent-dialogue"><span>分析任务</span><Input.TextArea aria-label="自然语言任务" value={message} onChange={e=>setMessage(e.target.value)} rows={4} /><p>选择 LLM 或 Hybrid 模式时执行真实任务解析与证据报告。</p></div>
+        <div className="agent-dialogue"><span>分析任务</span><Select aria-label="分析任务类型" value={taskKind} onChange={setTaskKind} options={[
+      {value:'single_beat',label:'单拍分析'},{value:'compare',label:'模型比较'},{value:'rr',label:'RR 节律'},
+      {value:'conflict',label:'模型分歧'},{value:'multi_turn',label:'延续当前心拍'},{value:'report',label:'证据报告'},
+      {value:'budget',label:'预算约束'},{value:'trace',label:'轨迹追溯'}]} style={{width:'100%',marginBottom:8}}/>
+      <Input.TextArea aria-label="自然语言任务" value={message} onChange={e=>setMessage(e.target.value)} rows={4} /><p>选择 LLM 或 Hybrid 模式时执行真实任务解析与证据报告。</p></div>
         <Space direction="vertical" className="agent-wide"><Button type="primary" size="large" block loading={busy} disabled={!beat} onClick={run}>开始分析</Button><Button block disabled={busy||!beat} onClick={compare}>同拍策略比较</Button>{busy&&task?.task_id?<Button block onClick={()=>post(`/api/agent/tasks/${task.task_id}/cancel`,{})}>取消分析</Button>:null}</Space>
         <details><summary>任务历史（{history.length}）</summary>{history.map(h=><Button key={h.task_id} type="link" onClick={()=>load(h.task_id,true)}>{h.beat} / {h.policy}</Button>)}</details>
       </aside>

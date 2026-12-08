@@ -1,0 +1,12 @@
+{
+  "status": "Completed",
+  "verified_comparisons": 60,
+  "verified_method_groups": 30,
+  "input_sha256": {
+    "patient_results.csv": "d899d6a12fbb50b2950b07fa5b50b0b02e91c091087aa88c2d653db47ebeea7a",
+    "method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed",
+    "patient_statistics.json": "1e8699979e50ebd435316cea70a4c31198a36d7bf86bfa184b0f7b194c6d2272",
+    "variability.json": "75f3050a305ac940eeafd0f5416ef286a9a2d81f841365dd9e7525251195e15e"
+  },
+  "scope": "recomputed equal-patient paired bootstrap, Wilcoxon, rank-biserial effects, joint Holm correction, seed and fold variability; independent of aggregate_results implementation"
+}

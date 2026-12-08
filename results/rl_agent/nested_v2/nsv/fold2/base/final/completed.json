@@ -1,0 +1,78 @@
+{
+  "settings": {
+    "fit_id_hash": "08289d45d6dfa159375bef7c856ff812ecf8922239406c664abcf849795bb6e1",
+    "target_id_hash": "8a402baa0a81d5cf5bc13767704a8e1dd96a246618dd055f3dd9b4d266db74c7",
+    "classes": [
+      "N",
+      "S",
+      "V"
+    ],
+    "epochs": 12,
+    "seed": 20261236,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_101",
+    "subject_103",
+    "subject_105",
+    "subject_106",
+    "subject_108",
+    "subject_109",
+    "subject_113",
+    "subject_114",
+    "subject_117",
+    "subject_121",
+    "subject_122",
+    "subject_207",
+    "subject_210",
+    "subject_213",
+    "subject_215",
+    "subject_220",
+    "subject_221",
+    "subject_223",
+    "subject_228",
+    "subject_230",
+    "subject_234"
+  ],
+  "prediction_patients": [
+    "subject_100",
+    "subject_112",
+    "subject_115",
+    "subject_118",
+    "subject_119",
+    "subject_124",
+    "subject_200",
+    "subject_201_202",
+    "subject_203",
+    "subject_205",
+    "subject_209",
+    "subject_214",
+    "subject_222",
+    "subject_231",
+    "subject_232",
+    "subject_233"
+  ],
+  "actual_fit_samples": 46964,
+  "fit_class_counts": [
+    43894,
+    398,
+    2672
+  ],
+  "warnings": [],
+  "seconds": 234.15146910000476,
+  "timings": {
+    "A0": 98.37085749997641,
+    "A2": 101.50374190000002,
+    "lr": 2.366651999996975,
+    "rf": 31.7246425000194
+  },
+  "hashes": {
+    "A0.pt": "388822b30fa2b1b9834419022e4c5fc8fbbdf7593d67527b24d6f26e151c326a",
+    "A2.pt": "c93ede7f8465449b6588ade3f691c3b57fc5e511d9dc7fda693f9400f93e41e5",
+    "history.json": "c1bf10d96aa048d971347090e0158eb0e763a6dfac729dc9b00df5844e807ea5",
+    "lr.joblib": "f54192d1820a752fb62c43c881de388c033f67f84d096413ffd2540aabd18824",
+    "predictions.npz": "f2b21ee79cba583803fad429894213478f0f6bbed445f35a78b9ea06d271ddbb",
+    "rf.joblib": "6fabaddb6cade892c7f50b601a79cb031204a2d3cbf64bb010530dc5ce0e5afe",
+    "scaler.json": "e70f24b305ab0393bb5e4142260afa0c4945f7b30d67a1acc9dc80f2fe8c0995"
+  }
+}

@@ -1,0 +1,1492 @@
+{
+  "version": "round2-nested-v2",
+  "created": "2026-12-07T06:56:38.427068+00:00",
+  "jobs": [
+    {
+      "experiment_id": "cache_nsv_fold0",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_double_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_double_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_double_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_double_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_double_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_qr_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_qr_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_qr_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_qr_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold0_qr_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsv_fold1",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_double_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_double_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_double_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_double_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_double_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_qr_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_qr_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_qr_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_qr_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold1_qr_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsv_fold2",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_double_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_double_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_double_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_double_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_double_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_qr_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_qr_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_qr_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_qr_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold2_qr_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsv_fold3",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_double_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_double_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_double_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_double_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_double_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_qr_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_qr_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_qr_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_qr_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold3_qr_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsv_fold4",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_double_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_double_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_double_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_double_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_double_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_qr_dqn_seed42",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_qr_dqn_seed123",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_qr_dqn_seed2026",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_qr_dqn_seed3407",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsv_fold4_qr_dqn_seed9527",
+      "protocol": "nsv",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsvf_fold0",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_double_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_double_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_double_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_double_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_double_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_qr_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_qr_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_qr_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_qr_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold0_qr_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 0,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsvf_fold1",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_double_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_double_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_double_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_double_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_double_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_qr_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_qr_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_qr_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_qr_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold1_qr_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 1,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsvf_fold2",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_double_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_double_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_double_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_double_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_double_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_qr_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_qr_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_qr_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_qr_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold2_qr_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 2,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsvf_fold3",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_double_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_double_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_double_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_double_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_double_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_qr_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_qr_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_qr_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_qr_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold3_qr_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 3,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "cache_nsvf_fold4",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "stage": "cache",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_double_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_double_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_double_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_double_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_double_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "double_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_qr_dqn_seed42",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 42,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_qr_dqn_seed123",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 123,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_qr_dqn_seed2026",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 2026,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_qr_dqn_seed3407",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 3407,
+      "stage": "train",
+      "status": "Planned"
+    },
+    {
+      "experiment_id": "train_nsvf_fold4_qr_dqn_seed9527",
+      "protocol": "nsvf",
+      "outer_fold": 4,
+      "algorithm": "qr_dqn",
+      "seed": 9527,
+      "stage": "train",
+      "status": "Planned"
+    }
+  ],
+  "resources": {
+    "logical_cpu": 16,
+    "cuda": false,
+    "max_concurrent_base_processes": 2,
+    "torch_threads_per_process": 2
+  },
+  "training": {
+    "env_config": {
+      "sampling": "patient_class"
+    },
+    "validation_sampling": "class_stratified",
+    "selection_metric": "class_mean_utility",
+    "validation_interval": 5000
+  },
+  "budget_candidates": [
+    25000,
+    50000,
+    100000,
+    250000,
+    500000
+  ],
+  "budget_rule": "Evaluate 25k/50k on fold0 development only. Choose25k if best class-mean validation utility gain at50k<=.02; otherwise evaluate100k, choose50k if gain100k<=.02 else100k. Larger budgets deferred unless development slope justifies a new protocol.",
+  "evaluation": "all natural outer beats, native acceptance and separately forced classification; no outer tuning",
+  "source_hashes": {
+    "src/rl_agent/common.py": "31c1448be8d7099a77c0721dfedd10eb25abbcb83cc5a9adfe128f594952fdbe",
+    "src/rl_agent/__init__.py": "6314eb8d6236ea182e4eb1a61d74a6b42c631e114b3b9c55042347bba10b6585",
+    "src/rl_agent/analysis/calibration.py": "8015e303989cb04c3ae6d50d7c829cb9a62eeb0c972e9a44051f921afc7d0166",
+    "src/rl_agent/analysis/policy_analysis.py": "ccb4171184981fec9a83889611f424a881e541362ba23625ad71a0de4960ae14",
+    "src/rl_agent/analysis/transfer.py": "3d0dde965b46e0b8bee0634041dc2a740fb05d5db0d426226ce8e93db5ae2a2e",
+    "src/rl_agent/analysis/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/rl_agent/data/cache_builder.py": "9370836d7f5f288ddf83c843a8991a91e14428ae63c6d73ab78ad30e1efe144d",
+    "src/rl_agent/data/evidence_cache.py": "2be74b51beb1bad8034fbc26e8fd8088681388dcaf926b0df1f1d020f3364c1a",
+    "src/rl_agent/data/nested_tools.py": "b37cc294190a81a04dc54e162d0acd377670dc7a57d1ca0c55805de21182783e",
+    "src/rl_agent/data/patient_split.py": "5c01eb6d88cdee38938304021306d5c07bd12af44523ebd28c94a711322dec1b",
+    "src/rl_agent/data/tools.py": "47f3557802275205c5a195c65bd7f89c05fac641e2e665212a3e71268f475193",
+    "src/rl_agent/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/rl_agent/deployment/llm_provider.py": "fca67fbb7c3ff14cf787a1d7256b2279f8845ae97fdf0daac186fa6b0f1e3da6",
+    "src/rl_agent/deployment/llm_smoke_test.py": "6025fc06817930c5604047698146314d7242ca17fe7b4370c3c1fd243ab49734",
+    "src/rl_agent/deployment/policy_registry.py": "c23bcdca3985e9297fdb1e8b0b20753302d23178d0ed6f8cdc391030d7ecc76f",
+    "src/rl_agent/deployment/provider_v2.py": "f8391aa360ec1a4432266dc3b47b6a30963c5a8525df6fd474732c7a0f9c2f43",
+    "src/rl_agent/deployment/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/rl_agent/envs/action_registry.py": "a0b61eb57c5643951af318ee429ae470bb9199c3e7e5c0f0f1c597fe5abab776",
+    "src/rl_agent/envs/ecg_analysis_env.py": "8779f9ab8e0e56ffb33869794a2713844400424a382e684fc25082df4e0bff07",
+    "src/rl_agent/envs/observation_builder.py": "ce93b491d8bffbc255954d1390fc71241416c034f3a8925b30d738ba1355e43f",
+    "src/rl_agent/envs/reward.py": "52f042923ded25ed7ab0e66e16b2671c55ce88c6bdd19174794ce7487bbe27f6",
+    "src/rl_agent/envs/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/rl_agent/experiments/audit_data.py": "5161cd103dc1eb8b8e2997c56e52bbc511e5da4c700b318ee8e982a00188a55b",
+    "src/rl_agent/experiments/batch_evaluation.py": "46f0f47d8121caa641edbc98bc6eb31c0c0247e9b4cf3417265148b6555f6d07",
+    "src/rl_agent/experiments/build_nested_cache.py": "2d8d049a92f15691790da0a50b08d322622be6a0ee2350e1d76f4812852492a1",
+    "src/rl_agent/experiments/run_nested_cv.py": "aab27022a4a1595451879a72bba5161de5aa1c7c0a90725614613f8da1d16795",
+    "src/rl_agent/experiments/smoke_nested.py": "f1e8a7bac97ceb8607c5724024b6ed42db3df8b1f426c77986bf51f85c60a707",
+    "src/rl_agent/experiments/split_v2.py": "2f008a3b7dd2678cf0b1991dddb943ce3ce73347a678f1b2c760067248e558a7",
+    "src/rl_agent/experiments/__init__.py": "27c42074bda09e140a49365eb6e8dda5028df7907bffd7790dde4840446aa59d",
+    "src/rl_agent/policies/baselines.py": "b85d0ac5bdfab690fe59a4f9c221b35c8432045dbcdc925a082b92920c01b641",
+    "src/rl_agent/policies/dqn.py": "a92d294e4217d1f9c660099c7764e6cba3895706c279277e184a5fa066675a49",
+    "src/rl_agent/policies/supervised.py": "f3feeb54b22fe9ad609d3f38027ffa0e124e7497945b79edbfa3c2981232bbb7",
+    "src/rl_agent/policies/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/rl_agent/training/add_baselines.py": "026404ae14e35765d8352b3c3e97ff34a97fcc98723fbda770a811d8e2fb7f1b",
+    "src/rl_agent/training/evaluation.py": "11dde0152c7eaf28a5bd6b9c83772338b8d54b055c41f3fd8d3c8839af4217ee",
+    "src/rl_agent/training/replay_buffer.py": "af39894ce303114002d453dd1c0a78d998a8fc2f3bbd1bb316755e572ffc0134",
+    "src/rl_agent/training/run_suite.py": "1994a3e807f19834b5f131f87685b23600188d28173201c11f74736bbdc82c80",
+    "src/rl_agent/training/train.py": "eb9fb32ec6e2353829beadbd807f76080d1d12ecb149f2ee6c5082e1b59da9d9",
+    "src/rl_agent/training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "budget_protocol": "per-outer-budget-v2.1",
+  "budget_selection_scope": "each outer fold own validation patients only"
+}

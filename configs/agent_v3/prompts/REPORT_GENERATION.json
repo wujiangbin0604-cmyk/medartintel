@@ -1,0 +1,71 @@
+{
+  "stage": "REPORT_GENERATION",
+  "schema": "ReportSchema",
+  "system_prompt": "Generate ReportSchema only. Select at least one supplied numeric fact when facts exist. Copy fact_id, evidence_id, value and unit exactly. No clinical diagnosis. Keep summary concise and omit numbers there; backend renders numeric claims. Never return a TaskSchema or raw execution report.",
+  "json_schema": {
+    "$defs": {
+      "ClaimSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence_id": {
+            "title": "Evidence Id",
+            "type": "string"
+          },
+          "value": {
+            "title": "Value",
+            "type": "number"
+          },
+          "fact_id": {
+            "title": "Fact Id",
+            "type": "string"
+          },
+          "unit": {
+            "title": "Unit",
+            "type": "string"
+          },
+          "numeric_format": {
+            "default": "raw",
+            "enum": [
+              "raw",
+              "percent"
+            ],
+            "title": "Numeric Format",
+            "type": "string"
+          }
+        },
+        "required": [
+          "evidence_id",
+          "value",
+          "fact_id",
+          "unit"
+        ],
+        "title": "ClaimSchema",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "summary": {
+        "maxLength": 1500,
+        "minLength": 1,
+        "title": "Summary",
+        "type": "string"
+      },
+      "claims": {
+        "items": {
+          "$ref": "#/$defs/ClaimSchema"
+        },
+        "maxItems": 20,
+        "title": "Claims",
+        "type": "array"
+      }
+    },
+    "required": [
+      "summary",
+      "claims"
+    ],
+    "title": "ReportSchema",
+    "type": "object"
+  },
+  "max_output_tokens": 2048
+}

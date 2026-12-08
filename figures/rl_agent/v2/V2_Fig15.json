@@ -1,0 +1,192 @@
+{
+  "id": "V2_Fig15",
+  "title": "Macro-F1 comparison",
+  "caption": "macro_f1 averaged over registered outer folds and seeds; each point derives from outer-patient predictions.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed"
+  },
+  "rows": [
+    {
+      "protocol": "nsv",
+      "method": "B01_LR",
+      "macro_f1": 0.38927402526478544,
+      "series": "nsv/B01_LR"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B02_RF",
+      "macro_f1": 0.5652818257040069,
+      "series": "nsv/B02_RF"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B03_CNN",
+      "macro_f1": 0.4835623962615811,
+      "series": "nsv/B03_CNN"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B04_Fusion",
+      "macro_f1": 0.6529296855654375,
+      "series": "nsv/B04_Fusion"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B05_Ensemble",
+      "macro_f1": 0.586310165491227,
+      "series": "nsv/B05_Ensemble"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B06_AllTools",
+      "macro_f1": 0.586310165491227,
+      "series": "nsv/B06_AllTools"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B07_Random",
+      "macro_f1": 0.49897165990352255,
+      "series": "nsv/B07_Random"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B08_Rule",
+      "macro_f1": 0.456394914968446,
+      "series": "nsv/B08_Rule"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B09_Greedy",
+      "macro_f1": 0.4721522261324579,
+      "series": "nsv/B09_Greedy"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B10_Supervised",
+      "macro_f1": 0.6226584408377847,
+      "series": "nsv/B10_Supervised"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "macro_f1": 0.5361327319093472,
+      "series": "nsv/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "macro_f1": 0.6216863729384264,
+      "series": "nsv/M_double_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "macro_f1": 0.6412263694395208,
+      "series": "nsv/M_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.6388504948652405,
+      "series": "nsv/M_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "R01_ExpectedDP",
+      "macro_f1": 0.6306929501276871,
+      "series": "nsv/R01_ExpectedDP"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B01_LR",
+      "macro_f1": 0.2759908318484189,
+      "series": "nsvf/B01_LR"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B02_RF",
+      "macro_f1": 0.4209216139474691,
+      "series": "nsvf/B02_RF"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B03_CNN",
+      "macro_f1": 0.37503532418515817,
+      "series": "nsvf/B03_CNN"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B04_Fusion",
+      "macro_f1": 0.442586804652579,
+      "series": "nsvf/B04_Fusion"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B05_Ensemble",
+      "macro_f1": 0.4410780749532847,
+      "series": "nsvf/B05_Ensemble"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B06_AllTools",
+      "macro_f1": 0.4410780749532847,
+      "series": "nsvf/B06_AllTools"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B07_Random",
+      "macro_f1": 0.376836478829941,
+      "series": "nsvf/B07_Random"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B08_Rule",
+      "macro_f1": 0.37924115525355073,
+      "series": "nsvf/B08_Rule"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B09_Greedy",
+      "macro_f1": 0.3501518950455268,
+      "series": "nsvf/B09_Greedy"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B10_Supervised",
+      "macro_f1": 0.4704643822600242,
+      "series": "nsvf/B10_Supervised"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "macro_f1": 0.4997081001848372,
+      "series": "nsvf/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "macro_f1": 0.46747513827160836,
+      "series": "nsvf/M_double_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "macro_f1": 0.47215148334989243,
+      "series": "nsvf/M_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "macro_f1": 0.44554646258240493,
+      "series": "nsvf/M_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "R01_ExpectedDP",
+      "macro_f1": 0.3958927190790963,
+      "series": "nsvf/R01_ExpectedDP"
+    }
+  ],
+  "png_dpi": 300
+}

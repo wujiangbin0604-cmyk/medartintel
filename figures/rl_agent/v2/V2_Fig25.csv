@@ -1,0 +1,66 @@
+method,metric,value
+A00_full,Macro F1,0.5440343697052851
+A01_without_RR,Macro F1,0.4900719110966814
+A02_without_disagreement,Macro F1,0.5252926671394184
+A03_without_quality,Macro F1,0.5524270138633409
+A04_without_morphology,Macro F1,0.5679804132776864
+A05_without_cost,Macro F1,0.5457245946957022
+A06_without_abstention,Macro F1,0.5475812146025456
+A07_without_calibration_features,Macro F1,0.5354856317818694
+A08_without_budget_feature,Macro F1,0.5480231380547715
+A09_without_availability_features,Macro F1,0.5546639792053679
+A10_fixed_order,Macro F1,0.5136941202222559
+A11_single_classifier,Macro F1,0.33308774300527827
+A12_without_balanced_training,Macro F1,0.49898333030937836
+A00_full,Balanced accuracy,0.6710596294482463
+A01_without_RR,Balanced accuracy,0.5655490842614945
+A02_without_disagreement,Balanced accuracy,0.6455849283751565
+A03_without_quality,Balanced accuracy,0.6653728463230066
+A04_without_morphology,Balanced accuracy,0.7092785790499592
+A05_without_cost,Balanced accuracy,0.6543529924713389
+A06_without_abstention,Balanced accuracy,0.65841680780249
+A07_without_calibration_features,Balanced accuracy,0.6503507495260634
+A08_without_budget_feature,Balanced accuracy,0.6573148897410207
+A09_without_availability_features,Balanced accuracy,0.6585480331293174
+A10_fixed_order,Balanced accuracy,0.6201359326016928
+A11_single_classifier,Balanced accuracy,0.4766021968258742
+A12_without_balanced_training,Balanced accuracy,0.5070707577225049
+A00_full,F recall,0.0375
+A01_without_RR,F recall,0.06666666666666667
+A02_without_disagreement,F recall,0.05218579234972678
+A03_without_quality,F recall,0.05949579831932773
+A04_without_morphology,F recall,0.0
+A05_without_cost,F recall,0.0
+A06_without_abstention,F recall,0.02222222222222222
+A07_without_calibration_features,F recall,0.03636363636363636
+A08_without_budget_feature,F recall,0.06792058516196446
+A09_without_availability_features,F recall,0.1
+A10_fixed_order,F recall,0.03888888888888888
+A11_single_classifier,F recall,0.0
+A12_without_balanced_training,F recall,0.0125
+A00_full,Coverage,0.8665369087804444
+A01_without_RR,Coverage,0.508968113045855
+A02_without_disagreement,Coverage,0.8549213462525934
+A03_without_quality,Coverage,0.7769496140547707
+A04_without_morphology,Coverage,0.7449825426592582
+A05_without_cost,Coverage,0.7389601040820121
+A06_without_abstention,Coverage,1.0
+A07_without_calibration_features,Coverage,0.7988390098380055
+A08_without_budget_feature,Coverage,0.7415352143453932
+A09_without_availability_features,Coverage,0.7320332082319587
+A10_fixed_order,Coverage,1.0
+A11_single_classifier,Coverage,0.3100718845720646
+A12_without_balanced_training,Coverage,0.9412376530509146
+A00_full,Mean cost,0.21291804968448483
+A01_without_RR,Mean cost,0.11721717577325282
+A02_without_disagreement,Mean cost,0.2266423212953342
+A03_without_quality,Mean cost,0.1801328543001997
+A04_without_morphology,Mean cost,0.16729442082900142
+A05_without_cost,Mean cost,0.2810348833962585
+A06_without_abstention,Mean cost,0.20573048379910905
+A07_without_calibration_features,Mean cost,0.22976819359676112
+A08_without_budget_feature,Mean cost,0.16543220976771292
+A09_without_availability_features,Mean cost,0.20831184328860558
+A10_fixed_order,Mean cost,0.37
+A11_single_classifier,Mean cost,0.072
+A12_without_balanced_training,Mean cost,0.13317726981926958

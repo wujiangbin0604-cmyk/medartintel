@@ -1,0 +1,939 @@
+{
+  "id": "V2_Fig04",
+  "title": "Outer patient partitions",
+  "caption": "Every patient is evaluated in exactly one outer fold. Inner cross-fit training excludes validation, calibration and outer patients.",
+  "config": {
+    "protocol": "nsvf"
+  },
+  "sources": {
+    "results/rl_agent/patient_splits/nsvf_nested_v2.json": "07f776269b1c91498f2a4b9dee96b511fdc242ba06142e480087e9ef62a8088d"
+  },
+  "rows": [
+    {
+      "patient_group": "subject_100",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_103",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_105",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_108",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_109",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_112",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_115",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_118",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_119",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_121",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_122",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_124",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_205",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_210",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_215",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_220",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_221",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_222",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_228",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_230",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_231",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_234",
+      "outer_fold": 0,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_113",
+      "outer_fold": 0,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_203",
+      "outer_fold": 0,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_209",
+      "outer_fold": 0,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_223",
+      "outer_fold": 0,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_114",
+      "outer_fold": 0,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_200",
+      "outer_fold": 0,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_232",
+      "outer_fold": 0,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_233",
+      "outer_fold": 0,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_101",
+      "outer_fold": 0,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_106",
+      "outer_fold": 0,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_117",
+      "outer_fold": 0,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_201_202",
+      "outer_fold": 0,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_207",
+      "outer_fold": 0,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_213",
+      "outer_fold": 0,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_214",
+      "outer_fold": 0,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_100",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_101",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_103",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_105",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_106",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_112",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_114",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_115",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_117",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_118",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_121",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_122",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_124",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_203",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_207",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_210",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_215",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_221",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_222",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_230",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_231",
+      "outer_fold": 1,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_201_202",
+      "outer_fold": 1,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_209",
+      "outer_fold": 1,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_213",
+      "outer_fold": 1,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_214",
+      "outer_fold": 1,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_200",
+      "outer_fold": 1,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_205",
+      "outer_fold": 1,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_220",
+      "outer_fold": 1,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_233",
+      "outer_fold": 1,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_108",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_109",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_113",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_119",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_223",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_228",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_232",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_234",
+      "outer_fold": 1,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_101",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_103",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_105",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_106",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_108",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_109",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_113",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_114",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_117",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_118",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_119",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_121",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_122",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_209",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_210",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_215",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_220",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_221",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_223",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_230",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_234",
+      "outer_fold": 2,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_201_202",
+      "outer_fold": 2,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_207",
+      "outer_fold": 2,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_213",
+      "outer_fold": 2,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_214",
+      "outer_fold": 2,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_203",
+      "outer_fold": 2,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_228",
+      "outer_fold": 2,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_232",
+      "outer_fold": 2,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_233",
+      "outer_fold": 2,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_100",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_112",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_115",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_124",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_200",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_205",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_222",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_231",
+      "outer_fold": 2,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_100",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_101",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_105",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_108",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_109",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_112",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_113",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_115",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_117",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_118",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_119",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_200",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_203",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_205",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_207",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_214",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_220",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_221",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_222",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_228",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_231",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_234",
+      "outer_fold": 3,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_114",
+      "outer_fold": 3,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_201_202",
+      "outer_fold": 3,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_210",
+      "outer_fold": 3,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_223",
+      "outer_fold": 3,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_106",
+      "outer_fold": 3,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_124",
+      "outer_fold": 3,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_213",
+      "outer_fold": 3,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_232",
+      "outer_fold": 3,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_103",
+      "outer_fold": 3,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_121",
+      "outer_fold": 3,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_122",
+      "outer_fold": 3,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_209",
+      "outer_fold": 3,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_215",
+      "outer_fold": 3,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_230",
+      "outer_fold": 3,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_233",
+      "outer_fold": 3,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_100",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_101",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_103",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_106",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_108",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_109",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_112",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_117",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_121",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_122",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_124",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_200",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_201_202",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_205",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_207",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_214",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_215",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_222",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_228",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_230",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_231",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_234",
+      "outer_fold": 4,
+      "role": "policy_train"
+    },
+    {
+      "patient_group": "subject_113",
+      "outer_fold": 4,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_209",
+      "outer_fold": 4,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_223",
+      "outer_fold": 4,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_233",
+      "outer_fold": 4,
+      "role": "policy_validation"
+    },
+    {
+      "patient_group": "subject_115",
+      "outer_fold": 4,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_119",
+      "outer_fold": 4,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_213",
+      "outer_fold": 4,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_232",
+      "outer_fold": 4,
+      "role": "calibration"
+    },
+    {
+      "patient_group": "subject_105",
+      "outer_fold": 4,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_114",
+      "outer_fold": 4,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_118",
+      "outer_fold": 4,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_203",
+      "outer_fold": 4,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_210",
+      "outer_fold": 4,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_220",
+      "outer_fold": 4,
+      "role": "outer_evaluation"
+    },
+    {
+      "patient_group": "subject_221",
+      "outer_fold": 4,
+      "role": "outer_evaluation"
+    }
+  ],
+  "png_dpi": 300
+}

@@ -1,0 +1,62 @@
+{
+  "A0": {
+    "path": "research_extensions/rhythm_fusion/results/cv_cpu_v1/fold0/seed20261118/A0/best.pt",
+    "sha256": "2aae4c21f109794aee0a107e507ab4585beb3190c3516896656b13ba1cd79a5b"
+  },
+  "A2": {
+    "path": "research_extensions/rhythm_fusion/results/cv_cpu_v1/fold0/seed20261118/A2/best.pt",
+    "sha256": "c41d7d4e146fa1daa72873f846004d20cc8063800965580feb7321e0db93dc5c"
+  },
+  "lr": {
+    "path": "lr.joblib",
+    "sha256": "2fc28fb2a8b4382e70fdca2608299d38e1c5f0892d952b0c8f2512fdf30d6400",
+    "fit_patients": [
+      "subject_103",
+      "subject_105",
+      "subject_109",
+      "subject_112",
+      "subject_113",
+      "subject_115",
+      "subject_117",
+      "subject_119",
+      "subject_121",
+      "subject_122",
+      "subject_203",
+      "subject_205",
+      "subject_209",
+      "subject_210",
+      "subject_222",
+      "subject_223",
+      "subject_228",
+      "subject_231",
+      "subject_232",
+      "subject_233"
+    ]
+  },
+  "rf": {
+    "path": "rf.joblib",
+    "sha256": "3673a95914843b183f48a7a02c0f06761e768073b925700ce8513144b8294f16",
+    "fit_patients": [
+      "subject_103",
+      "subject_105",
+      "subject_109",
+      "subject_112",
+      "subject_113",
+      "subject_115",
+      "subject_117",
+      "subject_119",
+      "subject_121",
+      "subject_122",
+      "subject_203",
+      "subject_205",
+      "subject_209",
+      "subject_210",
+      "subject_222",
+      "subject_223",
+      "subject_228",
+      "subject_231",
+      "subject_232",
+      "subject_233"
+    ]
+  }
+}

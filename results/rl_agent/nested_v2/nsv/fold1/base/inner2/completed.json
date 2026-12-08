@@ -1,0 +1,62 @@
+{
+  "settings": {
+    "fit_id_hash": "5a360de64bdbf9126b1378d047c0daa5ab11181a3b3917a772c63f323cd76826",
+    "target_id_hash": "a79ea50bbb446bad2949c62702afbe1bf8d2a44f0c4da7147008bf4ca984d9d1",
+    "classes": [
+      "N",
+      "S",
+      "V"
+    ],
+    "epochs": 12,
+    "seed": 20261219,
+    "smoke": false
+  },
+  "fit_patients": [
+    "subject_100",
+    "subject_103",
+    "subject_114",
+    "subject_115",
+    "subject_117",
+    "subject_121",
+    "subject_124",
+    "subject_203",
+    "subject_205",
+    "subject_210",
+    "subject_214",
+    "subject_215",
+    "subject_222",
+    "subject_230",
+    "subject_231"
+  ],
+  "prediction_patients": [
+    "subject_101",
+    "subject_105",
+    "subject_112",
+    "subject_118",
+    "subject_213",
+    "subject_221"
+  ],
+  "actual_fit_samples": 33183,
+  "fit_class_counts": [
+    31642,
+    320,
+    1221
+  ],
+  "warnings": [],
+  "seconds": 150.9871135999856,
+  "timings": {
+    "A0": 62.51211250000051,
+    "A2": 62.886802900000475,
+    "lr": 2.4257899999793153,
+    "rf": 23.082922799978405
+  },
+  "hashes": {
+    "A0.pt": "22f327014925b1efb2a95c739811e566673f15872c47cba6a9a78b2ac63b1f94",
+    "A2.pt": "f6460b8777f3642950307a5cc9530c47822f5d67f8f7e7302dfb84a09ad5e7f2",
+    "history.json": "2ef7d5f112b2abdf5f8f7e389dc37b56f5c8e223a1816827293a70bb029e25d0",
+    "lr.joblib": "84a962c8b7de8a2dc4de85f0b6cfd6e75c938c14965757979753013933a4d862",
+    "predictions.npz": "74fdc0adb9657fa4fbaba805fe45b6886786ee3db031875a9a261ad563b55846",
+    "rf.joblib": "924d59ca52763849226a1bcf6bc58813bfeaa2fb5e5168533fda39856041e006",
+    "scaler.json": "cea31801aee3aaaa5503d9b292a094d144baf7bfdcdfbe4609541372a1ca65bd"
+  }
+}

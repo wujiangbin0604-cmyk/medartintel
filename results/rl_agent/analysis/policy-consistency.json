@@ -1,0 +1,420 @@
+{
+  "status": "Completed",
+  "protocol": {
+    "common_states": 2129,
+    "state_generation": "label-blind random legal acquisition",
+    "train_patients": [
+      "subject_221",
+      "subject_106",
+      "subject_230",
+      "subject_118"
+    ],
+    "test_patients": [
+      "subject_101",
+      "subject_108"
+    ],
+    "limitations": "single base fold, one probe target, only seed42 representation study; repeated states are not independent patients"
+  },
+  "results": [
+    {
+      "algorithm": "dqn",
+      "seed_a": 42,
+      "seed_b": 123,
+      "states": 2129,
+      "action_agreement": 0.6040394551432597,
+      "top3_overlap": 0.842022858932206,
+      "js_divergence": 0.0036725231911987066,
+      "q_rank_correlation": 0.7401060189223646
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 42,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.5058713010803194,
+      "top3_overlap": 0.8366995459527166,
+      "js_divergence": 0.006028346251696348,
+      "q_rank_correlation": 0.6701100449573911
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 42,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.5937059652418976,
+      "top3_overlap": 0.8290277125410991,
+      "js_divergence": 0.004911274649202824,
+      "q_rank_correlation": 0.7214352814869489
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 42,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.6279943635509629,
+      "top3_overlap": 0.8543917332080789,
+      "js_divergence": 0.0035097829531878233,
+      "q_rank_correlation": 0.7590787089847681
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 123,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.4598403006106153,
+      "top3_overlap": 0.8154062940347581,
+      "js_divergence": 0.008989067748188972,
+      "q_rank_correlation": 0.6041837213983762
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 123,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.5176139032409582,
+      "top3_overlap": 0.8509472365742915,
+      "js_divergence": 0.0068388585932552814,
+      "q_rank_correlation": 0.7085955847815876
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 123,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.5537811178957257,
+      "top3_overlap": 0.8310630969156099,
+      "js_divergence": 0.00421788590028882,
+      "q_rank_correlation": 0.7072166677850098
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 2026,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.5631751996242367,
+      "top3_overlap": 0.8568968216690152,
+      "js_divergence": 0.0028268564492464066,
+      "q_rank_correlation": 0.7319767831980138
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 2026,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.565054015969939,
+      "top3_overlap": 0.8356035697510568,
+      "js_divergence": 0.005234991200268269,
+      "q_rank_correlation": 0.67867543447628
+    },
+    {
+      "algorithm": "dqn",
+      "seed_a": 3407,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.6824800375763269,
+      "top3_overlap": 0.8551745733521215,
+      "js_divergence": 0.004372784402221441,
+      "q_rank_correlation": 0.7605448567402536
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 42,
+      "seed_b": 123,
+      "states": 2129,
+      "action_agreement": 0.5237200563644904,
+      "top3_overlap": 0.8752152810396117,
+      "js_divergence": 0.010765640065073967,
+      "q_rank_correlation": 0.7530228812990674
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 42,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.57022076092062,
+      "top3_overlap": 0.7894160012525443,
+      "js_divergence": 0.015882277861237526,
+      "q_rank_correlation": 0.6373448299000202
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 42,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.2564584311883513,
+      "top3_overlap": 0.7897291373101614,
+      "js_divergence": 0.01845344714820385,
+      "q_rank_correlation": 0.48224183050392533
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 42,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.5622357914513856,
+      "top3_overlap": 0.7939564740879912,
+      "js_divergence": 0.01727932319045067,
+      "q_rank_correlation": 0.6193585184191103
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 123,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.33536871770784404,
+      "top3_overlap": 0.7881634570220761,
+      "js_divergence": 0.006775969173759222,
+      "q_rank_correlation": 0.5608702945715628
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 123,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.25692813527477687,
+      "top3_overlap": 0.8160325661499922,
+      "js_divergence": 0.007549332454800606,
+      "q_rank_correlation": 0.5568476145742468
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 123,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.3442930953499295,
+      "top3_overlap": 0.8309065288868013,
+      "js_divergence": 0.007147456984966993,
+      "q_rank_correlation": 0.6013722069382003
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 2026,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.3870361672146548,
+      "top3_overlap": 0.8426491310474401,
+      "js_divergence": 0.0032411946449428797,
+      "q_rank_correlation": 0.6604307857478361
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 2026,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.5349929544387036,
+      "top3_overlap": 0.8305933928291842,
+      "js_divergence": 0.003281243145465851,
+      "q_rank_correlation": 0.7100785076830168
+    },
+    {
+      "algorithm": "double_dqn",
+      "seed_a": 3407,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.41521841240018786,
+      "top3_overlap": 0.8536088930640363,
+      "js_divergence": 0.0024609239771962166,
+      "q_rank_correlation": 0.681892907468295
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 42,
+      "seed_b": 123,
+      "states": 2129,
+      "action_agreement": 0.4565523720056365,
+      "top3_overlap": 0.7834664161578205,
+      "js_divergence": 0.00805988535284996,
+      "q_rank_correlation": 0.5812151915721667
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 42,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.46547674964772195,
+      "top3_overlap": 0.8675434476279944,
+      "js_divergence": 0.0018770209280773997,
+      "q_rank_correlation": 0.7237871569482655
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 42,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.5007045561296384,
+      "top3_overlap": 0.8525129168623767,
+      "js_divergence": 0.001836883369833231,
+      "q_rank_correlation": 0.6992686036368517
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 42,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.5077501174260216,
+      "top3_overlap": 0.832002505088461,
+      "js_divergence": 0.003771650604903698,
+      "q_rank_correlation": 0.6539388042675972
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 123,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.4551432597463598,
+      "top3_overlap": 0.7635822764991388,
+      "js_divergence": 0.009678945876657963,
+      "q_rank_correlation": 0.5653324833926056
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 123,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.43024894316580553,
+      "top3_overlap": 0.7959918584625019,
+      "js_divergence": 0.009439128451049328,
+      "q_rank_correlation": 0.5878715694826545
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 123,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.4504462188821043,
+      "top3_overlap": 0.7917645216846719,
+      "js_divergence": 0.010315586812794209,
+      "q_rank_correlation": 0.5862276051801651
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 2026,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.5227806481916393,
+      "top3_overlap": 0.8318459370596524,
+      "js_divergence": 0.0031068245880305767,
+      "q_rank_correlation": 0.7081896262497483
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 2026,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.49553781117895723,
+      "top3_overlap": 0.851416940660717,
+      "js_divergence": 0.0028895821887999773,
+      "q_rank_correlation": 0.6890458296987184
+    },
+    {
+      "algorithm": "dueling_double_dqn",
+      "seed_a": 3407,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.5443870361672146,
+      "top3_overlap": 0.8255832159073117,
+      "js_divergence": 0.004245671909302473,
+      "q_rank_correlation": 0.6836173924713146
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 42,
+      "seed_b": 123,
+      "states": 2129,
+      "action_agreement": 0.5984030061061532,
+      "top3_overlap": 0.8673868795991858,
+      "js_divergence": 0.003205865155905485,
+      "q_rank_correlation": 0.7403240958196337
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 42,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.7069046500704557,
+      "top3_overlap": 0.8421794269610146,
+      "js_divergence": 0.00792927946895361,
+      "q_rank_correlation": 0.746332953096692
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 42,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.6345702207609206,
+      "top3_overlap": 0.8650383591670581,
+      "js_divergence": 0.004057431127876043,
+      "q_rank_correlation": 0.7658055425082199
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 42,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.6993893846876468,
+      "top3_overlap": 0.827462032253014,
+      "js_divergence": 0.009674366563558578,
+      "q_rank_correlation": 0.7235053344964101
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 123,
+      "seed_b": 2026,
+      "states": 2129,
+      "action_agreement": 0.5331141380930015,
+      "top3_overlap": 0.841709722874589,
+      "js_divergence": 0.007784421090036631,
+      "q_rank_correlation": 0.6944038113131583
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 123,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.5298262094880225,
+      "top3_overlap": 0.8830436824800376,
+      "js_divergence": 0.003976965323090553,
+      "q_rank_correlation": 0.7547842716231631
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 123,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.5354626585251292,
+      "top3_overlap": 0.8390480663848442,
+      "js_divergence": 0.007111729122698307,
+      "q_rank_correlation": 0.6837448835804871
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 2026,
+      "seed_b": 3407,
+      "states": 2129,
+      "action_agreement": 0.5805542508219822,
+      "top3_overlap": 0.8382652262408016,
+      "js_divergence": 0.011843206360936165,
+      "q_rank_correlation": 0.6748104408508355
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 2026,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.6157820573038986,
+      "top3_overlap": 0.7842492563018632,
+      "js_divergence": 0.01430532243102789,
+      "q_rank_correlation": 0.6349661142051936
+    },
+    {
+      "algorithm": "qr_dqn",
+      "seed_a": 3407,
+      "seed_b": 9527,
+      "states": 2129,
+      "action_agreement": 0.4861437294504462,
+      "top3_overlap": 0.8080475966807578,
+      "js_divergence": 0.009630784392356873,
+      "q_rank_correlation": 0.6262732335771322
+    }
+  ]
+}

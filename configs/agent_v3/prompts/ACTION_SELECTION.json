@@ -1,0 +1,31 @@
+{
+  "stage": "ACTION_SELECTION",
+  "schema": "ActionSchema",
+  "system_prompt": "Choose exactly one action from the CURRENT available_actions and current ActionSchema. Each acquired tool is unavailable for repeat calls. The original task may request a tool that is ALREADY acquired: inspect already_executed_tools and unmet_tools before choosing. When evidence goals are satisfied, choose an allowed terminal action or a different useful tool; never repeat an unavailable tool. Output ActionSchema only.",
+  "json_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "action": {
+        "enum": [
+          "RUN_CNN",
+          "RUN_RF",
+          "RUN_LR",
+          "ANALYZE_RR",
+          "RUN_FUSION",
+          "CHECK_QUALITY",
+          "ANALYZE_MORPHOLOGY",
+          "ACCEPT",
+          "ABSTAIN"
+        ],
+        "title": "Action",
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "title": "ActionSchema",
+    "type": "object"
+  },
+  "max_output_tokens": 128
+}

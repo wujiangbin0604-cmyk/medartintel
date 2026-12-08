@@ -1,0 +1,16 @@
+mode,random_control,reward_delta
+equal_norm_projection,0,-0.0004052595415961659
+equal_norm_projection,1,0.0017027920237468633
+equal_norm_projection,2,0.0007591361373330691
+equal_norm_projection,3,0.0008074347446368875
+equal_norm_projection,4,8.868127433161229e-05
+random_activation,0,0.00024393123287787025
+random_activation,1,-1.5543176808186917e-05
+random_activation,2,-0.00011714813118904042
+random_activation,3,0.00011075089151217632
+random_activation,4,-0.00014250149317963085
+random_projection,0,0.00447175782179136
+random_projection,1,0.006607374336155633
+random_projection,2,0.001983143607653245
+random_projection,3,0.00352103046249623
+random_projection,4,-0.00025276050063127026

@@ -1,0 +1,192 @@
+{
+  "id": "V2_Fig19",
+  "title": "F coverage",
+  "caption": "F_coverage averaged over registered outer folds and seeds; each point derives from outer-patient predictions.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed"
+  },
+  "rows": [
+    {
+      "protocol": "nsv",
+      "method": "B01_LR",
+      "F_coverage": null,
+      "series": "nsv/B01_LR"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B02_RF",
+      "F_coverage": null,
+      "series": "nsv/B02_RF"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B03_CNN",
+      "F_coverage": null,
+      "series": "nsv/B03_CNN"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B04_Fusion",
+      "F_coverage": null,
+      "series": "nsv/B04_Fusion"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B05_Ensemble",
+      "F_coverage": null,
+      "series": "nsv/B05_Ensemble"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B06_AllTools",
+      "F_coverage": null,
+      "series": "nsv/B06_AllTools"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B07_Random",
+      "F_coverage": null,
+      "series": "nsv/B07_Random"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B08_Rule",
+      "F_coverage": null,
+      "series": "nsv/B08_Rule"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B09_Greedy",
+      "F_coverage": null,
+      "series": "nsv/B09_Greedy"
+    },
+    {
+      "protocol": "nsv",
+      "method": "B10_Supervised",
+      "F_coverage": null,
+      "series": "nsv/B10_Supervised"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_cvar_qr_dqn",
+      "F_coverage": null,
+      "series": "nsv/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_double_dqn",
+      "F_coverage": null,
+      "series": "nsv/M_double_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_dqn",
+      "F_coverage": null,
+      "series": "nsv/M_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "M_qr_dqn",
+      "F_coverage": null,
+      "series": "nsv/M_qr_dqn"
+    },
+    {
+      "protocol": "nsv",
+      "method": "R01_ExpectedDP",
+      "F_coverage": null,
+      "series": "nsv/R01_ExpectedDP"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B01_LR",
+      "F_coverage": 1.0,
+      "series": "nsvf/B01_LR"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B02_RF",
+      "F_coverage": 1.0,
+      "series": "nsvf/B02_RF"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B03_CNN",
+      "F_coverage": 1.0,
+      "series": "nsvf/B03_CNN"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B04_Fusion",
+      "F_coverage": 1.0,
+      "series": "nsvf/B04_Fusion"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B05_Ensemble",
+      "F_coverage": 1.0,
+      "series": "nsvf/B05_Ensemble"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B06_AllTools",
+      "F_coverage": 1.0,
+      "series": "nsvf/B06_AllTools"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B07_Random",
+      "F_coverage": 0.3839162112932605,
+      "series": "nsvf/B07_Random"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B08_Rule",
+      "F_coverage": 0.8605646630236794,
+      "series": "nsvf/B08_Rule"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B09_Greedy",
+      "F_coverage": 0.2165209471766849,
+      "series": "nsvf/B09_Greedy"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "B10_Supervised",
+      "F_coverage": 0.6438979963570127,
+      "series": "nsvf/B10_Supervised"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_cvar_qr_dqn",
+      "F_coverage": 0.0,
+      "series": "nsvf/M_cvar_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_double_dqn",
+      "F_coverage": 0.6092167577413479,
+      "series": "nsvf/M_double_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_dqn",
+      "F_coverage": 0.6392823315118397,
+      "series": "nsvf/M_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "M_qr_dqn",
+      "F_coverage": 0.4710346083788707,
+      "series": "nsvf/M_qr_dqn"
+    },
+    {
+      "protocol": "nsvf",
+      "method": "R01_ExpectedDP",
+      "F_coverage": 0.541384335154827,
+      "series": "nsvf/R01_ExpectedDP"
+    }
+  ],
+  "png_dpi": 300
+}

@@ -1,0 +1,143 @@
+{
+  "id": "V2_Fig29",
+  "title": "Classification abstention tradeoff",
+  "caption": "Outer Macro F1 versus achieved coverage; thresholds were chosen on independent calibration patients.",
+  "config": {},
+  "sources": {
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "b96008135230ac62a84c9b43872dfb0f9cb81de1254e88e1a8d8b2a5863b2254",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_double_dqn_seed42/metrics.json": "a446ccf0fc8429708265d26044ab571f6967a8dd69c6e7926f22153fbec5ee3c",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_dqn_seed42/metrics.json": "a88ff2e173c7022096eb3b651f2c5958add62920c24ba329105b2d5c22e7891b",
+    "results/rl_agent/nested_v2/nsvf/fold0/evaluation/M_qr_dqn_seed42/metrics.json": "b588ddb72f8aad109bbbc335d2d8a4ad015f8003133ad01aa7b05e144a31f8b6",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "23435a26d30132e144f2194099ba88993afdea833b2749fa21a87861f462854e",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_double_dqn_seed42/metrics.json": "437eb5d3d2ffcec24676f9409d0c9d7a700ace0d347c8f8bd645b515db5fee41",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_dqn_seed42/metrics.json": "8c973193c4196fb256523327bf2ca9ebe6a95eccd9b554d6de414dd7ae243d16",
+    "results/rl_agent/nested_v2/nsvf/fold1/evaluation/M_qr_dqn_seed42/metrics.json": "997b3c8c5a0a49929c83baf86fa5006e7e130888aec04b1a9a94547241156b43",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "4a913a21529159eca0e5b0435f39e0b7e22e129054de07e717c052e41fee5201",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_double_dqn_seed42/metrics.json": "d948a5e8aed4332ad6eb3c3b4079cfa1f8564be746383e0bf94d1b379569042b",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_dqn_seed42/metrics.json": "7b14dfe996ddfb35efda755e1206458bb3bc4a9c42510da7efa35bb0334beefb",
+    "results/rl_agent/nested_v2/nsvf/fold2/evaluation/M_qr_dqn_seed42/metrics.json": "ad801c22d510823782a02892f674cc9aa139e838c88844397b7feae22771f46c",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "98419a174f574716282b1ead6ce5368ab5d33a5cf84bb63da02a0be28010836d",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_double_dqn_seed42/metrics.json": "84e6457185a4d38a6b3684fcb2bf70e8405a7faf5e6c14ad10453678381251c2",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_dqn_seed42/metrics.json": "edba4916e57ea6b704c0533c9d2e30684afa47780876e9dc34603288f07c341b",
+    "results/rl_agent/nested_v2/nsvf/fold3/evaluation/M_qr_dqn_seed42/metrics.json": "654933a9b8cbdee3d5eb4025739c4d515a55bfcbbc8fdcf34de755df7e12daab",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_cvar_qr_dqn_seed42/metrics.json": "c5b3729f49af1c9b69927b3919d3db0d74a5efd06fff86f68472e178c3988096",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_double_dqn_seed42/metrics.json": "40f23e6549fb775e015c0db2e4f391f99dd017e039bd848387f1ecc4dfc624e7",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_dqn_seed42/metrics.json": "edac1b75629df3d69d08a548ec0fd0753e48e27bbadee7f50d1c6c8f4bb364d2",
+    "results/rl_agent/nested_v2/nsvf/fold4/evaluation/M_qr_dqn_seed42/metrics.json": "fa7175532b615e7e2b5f2bbaa3326aba20018e3d22002602d30cd43986600c64"
+  },
+  "rows": [
+    {
+      "method": "M_cvar_qr_dqn",
+      "target": 0.5,
+      "coverage": 0.5075277968403775,
+      "risk": 0.10044589511238877,
+      "macro_f1": 0.4735128059006186
+    },
+    {
+      "method": "M_cvar_qr_dqn",
+      "target": 0.7,
+      "coverage": 0.663165727445721,
+      "risk": 0.12388221948283758,
+      "macro_f1": 0.4824741007329235
+    },
+    {
+      "method": "M_cvar_qr_dqn",
+      "target": 0.9,
+      "coverage": 0.8262789270009062,
+      "risk": 0.16956676330953876,
+      "macro_f1": 0.45780378565917595
+    },
+    {
+      "method": "M_cvar_qr_dqn",
+      "target": 1.0,
+      "coverage": 1.0,
+      "risk": 0.2129529128321263,
+      "macro_f1": 0.42712746028280735
+    },
+    {
+      "method": "M_double_dqn",
+      "target": 0.5,
+      "coverage": 0.5422884861331145,
+      "risk": 0.12990314840463388,
+      "macro_f1": 0.5530476498773504
+    },
+    {
+      "method": "M_double_dqn",
+      "target": 0.7,
+      "coverage": 0.6644244390265172,
+      "risk": 0.1398471883894806,
+      "macro_f1": 0.5257563760912862
+    },
+    {
+      "method": "M_double_dqn",
+      "target": 0.9,
+      "coverage": 0.8385065166820352,
+      "risk": 0.1804519203582102,
+      "macro_f1": 0.48248810725593794
+    },
+    {
+      "method": "M_double_dqn",
+      "target": 1.0,
+      "coverage": 1.0,
+      "risk": 0.19893929148974826,
+      "macro_f1": 0.45660646312176284
+    },
+    {
+      "method": "M_dqn",
+      "target": 0.5,
+      "coverage": 0.4443948188495491,
+      "risk": 0.08304594661607281,
+      "macro_f1": 0.5396730693267094
+    },
+    {
+      "method": "M_dqn",
+      "target": 0.7,
+      "coverage": 0.63189345680077,
+      "risk": 0.12125748221751173,
+      "macro_f1": 0.5100793465822744
+    },
+    {
+      "method": "M_dqn",
+      "target": 0.9,
+      "coverage": 0.8273321518045199,
+      "risk": 0.16464826027509982,
+      "macro_f1": 0.4825136393978814
+    },
+    {
+      "method": "M_dqn",
+      "target": 1.0,
+      "coverage": 1.0,
+      "risk": 0.20717554610626854,
+      "macro_f1": 0.44835040433925777
+    },
+    {
+      "method": "M_qr_dqn",
+      "target": 0.5,
+      "coverage": 0.6269701996786068,
+      "risk": 0.09487296593478625,
+      "macro_f1": 0.5176940781778344
+    },
+    {
+      "method": "M_qr_dqn",
+      "target": 0.7,
+      "coverage": 0.7619349157333912,
+      "risk": 0.13400372483140005,
+      "macro_f1": 0.49788293076891554
+    },
+    {
+      "method": "M_qr_dqn",
+      "target": 0.9,
+      "coverage": 0.8802168508204972,
+      "risk": 0.17304957332887405,
+      "macro_f1": 0.46576639082177385
+    },
+    {
+      "method": "M_qr_dqn",
+      "target": 1.0,
+      "coverage": 1.0,
+      "risk": 0.20502928632271744,
+      "macro_f1": 0.4400885120663003
+    }
+  ],
+  "png_dpi": 300
+}

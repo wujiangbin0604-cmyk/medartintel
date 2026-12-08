@@ -1,5 +1,50 @@
 # ECG-AI · MIT-BIH 心电教学与人工智能实验平台
 
+## V7 RL-ECG Agent · 2026-12-08
+
+提供 `/agent` 智能心电工作台、`/rl-lab` 强化学习实验室、`/agent-lab` Agent 科研实验室，支持真实 ECG 工具调用、预算与动作掩码、SSE 轨迹回放、同拍策略对比和结构化证据报告。
+
+### 推荐使用 GPT 或 DeepSeek（DS）
+
+推荐接入 **GPT 或 DS**，也兼容 Ollama 等 OpenAI 格式接口。LLM 负责理解任务与组织报告，Hybrid 模式的动作由冻结 RL 策略选择；所有数值引用均由后端按事实来源校验。
+
+在项目根目录复制 `.env.example` 为本机 `.env`，填写以下配置。GPT 使用所选服务实际提供的 OpenAI 兼容地址与模型 ID；DS 使用 `https://api.deepseek.com/v1` 和账户可用的模型 ID。`gpt-6.1-sol`、`gpt-6.2-sol` 与 `deepseek-v4-pro` 为本轮接口返回的模型名称。
+
+| 配置 | 用途 |
+|---|---|
+| `ECG_LLM_BASE_URL` | OpenAI 兼容 API 地址 |
+| `ECG_LLM_MODEL` | GPT 或 DS 的实际模型 ID |
+| `ECG_LLM_API_KEY` | 只保存在本机 `.env` 的 API 密钥 |
+| `ECG_LLM_MAX_REQUESTS` | 本次授权的请求上限，包含重试 |
+| `ECG_LLM_MAX_ATTEMPTS` | 每阶段最多尝试次数，1–3 |
+| `ECG_LLM_MAX_TOTAL_TOKENS` | 本次共享 Token 上限 |
+
+在 `/agent` 选择 `LLM_AGENT` 或 `HYBRID_AGENT` 使用真实 API。Rule/RL 模式使用同契约的确定性报告，不需要 LLM 密钥。
+
+本轮在同 4 个公开数据心拍、8 类任务下，完成以下固定任务比较：
+
+| API / 接口模型名 | LLM 任务要求满足 | Hybrid 任务要求满足 |
+|---|---:|---:|
+| DS · deepseek-v4-pro | 7/8 | 8/8 |
+| GPT · gpt-6.1-sol | 8/8 | 8/8 |
+| GPT · gpt-6.2-sol | 8/8 | 8/8 |
+
+DS 的一次失败为重复选择已完成的 RR 工具；已通过当前合法动作 Schema 和独立工具状态记录修复。修复后，三个模型配置的 RR、模型冲突和同拍多轮共 **9/9** 项复测通过。复测单独记录，未覆盖首轮失败。模型名由接口自报，结果是小规模工程任务验证，不代表临床准确率。详见 [GPT / DS 联调与修复报告](docs/engineering/GPT_DS_API_BENCHMARK.md)。
+
+### 第二轮正式研究与交付
+
+- MIT-BIH 开发池：37 个患者组、86,286 个心拍；N/S/V/F 分别为 77,290 / 2,751 / 5,816 / 429。
+- NSV 与 NSVF 分别采用 5 外层 × 3 内层患者交叉拟合；RL 使用 5 个随机种子。
+- 310 行正式评价完成独立核验；60 组患者配对统计完成独立复算；47 张科研图提供 PNG / SVG / CSV / JSON。
+- 完成消融、奖励敏感性、风险、INCART 描述性迁移、扰动与成本研究。RL 尚未证明优于强融合或监督基线，F 类识别与外部泛化仍有限。
+- V3.1 强化阶段 Schema、Fact Registry、请求预算、失败恢复与独立完成门控；最终 **80 项 Python 回归、4 项浏览器验收通过**。
+
+研究材料：[科研总报告](docs/rl_agent/FINAL_RESEARCH_REPORT.md) · [阶段验收](docs/rl_agent/FINAL_ACCEPTANCE_V2.md) · [图表目录](docs/rl_agent/FIGURE_CATALOG.md) · [复现指南](docs/rl_agent/EXPERIMENT_REPRODUCTION_GUIDE.md)。
+
+正式论文：[Markdown](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md) · [Word](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx) · [PDF](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf)。
+
+安装 `python -m pip install -r requirements-rl.txt`，运行 `python -m uvicorn web.backend.production:app --host 127.0.0.1 --port 8000` 后访问 `/agent`。前端生产构建、主要策略及运行资产随仓库更新；大型训练恢复状态和原始逐请求审计保存在独立交付包中。
+
 包含 ECG 波形浏览、六个已训练模型的心拍分类、科研结果与图集、Heartbeat Hunter 心电互动游戏，以及完整的实验源码和课程论文资料。前端为 React/Umi，后端为 FastAPI/PyTorch。
 
 ## 当前交付 V6与Linux部署修复 · 2026年11月21日

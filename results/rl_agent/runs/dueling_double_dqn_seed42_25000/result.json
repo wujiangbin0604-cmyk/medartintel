@@ -1,0 +1,9 @@
+{
+  "status": "Completed",
+  "algorithm": "dueling_double_dqn",
+  "seed": 42,
+  "step": 25000,
+  "best_validation_utility": 0.7776757812500001,
+  "checkpoint_sha256": "5b80fc5189e056a7e77ac878fc5c66bb735f62207e5b9a58a6195b49b798d3ab",
+  "elapsed_seconds": 72.54915079998318
+}
