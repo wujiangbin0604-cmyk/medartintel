@@ -43,6 +43,8 @@ DS 的一次失败为重复选择已完成的 RR 工具；已通过当前合法�
 
 论文已同步 GPT / DS 完整基准、失败根因及 V3.1 独立复测，分别保留初版、完整重跑与定向复测的分母。
 
+论文沿用 V6 课程论文的原学校封面、可更新目录、宋体正文及原图表、页码格式；[版式验收](paper/qa/v7_v6_format_20261208.json)已通过。
+
 正式论文：[Markdown](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md) · [Word](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx) · [PDF](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf)。
 
 安装 `python -m pip install -r requirements-rl.txt`，运行 `python -m uvicorn web.backend.production:app --host 127.0.0.1 --port 8000` 后访问 `/agent`。前端生产构建、主要策略及运行资产随仓库更新；大型训练恢复状态和原始逐请求审计保存在独立交付包中。

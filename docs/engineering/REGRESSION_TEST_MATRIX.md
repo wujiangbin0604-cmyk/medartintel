@@ -54,3 +54,12 @@ Python关联回归：72 passed，0 failures。浏览器：4 passed。TypeScript�
 - test_failed_action_calls_count_from_shared_ledger：失败动作API请求不漏出分母。
 
 本轮最终关联回归80 passed；浏览器4 passed。
+
+
+## 论文格式永久门控
+
+- check_v7_course_format.py：V6 包部件、原封面结构、样式、页面、32 项目录与页码。
+- ordinary body run / actual PDF font checks：拒绝正文误继承引用的小字号，要求实际 PDF 宋体 12 pt。
+- embedded scientific figure checks：每幅实际嵌入图与源 PNG 字节一致，拒绝旧模板图片替换。
+- native table / baseline transcription checks：14 张原生表格与 Markdown 一致，宽表拆分前后原数值不变。
+- 本次实际：26 页全页目视通过；两个故障副本按预期被拒绝。此为论文验收，不新增 API 或应用性能结论。

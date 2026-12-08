@@ -41,3 +41,8 @@
 实际API用量：合成48次；完整ECG与修复共271次（含重试，硬上限360）。
 修改文件：contracts.py、provider_v3.py、web/backend/rl_agent.py、compare_api_v3.py、3个回归测试/页面配置及生成的阶段Prompt。
 指标独立复算通过；旧LLM基准及主科研输入hash保持不变。完整证据：API_RERUN_20261208_REPORT.md。
+
+
+## 2026-12-08 DOC-010 / DOC-011 / DOC-012
+
+按用户明确选择恢复 V6 课程论文原封面、目录、字体、表格与页码格式。新增 build_v7_course_format.py 和 check_v7_course_format.py，保留 56 个模板包部件，并将普通正文引用格式与图片内容匹配作为永久门控。实际完成 26 页逐页检查、32 项目录核对、14 张表的原值检查、5 幅图的源文件比对和两项故障注入拒绝检查。旧 15 页版式记录保留为历史；本次无新增 API 请求。完整记录：paper/review/v7_v6_format_20261208.md。

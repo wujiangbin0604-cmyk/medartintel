@@ -24,3 +24,11 @@
 - LLM-008：DeepSeek在已执行RR后重复选择RR。实际ActionSchema仍包含被mask禁用的动作；修复为当前状态合法枚举子集，并明确已执行工具。永久测试：test_action_schema_excludes_executed_tools、test_repeat_tool_response_recovers_with_narrowed_schema。原始请求和失败在完整ECG基准中保留；修复结果在独立V3.1目录。
 - AGENT-009：工具完成标记延后到终止才记录，导致后续动作失败时已完成工具被误计。修复为真实工具成功后立即更新。永久测试：test_failed_next_action_preserves_completed_tool_goal。
 - 计数与完整结果见API_RERUN_20261208_REPORT.md；工作区未提交，基线commit保持67f61f17d8d1160f90fd168fe4c5e07598c951bd。
+
+
+## 2026-12-08 论文 V6 版式修复
+
+- DOC-010：前次 V7 空白文档构建未沿用 V6 课程论文格式。改为在保留的 V6 包中更新正文；styles.xml、封面资源、56 个保留部件和三节几何保持。回归：paper/tools/check_v7_course_format.py 的包、封面、页面与目录门控。
+- DOC-011：用首个存在 rPr 的 run 作为普通文本样式，会误取后面的引用上标。改为选择首个实际文本 run；引用字符属性单独应用。817 个普通 run 与实际 PDF SimSun 12 pt 校验通过，小字号故障副本被拒绝。
+- DOC-012：Word 保存会重编号图片文件和关系，按目标文件名映射会命中 V6 旧图片。改用图片内容 SHA256 与独立新增文件名，保留所有原媒体；5 幅嵌入图与科研源 PNG 一致，旧图替换故障副本被拒绝。
+- 验收与复现：paper/review/v7_v6_format_20261208.md。API 新增请求数 0；原 V6、原科研输入与历史失败不变。

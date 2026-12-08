@@ -1,0 +1,387 @@
+{
+  "status": "PASS",
+  "pages": 26,
+  "tables": 14,
+  "figures": 5,
+  "reference_sha256": "93ec8da79f500ec5810f4143270e1c9ab748507e0683895ef7771a9c09d534a2",
+  "template_styles_unchanged": true,
+  "preserved_parts": 56,
+  "preserved_parts_sha256": {
+    "[Content_Types].xml": "cd17d1faeff949f02a37e4f22c2048e567131d08eb10f32d565a6a27d192a62b",
+    "_rels/.rels": "c30fe099dbcfed4ecc4ae544ccf82f432c8d3bb665e2a301df283738b196d803",
+    "word/footer4.xml": "39b57bba2166048b1ef399bf56ff6c1c17c0bfc21431abe0fe2092d1ad96edee",
+    "word/footer3.xml": "65ddfe6902461c4cb315a5a44df2f90e27d2dbd24616b965651407eab58b4590",
+    "word/header3.xml": "adbd672ed041ba51ca877dc78fb207d4285953aa644475d94e7565b3360390ca",
+    "word/footnotes.xml": "450bf86246594c868c6face77dd7a5cf7882446d766ef11503e49c832208db2b",
+    "word/endnotes.xml": "3a5886538889a97c2c09da6d0ad896d3d1585285b0089c4bfedaee56a3495dfa",
+    "word/header1.xml": "c8d978a8bbdd18dc543688276ed8b6aa89eff4ba184f2a8fe7b85045496c0840",
+    "word/header2.xml": "0d753711e7120f1322fc14f805d1cb65375d3c566c0e2dbdb006910a125d54f0",
+    "word/footer1.xml": "94a6dca58a7ce4554569261fc3a5e3c533f42014beffa8c3c070d45a54f776f7",
+    "word/footer2.xml": "cc68829ebf4169434adbfb2fd176145db1f4fac02cb71ab3a1f3e630e1533bbf",
+    "word/embeddings/oleObject1.bin": "ca90eb0a251161b18e6f6dde89c64f704bbde0bdb584851ed86c84765aab93a7",
+    "word/media/image2.png": "8229906ed39760ca1a5a02e84539d29c602087608c14246139b76bb19d2984d0",
+    "word/embeddings/oleObject2.bin": "a59cf5a24e08f12d9b5e51a1cef8f3d06e03f92083f83f4c1a0953f0fda58d77",
+    "word/media/image3.png": "2415d2f7007a22a31ccf8db9537f989b0580a94184339cd772b9bccd9224dca8",
+    "word/embeddings/oleObject3.bin": "59720d83bdbeaa2187f79c5f2c9ee82b4683f16b138af000dc8a6e82cbe3f215",
+    "word/media/image4.png": "9e28df49dec6953996e6b8e81b56f11f02ca956dcf8ee9c24e40cc539079bb85",
+    "word/embeddings/oleObject4.bin": "638282335cc87ae9d245f53942f88c6280eb4f05a41d9d9941aa30789fe45297",
+    "word/media/image5.png": "6b84a73c694acf424c5a492b16355964efa2464eaa54cc7b6ec8e6989b07d379",
+    "word/media/image6.png": "15887507df1d50d5cca06167deed4ce6e5379e7c9ffb29e87f163c6c769e5eab",
+    "word/media/image7.png": "99ab281aee80a24d13e2d90623e1e9084d31450f3d5cf79d66194d8ce88d9397",
+    "word/media/image8.png": "2b9cbc32fafc73d3a56886cbe2c660e83d97705f6f5ab59244951b6014e3354e",
+    "word/media/image9.png": "ca93cd5aa181c069d0cfc289028f8d63f6c6afbe0d897930acc3b9ff158a72fb",
+    "word/media/image10.png": "f925b39409fbc48090888e59bdd42faf29c9dabb836be719d3e2d7c5ab283440",
+    "word/media/image11.png": "d4bf954bfc11caad236c0581b2c2ede0fd23cc5b7d1f7dd3b8f9ad1fa20e58c9",
+    "word/media/image12.png": "680b6aa138da81a407689ff64d94804632d575620190027447ded4637b6d9037",
+    "word/media/image13.png": "53fff37339c86b2bca7972b1be21b2b5ed01f942e6de6ebdaf400213cbed0f53",
+    "word/media/image14.png": "ba7c7d5d15f5052017ba3f158be9cde6ee5aa47bc5da5165d2ef634b61d00771",
+    "word/media/image15.png": "537e3697f09e59eabf4296f104e2be23aa41fb33c55555f1c5ef48cf92c54f27",
+    "word/media/image16.png": "11fb972daf3cb4f505de9de853b9b4f91bbc1f4aab0285f280e5a05720841d6a",
+    "word/media/image17.png": "5da5d0e2463e3d20bb15cc128e3267a3c3932b53c415871b06946f3fb3131867",
+    "word/media/image18.png": "a775da4b08c459a4c538269b98bb45e759bbb7a167b8c93b51dc81506850affa",
+    "word/media/image19.png": "85ecedeb91a6c8d8b80a48f362e5b975c044d8ae96e76e28728f089212a86cb6",
+    "word/media/image20.png": "bf0b98bda7fb7a361c32c2ad0520361607ef751663d3a22d323a9020427ef635",
+    "word/media/image21.png": "d2dec7f5b16a7351936a1b9d371c6bc8105e13de78ab9a2220a8e1e0ac6e9c73",
+    "word/media/image22.png": "ca8ec41de652a2add856debcff5288ddee14fd04a45bbd4c2b393a8248692792",
+    "word/media/image23.png": "a9e1b122d50d09af4d8445f7318cd7716baff17ebf8e15e795e6fe324afcfaf4",
+    "word/media/image24.png": "89792d6616d3a85d28361462d23f1b101fad805880ed7fd34934cea3c63a688f",
+    "word/media/image25.png": "19a8feed59c35363e31a4e5571427b80622b69feb2ccef1f46a200df66beb9b8",
+    "word/media/image26.png": "418a923124e37891354f02b361692fd37fd2f23ec58bb0cc29b0898de446ccaa",
+    "word/media/image27.png": "e6be1e2a84e7bbcd7bd20d4cb7de22367a0d6fa8fbfecb05ee2c95b0aadbd80c",
+    "word/media/image28.png": "b2a62d9c2c0a30515281426ecb917014769e0980a3b92533b311d2ea825addc3",
+    "word/media/image30.png": "f013f8993b2076190d7d7528ffb73089b2b82130a206c75cdac8b91115993d1e",
+    "word/media/image29.png": "843a155df5ea58ba65ed3beffe7ef098bdc2f37ba9a7c26f155324cf4405ebca",
+    "word/media/image1.png": "bd36eef31db364242d7539c21961bdb2eb4ac72204bb4e447beaf6122dec2b69",
+    "word/theme/theme1.xml": "75b4b31afa72b2c7dfd700289b5bc915970b3c202147394d0da49f0f22d2065c",
+    "word/settings.xml": "0c4badba98bcafd08f400e114c5a8ecaf2eef760d0a5c540d336b560bcd5eb62",
+    "word/numbering.xml": "4522af273277f2b4e0c0f95811f731947b5d839ad416e35d1501c78134f3c227",
+    "customXml/itemProps1.xml": "3de11f3fbe13f0d9bd87a907cca32683f3e4b08cdcc866e83788a0d112eef810",
+    "word/fontTable.xml": "c3bb6e5bc6f9ea006f12058f24284bc1b669b240288db9b3988435fc381b4172",
+    "word/webSettings.xml": "3346314c93078070b454a95d0485bf9721dade13d89cfaa579cc32645fa7edef",
+    "docProps/app.xml": "4137a39df467b16ce9a65824bf7a44a27da35d41ace3f91fd6b57f725af29e18",
+    "docProps/custom.xml": "6fe61740a67750a8af5a381619b30bc180f1bd129c61cde168a0147c5ebe82ed",
+    "customXml/item1.xml": "19442c139b2a936b66d77a10b2abaef86cb2df2caa7687afced1d0b7cd435f3a",
+    "customXml/_rels/item1.xml.rels": "80482f86e196171d66001e0e74d1900408a3aaf2463e54005d251b5f2db9a0b0",
+    "word/styles.xml": "4e93be2debb218a8e5cd7e31bf5dd753c0f39c967cd121224f68fd27d101b70f"
+  },
+  "cover_format_unchanged": true,
+  "section_geometry_and_page_numbering_unchanged": true,
+  "ordinary_body_runs_checked": 817,
+  "pdf_body_font_check": [
+    {
+      "points": 12.0,
+      "font": "/BCDJEE+SimSun"
+    }
+  ],
+  "original_table_values_preserved": true,
+  "embedded_scientific_figures_match_source": true,
+  "toc_links_verified": 32,
+  "toc_page_checks": [
+    {
+      "heading": "摘  要",
+      "page_label": "I",
+      "physical_page": 2
+    },
+    {
+      "heading": "Abstract",
+      "page_label": "II",
+      "physical_page": 3
+    },
+    {
+      "heading": "第1章 绪论",
+      "page_label": "1",
+      "physical_page": 5
+    },
+    {
+      "heading": "第2章 相关研究",
+      "page_label": "2",
+      "physical_page": 6
+    },
+    {
+      "heading": "第3章 数据与研究基础",
+      "page_label": "3",
+      "physical_page": 7
+    },
+    {
+      "heading": "3.1 类别流转与患者分布",
+      "page_label": "3",
+      "physical_page": 7
+    },
+    {
+      "heading": "3.2 患者独立协议",
+      "page_label": "4",
+      "physical_page": 8
+    },
+    {
+      "heading": "3.3 类别不平衡",
+      "page_label": "4",
+      "physical_page": 8
+    },
+    {
+      "heading": "第4章 ECG 强化学习环境",
+      "page_label": "5",
+      "physical_page": 9
+    },
+    {
+      "heading": "第5章 自适应证据获取方法",
+      "page_label": "6",
+      "physical_page": 10
+    },
+    {
+      "heading": "第6章 正式实验与统计方法",
+      "page_label": "7",
+      "physical_page": 11
+    },
+    {
+      "heading": "第7章 主要结果",
+      "page_label": "8",
+      "physical_page": 12
+    },
+    {
+      "heading": "7.1 主结果",
+      "page_label": "8",
+      "physical_page": 12
+    },
+    {
+      "heading": "7.2 患者等权配对效用",
+      "page_label": "9",
+      "physical_page": 13
+    },
+    {
+      "heading": "第8章 消融、奖励和风险敏感性",
+      "page_label": "10",
+      "physical_page": 14
+    },
+    {
+      "heading": "第9章 外部迁移、扰动和成本变化",
+      "page_label": "11",
+      "physical_page": 15
+    },
+    {
+      "heading": "9.1 INCART 迁移",
+      "page_label": "11",
+      "physical_page": 15
+    },
+    {
+      "heading": "9.2 扰动与成本变化",
+      "page_label": "11",
+      "physical_page": 15
+    },
+    {
+      "heading": "第10章 策略知识、表示与干预",
+      "page_label": "13",
+      "physical_page": 17
+    },
+    {
+      "heading": "第11章 Agent 系统和 LLM 固定任务",
+      "page_label": "16",
+      "physical_page": 20
+    },
+    {
+      "heading": "11.1 系统分工与评价口径",
+      "page_label": "16",
+      "physical_page": 20
+    },
+    {
+      "heading": "11.2 初版冻结任务结果",
+      "page_label": "16",
+      "physical_page": 20
+    },
+    {
+      "heading": "11.3 GPT / DS 完整 ECG 基准",
+      "page_label": "16",
+      "physical_page": 20
+    },
+    {
+      "heading": "11.4 动作契约修复与独立定向复测",
+      "page_label": "17",
+      "physical_page": 21
+    },
+    {
+      "heading": "11.5 合成检查、预算与证据范围",
+      "page_label": "18",
+      "physical_page": 22
+    },
+    {
+      "heading": "第12章 讨论、限制和结论",
+      "page_label": "19",
+      "physical_page": 23
+    },
+    {
+      "heading": "12.1 发现",
+      "page_label": "19",
+      "physical_page": 23
+    },
+    {
+      "heading": "12.2 局限",
+      "page_label": "19",
+      "physical_page": 23
+    },
+    {
+      "heading": "12.3 结论",
+      "page_label": "19",
+      "physical_page": 23
+    },
+    {
+      "heading": "参考文献",
+      "page_label": "20",
+      "physical_page": 24
+    },
+    {
+      "heading": "附录 版本与复现说明",
+      "page_label": "21",
+      "physical_page": 25
+    },
+    {
+      "heading": "致谢",
+      "page_label": "22",
+      "physical_page": 26
+    }
+  ],
+  "protected_scientific_inputs": {
+    "results/rl_agent/llm/evaluation.json": "ecf37f21f2d9fa84aa3ca06cd5778887acd2d7111d480e80c6a40c3b9b388400",
+    "results/rl_agent/formal_summary/patient_results.csv": "d899d6a12fbb50b2950b07fa5b50b0b02e91c091087aa88c2d653db47ebeea7a",
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed",
+    "results/rl_agent/formal_summary/patient_statistics.json": "1e8699979e50ebd435316cea70a4c31198a36d7bf86bfa184b0f7b194c6d2272",
+    "results/rl_agent/formal_summary/variability.json": "75f3050a305ac940eeafd0f5416ef286a9a2d81f841365dd9e7525251195e15e"
+  },
+  "new_api_requests": 0,
+  "artifacts": {
+    "MedArtIntel_V7_RL_ECG_Agent_Research.md": "8c7fc1e7aff99024d93858409dbfb3aa803f282700f1518c3dfdc1930ce19178",
+    "MedArtIntel_V7_RL_ECG_Agent_Research.docx": "87a631b1c043690d31da00a6e6e972163b348d95901b82da1c653e2b9a5e93b6",
+    "MedArtIntel_V7_RL_ECG_Agent_Research.pdf": "ef8ac2dbb8b4dd37fd2e92999445abf8e5896341b20e5b23a9c050d6ead81596"
+  },
+  "date": "2026-12-08",
+  "base_commit": "e7f47538a95cfb8c36b795429c0bd0ec61002418",
+  "reference_format": "V6 course paper",
+  "visual_pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "reference_pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "render_dpi": 120,
+  "visual_result": "Passed: retained school cover, native TOC, Songti text, black headings, original table and page-number patterns; all final pages inspected.",
+  "negative_regressions": [
+    {
+      "fixture": "citation_font_on_body",
+      "expected_rejection": true,
+      "reason": "目的："
+    },
+    {
+      "fixture": "template_image_substitution",
+      "expected_rejection": true,
+      "reason": "('Wrong scientific image', '../../figures/rl_agent/v2/V2_Fig15.png')"
+    }
+  ],
+  "rendered_pages_sha256": {
+    "page0001-01.png": "4ab078ed458cc13848861351c365350a1c0ef9d3a33fc6709346cadf2720493b",
+    "page0001-02.png": "63da3d0025a410ddb5b55b272ccb610dc80b41caafa73aee0ec13d9c905f7fee",
+    "page0001-03.png": "41f0cd71670dedf82b672f79799e38cc3cf439612255327b914160432152349d",
+    "page0001-04.png": "16a8ade10027495a92f4520efa26ea86033215c31335c8ef2ce4bf83ec2afe17",
+    "page0001-05.png": "a0142c61fd869f1db6572eac87df90de8327e8450f78ff78789705c65f33d7d4",
+    "page0001-06.png": "3ab03a8908ade002be2d34c718507418f78e9b24627228fb096d61c590e316e6",
+    "page0001-07.png": "9093a6c71cf5e79cd028453a169fdec1baed6f1c6a650b4fd5543a0658abb506",
+    "page0001-08.png": "f8e9c1637ea32bfcbf514b87d7e6317b0ee9a82064592db34aebf3b8934b4ff3",
+    "page0001-09.png": "076e76d884a84fe72b13a9fd4a2f8c9ad45e2f6e3badf1828844e9dc0a28449f",
+    "page0001-10.png": "b635d8c8d6feeda21946c174a88e0f28cdca7bd380f363c47cc899087b536f96",
+    "page0001-11.png": "e8afe1df9c936c1112288ee973ee3b3837508dd9fda7abf87c09b0d1ba7e82a7",
+    "page0001-12.png": "4d2def85574cc1c97ff1fb925f74937d98d1b870027148ab8808ded98d5c09d8",
+    "page0001-13.png": "4baff3c7e9c2edc7e8f71d57de7769c68a3e0fcea6d1f298608fd45ecb1223b6",
+    "page0001-14.png": "d7d4b85ed347ab9981b29ddbeab847f2a38e50b3c71fbc359aace98790dc4fc2",
+    "page0001-15.png": "d688ba1cf096856ab230ef3ec31755c025896b67440527d0df6ad43d853bed3b",
+    "page0001-16.png": "bd7c49de63b6df06e4748995492cfc8ed84581926204aa234442b8a0a7f30ece",
+    "page0001-17.png": "388ebd8564d65dcbf9345c4b54714af1b5a375dc1cb61356abc6c5797d6affe2",
+    "page0001-18.png": "97446ff79fd93931656481420e39c46143d57b63f0f359595d261075df6dabb5",
+    "page0001-19.png": "1b21d1627d5b7efa63485c81b236a6aa01892ea9518ce413ab423121b6bff7df",
+    "page0001-20.png": "45c369232576586c46109b26eedcffd8c923d8a0b15376f1160eaa25c0457236",
+    "page0001-21.png": "a4d027ed9e2583729465b77cbb1e4ed2335e8c370f680b218031be58e1aac292",
+    "page0001-22.png": "789340836a5f8fe783d3a6708d3b33260c8794e6ff832e14fb1921c557fc643d",
+    "page0001-23.png": "065dec069cfd5ca37367310db49d267286f8f8778f05a7a0c5bb3c8d558acdf0",
+    "page0001-24.png": "b38546b8f3c72726f683e9973575a614d9ebbc4bcf68548aa812fe5e55b801c8",
+    "page0001-25.png": "c940e4ab912c2e60bb43a9674d606996aefe873c3a0c640763d0bb0d778a82e5",
+    "page0001-26.png": "b2b42b0003401fd50e60b185f63b410f6913ea424dfa1d39eb558d37d2e5d9e6"
+  },
+  "scientific_inputs_checked": {
+    "results/rl_agent/llm/evaluation.json": "ecf37f21f2d9fa84aa3ca06cd5778887acd2d7111d480e80c6a40c3b9b388400",
+    "results/rl_agent/formal_summary/patient_results.csv": "d899d6a12fbb50b2950b07fa5b50b0b02e91c091087aa88c2d653db47ebeea7a",
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed",
+    "results/rl_agent/formal_summary/patient_statistics.json": "1e8699979e50ebd435316cea70a4c31198a36d7bf86bfa184b0f7b194c6d2272",
+    "results/rl_agent/formal_summary/variability.json": "75f3050a305ac940eeafd0f5416ef286a9a2d81f841365dd9e7525251195e15e"
+  },
+  "private_inputs_not_in_publication": []
+}

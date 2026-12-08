@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 32421,
-      "sha256": "72c7ac101f5309d313fbf0c18715771795c5e28e9f65ac57984f067df941dc97"
+      "bytes": 32595,
+      "sha256": "3cadfc3901544f7f46669053fd6fff038e4ec84ccec3bfbfe95b735ac7a7b6d8"
     },
     {
       "path": "SERVER_UPDATE.md",
@@ -1172,8 +1172,8 @@
     },
     {
       "path": "deploy/render_round2_paper.py",
-      "bytes": 6718,
-      "sha256": "4183f95babfd2256dc072f90af181f4beca4d629a3f750995e3726137224c0b5"
+      "bytes": 460,
+      "sha256": "1f570eafee9ae385239314c8056db4ab1e62bb833d66077cc7d3c713d95a19f1"
     },
     {
       "path": "deploy/round2_html_to_pdf.cjs",
@@ -1282,13 +1282,13 @@
     },
     {
       "path": "docs/engineering/ERROR_FIX_HISTORY.md",
-      "bytes": 2982,
-      "sha256": "4d17a5e73eacf3e082c706ab202bbe0a034178be3795b5f65cf29a83a8597d8b"
+      "bytes": 3566,
+      "sha256": "b8cab5d9666ea9716f32814283b5b468cf0f8eb7f6b9d2bb411de75860e02db9"
     },
     {
       "path": "docs/engineering/ERROR_KNOWLEDGE_BASE.md",
-      "bytes": 4006,
-      "sha256": "4923e6ad99e64e110e180ab2f678de19450b7267c5fa489a842645188255f517"
+      "bytes": 4990,
+      "sha256": "b9d2fc13b65d3867e408039ae6e5b05cb0ac224bccb0238d622bf79972b9872f"
     },
     {
       "path": "docs/engineering/GPT_DS_API_BENCHMARK.md",
@@ -1302,8 +1302,8 @@
     },
     {
       "path": "docs/engineering/REGRESSION_TEST_MATRIX.md",
-      "bytes": 3485,
-      "sha256": "ad35b90d9968d29df2472a42b2a39147b02a7a18d520b05edf453717902dce3d"
+      "bytes": 4138,
+      "sha256": "0402c25a43680f7e4db2aeb29993d3cf9e2f66cc76b9cd3bd8bf917e373a7a15"
     },
     {
       "path": "docs/engineering/V3_DEPLOYMENT.md",
@@ -3281,19 +3281,24 @@
       "sha256": "624268af6504c51dea5321c6981a29c058308d4768ea4767c0f61b19cc2c6cf2"
     },
     {
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.docx",
+      "bytes": 5312242,
+      "sha256": "93ec8da79f500ec5810f4143270e1c9ab748507e0683895ef7771a9c09d534a2"
+    },
+    {
       "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx",
-      "bytes": 1106950,
-      "sha256": "005e2d5e369fba6ee7bc62856da9729b5e6517e4b2f5e39252cf3fc062665cfe"
+      "bytes": 5781058,
+      "sha256": "87a631b1c043690d31da00a6e6e972163b348d95901b82da1c653e2b9a5e93b6"
     },
     {
       "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md",
-      "bytes": 24583,
-      "sha256": "560b9f9fa2795f3965b42b0c2d86c7c477150fb4698a1c0c5237f8294aef53b8"
+      "bytes": 28813,
+      "sha256": "8c7fc1e7aff99024d93858409dbfb3aa803f282700f1518c3dfdc1930ce19178"
     },
     {
       "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf",
-      "bytes": 1137280,
-      "sha256": "f6fea33a00ed56e3338b0ad423fa965b9977bb091fa1c7668622bf4a87f4f3b0"
+      "bytes": 1038886,
+      "sha256": "ef8ac2dbb8b4dd37fd2e92999445abf8e5896341b20e5b23a9c050d6ead81596"
     },
     {
       "path": "paper/references/1509.06461.bib",
@@ -3334,6 +3339,16 @@
       "path": "paper/references/verified_references.md",
       "bytes": 7220,
       "sha256": "2d6a260cc5b751e1b2ec4a150b91703800befbb5eee4ecc5889419d59f395bbd"
+    },
+    {
+      "path": "paper/tools/build_v7_course_format.py",
+      "bytes": 17401,
+      "sha256": "968ca63395079d71248fe21d9357e3017745971d8fc75fb9be11acf67e2cd53d"
+    },
+    {
+      "path": "paper/tools/check_v7_course_format.py",
+      "bytes": 10789,
+      "sha256": "b4fe2f395ca8456dfc679423ce844f54a32b58bbb3546d9df29674ee48118efa"
     },
     {
       "path": "reports/application_demo_check.md",
