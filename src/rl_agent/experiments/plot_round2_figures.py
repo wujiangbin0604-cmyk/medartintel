@@ -155,9 +155,9 @@ def robustness_facets(ax, d):
             if row==len(perturbations)-1: panel.set_xlabel('Perturbation strength')
             panel.grid(alpha=.18)
     handles,labels=axes[0,0].get_legend_handles_labels()
-    fig.legend(handles,labels,loc='upper center',ncol=min(len(methods),7),frameon=False,bbox_to_anchor=(.5,.995),fontsize=8)
+    fig.legend(handles,labels,loc='upper center',ncol=min(len(methods),7),frameon=False,bbox_to_anchor=(.5,.965),fontsize=8)
     fig.set_size_inches(max(10,5*len(protocols)),max(11,1.7*len(perturbations)))
-    fig.tight_layout(rect=(0,0,1,.94))
+    fig.tight_layout(rect=(0,0,1,.925))
 
 
 def cost_shift_facets(ax, d):

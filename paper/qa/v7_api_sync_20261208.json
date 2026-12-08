@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-08",
+  "base_commit": "7e65d8ff393fe039af0da844244c5361cb026f80",
+  "pages": 15,
+  "tables": 10,
+  "figures": 5,
+  "original_recomputed": {
+    "tasks": 40,
+    "workflow": 31,
+    "requirements": 22
+  },
+  "api_task_rows_verified": [
+    {
+      "group": "full_v3",
+      "model_mode": "DS deepseek-v4-pro / Hybrid",
+      "tasks": 8,
+      "workflow_completed": 8,
+      "task_requirement_met": 8,
+      "mean_latency_seconds": 12.89
+    },
+    {
+      "group": "full_v3",
+      "model_mode": "DS deepseek-v4-pro / LLM",
+      "tasks": 8,
+      "workflow_completed": 7,
+      "task_requirement_met": 7,
+      "mean_latency_seconds": 21.83
+    },
+    {
+      "group": "full_v3",
+      "model_mode": "GPT gpt-6.1-sol / Hybrid",
+      "tasks": 8,
+      "workflow_completed": 8,
+      "task_requirement_met": 8,
+      "mean_latency_seconds": 14.68
+    },
+    {
+      "group": "full_v3",
+      "model_mode": "GPT gpt-6.1-sol / LLM",
+      "tasks": 8,
+      "workflow_completed": 8,
+      "task_requirement_met": 8,
+      "mean_latency_seconds": 43.02
+    },
+    {
+      "group": "full_v3",
+      "model_mode": "GPT gpt-6.2-sol / Hybrid",
+      "tasks": 8,
+      "workflow_completed": 8,
+      "task_requirement_met": 8,
+      "mean_latency_seconds": 13.68
+    },
+    {
+      "group": "full_v3",
+      "model_mode": "GPT gpt-6.2-sol / LLM",
+      "tasks": 8,
+      "workflow_completed": 8,
+      "task_requirement_met": 8,
+      "mean_latency_seconds": 46.58
+    },
+    {
+      "group": "targeted_v3_1",
+      "model_mode": "DS deepseek-v4-pro / LLM",
+      "tasks": 3,
+      "workflow_completed": 3,
+      "task_requirement_met": 3,
+      "mean_latency_seconds": 16.15
+    },
+    {
+      "group": "targeted_v3_1",
+      "model_mode": "GPT gpt-6.1-sol / LLM",
+      "tasks": 3,
+      "workflow_completed": 3,
+      "task_requirement_met": 3,
+      "mean_latency_seconds": 38.46
+    },
+    {
+      "group": "targeted_v3_1",
+      "model_mode": "GPT gpt-6.2-sol / LLM",
+      "tasks": 3,
+      "workflow_completed": 3,
+      "task_requirement_met": 3,
+      "mean_latency_seconds": 40.28
+    }
+  ],
+  "protected_sha256": {
+    "results/rl_agent/llm/evaluation.json": "ecf37f21f2d9fa84aa3ca06cd5778887acd2d7111d480e80c6a40c3b9b388400",
+    "results/rl_agent/formal_summary/patient_results.csv": "d899d6a12fbb50b2950b07fa5b50b0b02e91c091087aa88c2d653db47ebeea7a",
+    "results/rl_agent/formal_summary/method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed",
+    "results/rl_agent/formal_summary/patient_statistics.json": "1e8699979e50ebd435316cea70a4c31198a36d7bf86bfa184b0f7b194c6d2272",
+    "results/rl_agent/formal_summary/variability.json": "75f3050a305ac940eeafd0f5416ef286a9a2d81f841365dd9e7525251195e15e"
+  },
+  "public_names_verified": true,
+  "md_docx_pdf_key_claims_verified": true,
+  "figure45_source_data_unchanged": true,
+  "renderer": "Native Microsoft Word export, rasterized with bundled Poppler at 144 dpi; bundled LibreOffice unavailable.",
+  "new_api_requests": 0,
+  "visual_review": {
+    "inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "dpi": 144,
+    "result": "Passed: no clipping, missing glyphs or overlap; orphan table header repaired; figure45 title and legend separated.",
+    "figure45_title_legend_bbox_overlap": false
+  },
+  "artifacts": {
+    "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md": {
+      "bytes": 24583,
+      "sha256": "560b9f9fa2795f3965b42b0c2d86c7c477150fb4698a1c0c5237f8294aef53b8"
+    },
+    "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx": {
+      "bytes": 1106950,
+      "sha256": "005e2d5e369fba6ee7bc62856da9729b5e6517e4b2f5e39252cf3fc062665cfe"
+    },
+    "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf": {
+      "bytes": 1137280,
+      "sha256": "f6fea33a00ed56e3338b0ad423fa965b9977bb091fa1c7668622bf4a87f4f3b0"
+    }
+  },
+  "checks_scope": "Paper fact transcription, immutable-input checks, final Word/PDF rendering and publication assets. Prior 80 Python / 4 browser checks are inherited evidence, not rerun for this paper-only update.",
+  "local_diagnostic_recovery": "Initial rasterization completed, but console JSON output used GBK and raised UnicodeEncodeError; rerun with PYTHONIOENCODING=utf-8 completed. No artifact or research result was changed by the logging failure. Staging caught Windows newline conversion; original source newline conventions were restored and deployment hashes refreshed before publication.",
+  "publication_snapshot_verification": {
+    "command": "python -B deploy/ubuntu22/verify_bundle.py --files-only",
+    "scope": "Independent checkout populated from Git index; local secrets and unrelated working changes excluded.",
+    "exit_code": 0,
+    "verified_files": 2872,
+    "source_records": 48,
+    "research_checkpoints": 60,
+    "frontend_built": true
+  }
+}

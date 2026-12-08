@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 32283,
-      "sha256": "9d26a02793b1d2133aa815c283988f3c9d200ed8ed869ab80d5c5e16dfa51f59"
+      "bytes": 32421,
+      "sha256": "72c7ac101f5309d313fbf0c18715771795c5e28e9f65ac57984f067df941dc97"
     },
     {
       "path": "SERVER_UPDATE.md",
@@ -1172,8 +1172,8 @@
     },
     {
       "path": "deploy/render_round2_paper.py",
-      "bytes": 6342,
-      "sha256": "65f568a5f17498276b15c493d39dc00fc02ff5e857f127659693196edcfafa6b"
+      "bytes": 6718,
+      "sha256": "4183f95babfd2256dc072f90af181f4beca4d629a3f750995e3726137224c0b5"
     },
     {
       "path": "deploy/round2_html_to_pdf.cjs",
@@ -3227,13 +3227,13 @@
     },
     {
       "path": "figures/rl_agent/v2/V2_Fig45.png",
-      "bytes": 394711,
-      "sha256": "a60c29c4bc1f743eb697d302691b4bdb9fcebbe519538539a3360bebb8a3eabe"
+      "bytes": 393795,
+      "sha256": "b011fcdc57fb8d47c918fa2e3927cc97cbf7c465fbb0fb40fbb62e5febd28031"
     },
     {
       "path": "figures/rl_agent/v2/V2_Fig45.svg",
-      "bytes": 153995,
-      "sha256": "ec5a3d7477433881b7372f9585d118e38260ada8436f3b854a5b60bcb52a85e8"
+      "bytes": 153233,
+      "sha256": "77518e16a48705e18deed10eb484538a66d7b12fe6ffc06ff262a8e6cc3fb0eb"
     },
     {
       "path": "figures/rl_agent/v2/V2_Fig46.csv",
@@ -3282,18 +3282,18 @@
     },
     {
       "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx",
-      "bytes": 1105049,
-      "sha256": "88632e59f02f0cccfa1e88d4147858c26a8e313bc75e37ba32096eaf4025351c"
+      "bytes": 1106950,
+      "sha256": "005e2d5e369fba6ee7bc62856da9729b5e6517e4b2f5e39252cf3fc062665cfe"
     },
     {
       "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md",
-      "bytes": 17786,
-      "sha256": "624268af6504c51dea5321c6981a29c058308d4768ea4767c0f61b19cc2c6cf2"
+      "bytes": 24583,
+      "sha256": "560b9f9fa2795f3965b42b0c2d86c7c477150fb4698a1c0c5237f8294aef53b8"
     },
     {
       "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf",
-      "bytes": 1903761,
-      "sha256": "126f1ed2dffb2c42dd9afc5399471cc176228106f4534c96bf339a785bf9eb8d"
+      "bytes": 1137280,
+      "sha256": "f6fea33a00ed56e3338b0ad423fa965b9977bb091fa1c7668622bf4a87f4f3b0"
     },
     {
       "path": "paper/references/1509.06461.bib",
@@ -12962,8 +12962,8 @@
     },
     {
       "path": "src/rl_agent/experiments/plot_round2_figures.py",
-      "bytes": 31508,
-      "sha256": "ff649c71a5e3c0a03e8223a7828dc78eda02adab13952553cad67569254303b3"
+      "bytes": 31509,
+      "sha256": "1598f419181d2dac4a3257276b48a7fa71a8b42eccb114720ef6903f5b105883"
     },
     {
       "path": "src/rl_agent/experiments/profile_tools.py",

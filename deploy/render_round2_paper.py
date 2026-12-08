@@ -1,4 +1,5 @@
 from pathlib import Path
+import argparse
 import re
 from docx import Document
 from docx.shared import Inches, Pt, RGBColor
@@ -6,6 +7,10 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.table import WD_TABLE_ALIGNMENT, WD_CELL_VERTICAL_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
+
+parser=argparse.ArgumentParser(description="Build the V7 paper from its Markdown source.")
+parser.add_argument("--docx-only", action="store_true", help="Build Word without the optional Markdown/HTML dependency.")
+args=parser.parse_args()
 
 root=Path(__file__).resolve().parents[1]
 md_path=root/"paper"/"final"/"MedArtIntel_V7_RL_ECG_Agent_Research.md"
@@ -57,6 +62,7 @@ def add_table(rows):
     for i,value in enumerate(rows[0]):
         c=t.rows[0].cells[i];c.text=value.strip();shade(c,"DCE8F7")
         for p in c.paragraphs:
+            p.paragraph_format.keep_with_next=True
             for r in p.runs:r.bold=True;r.font.size=Pt(8)
     for row in rows[1:]:
         cells=t.add_row().cells
@@ -114,6 +120,10 @@ doc.core_properties.title="基于深度强化学习的心电分析智能体自�
 doc.core_properties.subject="MedArtIntel V7 Round2 research"
 doc.core_properties.author="MedArtIntel V7 Research"
 doc.save(docx_path)
+
+if args.docx_only:
+    print(str(docx_path))
+    raise SystemExit(0)
 
 import markdown
 body=markdown.markdown(text,extensions=["tables","fenced_code","toc","sane_lists"])

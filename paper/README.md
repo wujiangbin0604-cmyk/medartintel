@@ -1,6 +1,8 @@
 # ECG-AI课程论文
 
-当前完整研究版：[V6 DOCX](final/ECG_AI_课程论文_完整研究版V6.docx)、[同版PDF](final/ECG_AI_课程论文_完整研究版V6.pdf)及[Markdown源稿](draft/ECG_AI_课程论文_完整研究版V6.md)。V6在V5底稿上纳入60组节律融合训练与独立校准拒识研究，共50页、26幅图、25张表；质量检查、数值核验及部署说明见[V6交付索引](../PAPER_V6.md)。
+当前 V7 研究论文：[Word](final/MedArtIntel_V7_RL_ECG_Agent_Research.docx)、[PDF](final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf)、[Markdown](final/MedArtIntel_V7_RL_ECG_Agent_Research.md)。2026 年 12 月 8 日同步 GPT / DS 完整 ECG 基准、失败根因、V3.1 定向复测与共享预算记录；保留初版 40 项及 RL 主科研结果，分别报告工作流完成、任务要求与分类结果。[GPT / DS 联调报告](../docs/engineering/GPT_DS_API_BENCHMARK.md)提供对应工程证据。Round2 历史草稿保存在 draft/MedArtIntel_V7_RL_ECG_Agent_Round2.md。
+
+历史完整研究版：[V6 DOCX](final/ECG_AI_课程论文_完整研究版V6.docx)、[同版PDF](final/ECG_AI_课程论文_完整研究版V6.pdf)及[Markdown源稿](draft/ECG_AI_课程论文_完整研究版V6.md)。V6在V5底稿上纳入60组节律融合训练与独立校准拒识研究，共50页、26幅图、25张表；质量检查、数值核验及部署说明见[V6交付索引](../PAPER_V6.md)。
 
 上轮自然表达版：[V5 DOCX](final/ECG_AI_课程论文_自然表达版V5.docx)、[同版PDF](final/ECG_AI_课程论文_自然表达版V5.pdf)及[Markdown源稿](draft/ECG_AI_课程论文_自然表达版V5.md)。2026年11月19日使用humanizer-zh润色29段中文摘要和正文，调整重复、歧义与冗长句式，沿用既有数字、引文、标题、表格、图像、公式、英文摘要和结论。V4及更早版本保留。V5共39页，42条正文目录页码已核对，逐段对照和质量记录见 `qa/v5/`，改稿说明见[本轮说明](review/v5_language_review.md)。60组研究扩展实验纳入后续V6完整研究版。
 
