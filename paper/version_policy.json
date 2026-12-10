@@ -1,0 +1,56 @@
+{
+  "active_version": "V6",
+  "retain_v7": false,
+  "preserve_originals": true,
+  "pages": 50,
+  "figures": 26,
+  "tables": 25,
+  "files": [
+    {
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.docx",
+      "sha256": "267236cc0974f119660858ea4287771f19c2ac5a335e29c1bb774e6a357314ef",
+      "bytes": 5305357
+    },
+    {
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.pdf",
+      "sha256": "14faf712541324ef016e5ed00530ab8f6ae8d2e3cffebb4a8c00cd8536045539",
+      "bytes": 3234947
+    },
+    {
+      "path": "paper/draft/ECG_AI_课程论文_完整研究版V6.md",
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611",
+      "bytes": 86805
+    }
+  ],
+  "sync_directory": "D:/ECG-Experience-Runs/delivery_20261210",
+  "research_results": "Separate research reports; V6 body unchanged; original pre-header-fix files preserved in original_backup.",
+  "original_backup": {
+    "directory": "paper\\reference\\v6_before_header_fix_20261210",
+    "files": [
+      {
+        "path": "paper/final/ECG_AI_课程论文_完整研究版V6.docx",
+        "sha256": "93ec8da79f500ec5810f4143270e1c9ab748507e0683895ef7771a9c09d534a2",
+        "bytes": 5312242
+      },
+      {
+        "path": "paper/final/ECG_AI_课程论文_完整研究版V6.pdf",
+        "sha256": "68d5d87cd662ad9fde8b15dfcb5e165daaf10774f14a4ec29984e27da2aac050",
+        "bytes": 3235057
+      },
+      {
+        "path": "paper/draft/ECG_AI_课程论文_完整研究版V6.md",
+        "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611",
+        "bytes": 86805
+      }
+    ]
+  },
+  "header_revision": {
+    "date": "2026-12-10",
+    "change": "统一为福州大学医学人工智能课程论文",
+    "body_text_equations_media_unchanged": true,
+    "only_changed_docx_zip_parts": [
+      "word/header4.xml",
+      "word/header3.xml"
+    ]
+  }
+}

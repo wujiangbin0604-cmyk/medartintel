@@ -1,0 +1,24 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+___________ test_launcher_rejects_v6_environment_missing_gymnasium ____________
+
+    def test_launcher_rejects_v6_environment_missing_gymnasium():
+        with patch('deploy.local.importlib.metadata.version',side_effect=versions(None)):
+>           assert dependencies_ready() is False
+E           assert True is False
+E            +  where True = dependencies_ready()
+
+tests\test_local_runtime_dependencies.py:18: AssertionError
+____________ test_launcher_rejects_incompatible_gymnasium_version _____________
+
+    def test_launcher_rejects_incompatible_gymnasium_version():
+        with patch('deploy.local.importlib.metadata.version',side_effect=versions('1.3.0')):
+>           assert dependencies_ready() is False
+E           assert True is False
+E            +  where True = dependencies_ready()
+
+tests\test_local_runtime_dependencies.py:23: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_local_runtime_dependencies.py::test_launcher_rejects_v6_environment_missing_gymnasium
+FAILED tests/test_local_runtime_dependencies.py::test_launcher_rejects_incompatible_gymnasium_version
+2 failed, 1 passed in 0.11s

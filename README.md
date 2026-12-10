@@ -1,6 +1,6 @@
 # ECG-AI · MIT-BIH 心电教学与人工智能实验平台
 
-## V7 RL-ECG Agent · 2026-12-08
+## RL-ECG Agent · 2026-12-08
 
 提供 `/agent` 智能心电工作台、`/rl-lab` 强化学习实验室、`/agent-lab` Agent 科研实验室，支持真实 ECG 工具调用、预算与动作掩码、SSE 轨迹回放、同拍策略对比和结构化证据报告。
 
@@ -41,17 +41,14 @@ DS 的一次失败为重复选择已完成的 RR 工具；已通过当前合法�
 
 研究材料：[科研总报告](docs/rl_agent/FINAL_RESEARCH_REPORT.md) · [阶段验收](docs/rl_agent/FINAL_ACCEPTANCE_V2.md) · [图表目录](docs/rl_agent/FIGURE_CATALOG.md) · [复现指南](docs/rl_agent/EXPERIMENT_REPRODUCTION_GUIDE.md)。
 
-论文已同步 GPT / DS 完整基准、失败根因及 V3.1 独立复测，分别保留初版、完整重跑与定向复测的分母。
+当前提交论文为 [V6 Word](paper/final/ECG_AI_课程论文_完整研究版V6.docx)、[同版PDF](paper/final/ECG_AI_课程论文_完整研究版V6.pdf)及[完整源稿](paper/draft/ECG_AI_课程论文_完整研究版V6.md)。2026年12月10日仅统一课程论文页眉，正文、公式和图表不变；修正前原件完整保留。[50页检查与交付索引](PAPER_V6.md)。后续RL/Agent实验的源码、报告、原始失败和各轮评价分母继续独立保留。
 
-论文沿用 V6 课程论文的原学校封面、可更新目录、宋体正文及原图表、页码格式；[版式验收](paper/qa/v7_v6_format_20261208.json)已通过。
-
-正式论文：[Markdown](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md) · [Word](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx) · [PDF](paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf)。
 
 安装 `python -m pip install -r requirements-rl.txt`，运行 `python -m uvicorn web.backend.production:app --host 127.0.0.1 --port 8000` 后访问 `/agent`。前端生产构建、主要策略及运行资产随仓库更新；大型训练恢复状态和原始逐请求审计保存在独立交付包中。
 
 包含 ECG 波形浏览、六个已训练模型的心拍分类、科研结果与图集、Heartbeat Hunter 心电互动游戏，以及完整的实验源码和课程论文资料。前端为 React/Umi，后端为 FastAPI/PyTorch。
 
-## 当前交付 V6与Linux部署修复 · 2026年11月21日
+## V6论文与Linux部署修复 · 2026年11月21日
 
 当前完整论文为 [V6 Word](paper/final/ECG_AI_课程论文_完整研究版V6.docx)及[同版PDF](paper/final/ECG_AI_课程论文_完整研究版V6.pdf)，共50页、26幅图、25张表，整合60次节律融合训练及独立校准拒识分析。V5与历史实验保留，正文、数据核验和评分说明见 [V6交付索引](PAPER_V6.md)。
 

@@ -1,0 +1,6 @@
+{
+  "relative_path": "data\\development.npz",
+  "sha256": "84C34C5E843F9D120EB54A4C9632C7DA9F84B1AF016104FBFC73920BEB5367E8",
+  "bytes": 104581198,
+  "purpose": "Supplement original development-pool artifacts for research audit only; no original test data"
+}

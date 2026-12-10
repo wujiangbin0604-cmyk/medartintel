@@ -46,3 +46,13 @@
 ## 2026-12-08 DOC-010 / DOC-011 / DOC-012
 
 按用户明确选择恢复 V6 课程论文原封面、目录、字体、表格与页码格式。新增 build_v7_course_format.py 和 check_v7_course_format.py，保留 56 个模板包部件，并将普通正文引用格式与图片内容匹配作为永久门控。实际完成 26 页逐页检查、32 项目录核对、14 张表的原值检查、5 幅图的源文件比对和两项故障注入拒绝检查。旧 15 页版式记录保留为历史；本次无新增 API 请求。完整记录：paper/review/v7_v6_format_20261208.md。
+
+
+## 2026-12-10 ENV-013: legacy V6 runtime incorrectly accepted for current RL application
+
+Root cause: deploy/local.py checked saved-model versions but omitted the mandatory gymnasium==1.4.0 dependency. A V6 environment returned ready=True while importing the latest application failed with ModuleNotFoundError: gymnasium. The declared runtime requirements already contain the package. Added its exact version to the startup dependency gate. Regression: tests/test_local_runtime_dependencies.py covers missing, incompatible and pinned versions. Before: 2 failed, 1 passed. After and complete regression commands/results are recorded in the separate 2026-12-10 verification report. No model, data split, research outcome or validation threshold changed; no live API requests used.
+
+
+## 2026-12-10 final verification evidence
+
+Full Python regression: 206 passed + 11 subtests, 0 failures/errors/skips (44.49s); TypeScript passed; production browser 4 passed; final launcher verified 2894 files, 6 production models and 60 research checkpoints. Commands, fixture hashes, the initial four missing-development-pool failures and scope limitations are documented in [2026-12-10 verification](../../GITHUB_READINESS_CHECK_20261210.md). This is a local candidate from f7e38a9, not a pushed main update. V7 paper artifacts were removed by user request; older DOC-010/011/012 records above are historical and their retired paper-format tools are not current gates. Current V6 gates: paper/qa/v6_header_fix_20261210/check.json. No live LLM API requests.

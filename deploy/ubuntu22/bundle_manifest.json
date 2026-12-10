@@ -31,9 +31,19 @@
       "sha256": "7548b1fbf8ba421fe815215733cd4250300d886489c27cb8386d2e019d3b4368"
     },
     {
+      "path": "GITHUB_READINESS_CHECK_20261210.md",
+      "bytes": 5877,
+      "sha256": "cd605e16ded16583b43ac90c521c604e90918fac0dc14b8024281e2ef7a1e218"
+    },
+    {
+      "path": "PAPER_V6.md",
+      "bytes": 2835,
+      "sha256": "328507244c5a7563117ecd3db10b499c0fb97b8f40db0eb53245126e986ee71b"
+    },
+    {
       "path": "README.md",
-      "bytes": 32595,
-      "sha256": "3cadfc3901544f7f46669053fd6fff038e4ec84ccec3bfbfe95b735ac7a7b6d8"
+      "bytes": 32544,
+      "sha256": "26016409c4cca43262e7c4475ca32938aa196e3b93b717a32d5a6983db9aac54"
     },
     {
       "path": "SERVER_UPDATE.md",
@@ -1162,8 +1172,8 @@
     },
     {
       "path": "deploy/local.py",
-      "bytes": 3282,
-      "sha256": "d49f8b1ec235f42777fab8e155bf94b80098c48b17fc7d757311025c6f9cc99e"
+      "bytes": 3304,
+      "sha256": "8acefa60dee2354e071addae4f9d464b08ff0db2d3ff917668545501efe5f0be"
     },
     {
       "path": "deploy/prepare_github_publication.py",
@@ -1282,13 +1292,13 @@
     },
     {
       "path": "docs/engineering/ERROR_FIX_HISTORY.md",
-      "bytes": 3566,
-      "sha256": "b8cab5d9666ea9716f32814283b5b468cf0f8eb7f6b9d2bb411de75860e02db9"
+      "bytes": 5061,
+      "sha256": "4631fb8efa335c48e5a6e98f433d59347abf1386610abc57c9686f394eb5466f"
     },
     {
       "path": "docs/engineering/ERROR_KNOWLEDGE_BASE.md",
-      "bytes": 4990,
-      "sha256": "b9d2fc13b65d3867e408039ae6e5b05cb0ac224bccb0238d622bf79972b9872f"
+      "bytes": 6499,
+      "sha256": "ff8e3d99fc0192d14fd084ccde5e6e5b543bc2caffd6bde4f7dc30655cbf2686"
     },
     {
       "path": "docs/engineering/GPT_DS_API_BENCHMARK.md",
@@ -1302,8 +1312,8 @@
     },
     {
       "path": "docs/engineering/REGRESSION_TEST_MATRIX.md",
-      "bytes": 4138,
-      "sha256": "0402c25a43680f7e4db2aeb29993d3cf9e2f66cc76b9cd3bd8bf917e373a7a15"
+      "bytes": 5616,
+      "sha256": "001eeaadfb60d9fde3a5da345a0d2f16c0239c7a6325b71f4be228439ee3548e"
     },
     {
       "path": "docs/engineering/V3_DEPLOYMENT.md",
@@ -3276,29 +3286,64 @@
       "sha256": "b94a9ba84442281b9472c82d7d76ebff4f4a760db651cb76bd54cf71adcf7814"
     },
     {
-      "path": "paper/draft/MedArtIntel_V7_RL_ECG_Agent_Round2.md",
-      "bytes": 17786,
-      "sha256": "624268af6504c51dea5321c6981a29c058308d4768ea4767c0f61b19cc2c6cf2"
+      "path": "paper/README.md",
+      "bytes": 3708,
+      "sha256": "430aa5cb1c22091d92fa3b828c6f609016d82dcb88cff9fef46a1a20bb7cc4d3"
+    },
+    {
+      "path": "paper/draft/ECG_AI_课程论文_完整研究版V6.md",
+      "bytes": 86805,
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611"
     },
     {
       "path": "paper/final/ECG_AI_课程论文_完整研究版V6.docx",
+      "bytes": 5305357,
+      "sha256": "267236cc0974f119660858ea4287771f19c2ac5a335e29c1bb774e6a357314ef"
+    },
+    {
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.pdf",
+      "bytes": 3234947,
+      "sha256": "14faf712541324ef016e5ed00530ab8f6ae8d2e3cffebb4a8c00cd8536045539"
+    },
+    {
+      "path": "paper/qa/v6_header_fix_20261210/body_render_comparison.json",
+      "bytes": 9089,
+      "sha256": "d537decc00b71b49ff13d95eaa74f91a566d40fad3c83283a5c92aebf82aab76"
+    },
+    {
+      "path": "paper/qa/v6_header_fix_20261210/change.json",
+      "bytes": 1117,
+      "sha256": "15c2ee70f89bfaf3180b07de2c5075ff22bfbd394da2bc5cf61c7f43cdff4ea2"
+    },
+    {
+      "path": "paper/qa/v6_header_fix_20261210/check.json",
+      "bytes": 24558,
+      "sha256": "f577c3a7a9b44601e1df276a81c3733159afc106b3bb1f089d2479d79f744b82"
+    },
+    {
+      "path": "paper/qa/v6_header_fix_20261210/evidence_audit.json",
+      "bytes": 283,
+      "sha256": "970435e4981ba973e58345dac551024737d83568d4e0b1b3d9d0596f3d108ef1"
+    },
+    {
+      "path": "paper/qa/v6_header_fix_20261210/visual_review.json",
+      "bytes": 1016,
+      "sha256": "0831c90586d54107e08c40bf59abe732a0e9538a033aae06819ea00ef524a504"
+    },
+    {
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.docx",
       "bytes": 5312242,
       "sha256": "93ec8da79f500ec5810f4143270e1c9ab748507e0683895ef7771a9c09d534a2"
     },
     {
-      "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.docx",
-      "bytes": 5781058,
-      "sha256": "87a631b1c043690d31da00a6e6e972163b348d95901b82da1c653e2b9a5e93b6"
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "bytes": 86805,
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611"
     },
     {
-      "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.md",
-      "bytes": 28813,
-      "sha256": "8c7fc1e7aff99024d93858409dbfb3aa803f282700f1518c3dfdc1930ce19178"
-    },
-    {
-      "path": "paper/final/MedArtIntel_V7_RL_ECG_Agent_Research.pdf",
-      "bytes": 1038886,
-      "sha256": "ef8ac2dbb8b4dd37fd2e92999445abf8e5896341b20e5b23a9c050d6ead81596"
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.pdf",
+      "bytes": 3235057,
+      "sha256": "68d5d87cd662ad9fde8b15dfcb5e165daaf10774f14a4ec29984e27da2aac050"
     },
     {
       "path": "paper/references/1509.06461.bib",
@@ -3326,11 +3371,6 @@
       "sha256": "dd9c71347e3adcd75701b5340b2d471fe8e3da57079960700ff90fea7961f1bd"
     },
     {
-      "path": "paper/references/V7_SOURCE_INDEX.json",
-      "bytes": 2287,
-      "sha256": "f5cd09be0765f880f3a2816dbf08326db433af84f9307d7ac47201373627cd39"
-    },
-    {
       "path": "paper/references/references_to_verify.md",
       "bytes": 1775,
       "sha256": "e84c977bbd1508963ee95d86d41a2f47c03024e2658e6d2b44460c6ab59de93f"
@@ -3341,14 +3381,19 @@
       "sha256": "2d6a260cc5b751e1b2ec4a150b91703800befbb5eee4ecc5889419d59f395bbd"
     },
     {
-      "path": "paper/tools/build_v7_course_format.py",
-      "bytes": 17401,
-      "sha256": "968ca63395079d71248fe21d9357e3017745971d8fc75fb9be11acf67e2cd53d"
+      "path": "paper/tools/check_v6_submission.py",
+      "bytes": 10778,
+      "sha256": "d1cb52b5a33b7a7636319562fd13c26b9dad28f04ced835c402a2c02b643dd2f"
     },
     {
-      "path": "paper/tools/check_v7_course_format.py",
-      "bytes": 10789,
-      "sha256": "b4fe2f395ca8456dfc679423ce844f54a32b58bbb3546d9df29674ee48118efa"
+      "path": "paper/tools/fix_v6_course_header.py",
+      "bytes": 2433,
+      "sha256": "cef0deeed45a338d4d333825f1ccdd3ca1c7cef208db0f50607b6aaeeb9ce056"
+    },
+    {
+      "path": "paper/version_policy.json",
+      "bytes": 1951,
+      "sha256": "f2ac5d2e87534ec27d70eb2d735fc41e706ca48610a9be6819933a9fcad11443"
     },
     {
       "path": "reports/application_demo_check.md",
@@ -3619,6 +3664,51 @@
       "path": "reports/repository_sync.md",
       "bytes": 4140,
       "sha256": "3b9884cbaa1bbacc352eea36f3079113cd9d4e2095a07b644c395d2bf5afb7a6"
+    },
+    {
+      "path": "reports/runtime_check_20261210/github-main-browser.json",
+      "bytes": 8188,
+      "sha256": "01331b1fa6889ce7f566b38dec8fad810515e12a43bd1e55eb48a809952c3e81"
+    },
+    {
+      "path": "reports/runtime_check_20261210/github-main-browser.log",
+      "bytes": 738,
+      "sha256": "d1cb2eed618f1dcd0e53f5be54c7145d45c081a4525d1ac24485aa08cc72f902"
+    },
+    {
+      "path": "reports/runtime_check_20261210/github-main-final-launcher.log",
+      "bytes": 319,
+      "sha256": "e50cc0ede854645ff1417a8e51f857395a12a37f585edd41e64c0b56a0b9ee2c"
+    },
+    {
+      "path": "reports/runtime_check_20261210/github-main-python.log",
+      "bytes": 2861,
+      "sha256": "07e7d9df094968e704e20daef3a72db491129b55f2465cb9df8efb6d3ae835e0"
+    },
+    {
+      "path": "reports/runtime_check_20261210/github-main-python.xml",
+      "bytes": 26840,
+      "sha256": "0b1b6c35181cd04fd8eca30ff664410a791d08e5bf30d7a0970eb5b6e4428ba6"
+    },
+    {
+      "path": "reports/runtime_check_20261210/github-main-typecheck.log",
+      "bytes": 66,
+      "sha256": "b9269e893ade29da34d09260bb7e9ee94034f65de0f03adee82eefea99adf974"
+    },
+    {
+      "path": "reports/runtime_check_20261210/launcher-after.log",
+      "bytes": 100,
+      "sha256": "5b581b8146eb94de21ac38ae754c4decbb7c1318ce5c8295dbbc36c62bd0ed63"
+    },
+    {
+      "path": "reports/runtime_check_20261210/launcher-before.log",
+      "bytes": 1359,
+      "sha256": "f7da7052952fa612ac1a1a09bf57847666c2ebc4a0d1e3fabf781921a84854df"
+    },
+    {
+      "path": "reports/runtime_check_20261210/research-fixtures.json",
+      "bytes": 265,
+      "sha256": "a7375c6f9341e14f232750d81960aa6d0acd6fc0f3295289d24bd84f01a3a405"
     },
     {
       "path": "reports/visual_notes.md",
@@ -13254,6 +13344,11 @@
       "path": "tests/test_linux_path_fix.py",
       "bytes": 3631,
       "sha256": "6008c5c2e5a472f3c4b46a2f36b9543491b8ac57b9f472fd9b860d330461d662"
+    },
+    {
+      "path": "tests/test_local_runtime_dependencies.py",
+      "bytes": 1057,
+      "sha256": "166bb000fe418be80359892dbb80e88bd684cb474e1fad22e401a360336724a8"
     },
     {
       "path": "tests/test_preprocessing.py",

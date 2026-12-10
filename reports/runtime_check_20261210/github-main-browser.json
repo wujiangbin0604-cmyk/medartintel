@@ -1,0 +1,277 @@
+{
+  "config": {
+    "argv": [
+      "E:\\node.exe",
+      "E:\\医学人工智能\\web\\frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "-c",
+      "playwright.github-check.config.ts"
+    ],
+    "configFile": "E:\\医学人工智能\\web\\frontend\\playwright.github-check.config.ts",
+    "rootDir": "E:/医学人工智能/web/frontend/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/ECG-Experience-Runs/verification_github_20261210/browser-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/医学人工智能/web/frontend/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "github-readiness.spec.ts"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\ECG-Experience-Runs\\verification_github_20261210\\browser-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "E:\\医学人工智能\\web\\frontend\\tests",
+        "snapshotDir": "E:\\医学人工智能\\web\\frontend\\tests",
+        "testIgnore": [],
+        "testMatch": "github-readiness.spec.ts",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8157",
+          "channel": "chrome",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../../reports/runtime_check_20261210/github-main-browser.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": {
+      "command": "E:\\医学人工智能\\.venv\\Scripts\\python.exe -B -X utf8 -m uvicorn web.backend.production:app --host 127.0.0.1 --port 8157 --log-level warning",
+      "cwd": "D:/ECG-Experience-Runs/github_main_f7e38a9_20261210",
+      "url": "http://127.0.0.1:8157/api/health",
+      "timeout": 180000,
+      "reuseExistingServer": false,
+      "env": {
+        "PYTHONPATH": "D:/ECG-Experience-Runs/deps-github-check",
+        "ECG_LOG_LEVEL": "WARNING",
+        "ECG_LLM_MAX_REQUESTS": "0",
+        "ECG_LLM_API_KEY": "",
+        "OPENAI_API_KEY": "",
+        "ECG_HUNTER_DATABASE": "D:/ECG-Experience-Runs/verification_github_20261210/hunter.sqlite3",
+        "OMP_NUM_THREADS": "2",
+        "MKL_NUM_THREADS": "2"
+      }
+    }
+  },
+  "suites": [
+    {
+      "title": "github-readiness.spec.ts",
+      "file": "github-readiness.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "GitHub snapshot exposes six healthy real models and saved RL policies",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 636,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T12:08:34.363Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "587cf95178f8414606eb-c0b335a66a2918f85d6f",
+          "file": "github-readiness.spec.ts",
+          "line": 11,
+          "column": 5
+        },
+        {
+          "title": "GitHub Agent executes tools, validates evidence and replays actual Q values",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8493,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T12:08:35.566Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "587cf95178f8414606eb-3b08735fe6958e17d535",
+          "file": "github-readiness.spec.ts",
+          "line": 19,
+          "column": 5
+        },
+        {
+          "title": "GitHub research labs display saved measurements and support narrow screens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5689,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T12:08:44.076Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "587cf95178f8414606eb-f38dd5fae4efa8a30950",
+          "file": "github-readiness.spec.ts",
+          "line": 43,
+          "column": 5
+        },
+        {
+          "title": "GitHub legacy routes retain the ECG workspace, rhythm research and game",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5301,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T12:08:49.781Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "587cf95178f8414606eb-7e681241219b0d4200a0",
+          "file": "github-readiness.spec.ts",
+          "line": 55,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T12:08:22.724Z",
+    "duration": 33005.737,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

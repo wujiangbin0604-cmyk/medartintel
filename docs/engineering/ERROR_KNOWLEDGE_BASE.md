@@ -32,3 +32,13 @@
 - DOC-011：用首个存在 rPr 的 run 作为普通文本样式，会误取后面的引用上标。改为选择首个实际文本 run；引用字符属性单独应用。817 个普通 run 与实际 PDF SimSun 12 pt 校验通过，小字号故障副本被拒绝。
 - DOC-012：Word 保存会重编号图片文件和关系，按目标文件名映射会命中 V6 旧图片。改用图片内容 SHA256 与独立新增文件名，保留所有原媒体；5 幅嵌入图与科研源 PNG 一致，旧图替换故障副本被拒绝。
 - 验收与复现：paper/review/v7_v6_format_20261208.md。API 新增请求数 0；原 V6、原科研输入与历史失败不变。
+
+
+## 2026-12-10 ENV-013: legacy V6 runtime incorrectly accepted for current RL application
+
+Root cause: deploy/local.py checked saved-model versions but omitted the mandatory gymnasium==1.4.0 dependency. A V6 environment returned ready=True while importing the latest application failed with ModuleNotFoundError: gymnasium. The declared runtime requirements already contain the package. Added its exact version to the startup dependency gate. Regression: tests/test_local_runtime_dependencies.py covers missing, incompatible and pinned versions. Before: 2 failed, 1 passed. After and complete regression commands/results are recorded in the separate 2026-12-10 verification report. No model, data split, research outcome or validation threshold changed; no live API requests used.
+
+
+## 2026-12-10 final verification evidence
+
+Full Python regression: 206 passed + 11 subtests, 0 failures/errors/skips (44.49s); TypeScript passed; production browser 4 passed; final launcher verified 2894 files, 6 production models and 60 research checkpoints. Commands, fixture hashes, the initial four missing-development-pool failures and scope limitations are documented in [2026-12-10 verification](../../GITHUB_READINESS_CHECK_20261210.md). This is a local candidate from f7e38a9, not a pushed main update. V7 paper artifacts were removed by user request; older DOC-010/011/012 records above are historical and their retired paper-format tools are not current gates. Current V6 gates: paper/qa/v6_header_fix_20261210/check.json. No live LLM API requests.

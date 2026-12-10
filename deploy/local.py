@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def dependencies_ready() -> bool:
     # Persisted sklearn models require the original package version.
-    required = {"scikit-learn": "1.9.1", "torch": "2.14.1"}
+    required = {"scikit-learn": "1.9.1", "torch": "2.14.1", "gymnasium": "1.4.0"}
     try:
         for name in ("fastapi", "uvicorn", "wfdb", "numpy", "pandas", "scipy", "matplotlib", "joblib"):
             importlib.metadata.version(name)
