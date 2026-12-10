@@ -32,8 +32,8 @@
     },
     {
       "path": "GITHUB_READINESS_CHECK_20261210.md",
-      "bytes": 5877,
-      "sha256": "cd605e16ded16583b43ac90c521c604e90918fac0dc14b8024281e2ef7a1e218"
+      "bytes": 6180,
+      "sha256": "d536b9430db73f01cf188b594fd8de1599e9ee1726510c8b5f288ee39dbe0215"
     },
     {
       "path": "PAPER_V6.md",
@@ -1292,13 +1292,13 @@
     },
     {
       "path": "docs/engineering/ERROR_FIX_HISTORY.md",
-      "bytes": 5061,
-      "sha256": "4631fb8efa335c48e5a6e98f433d59347abf1386610abc57c9686f394eb5466f"
+      "bytes": 5210,
+      "sha256": "5d982acaf5e309ec8a434c1d49288f5fca82464778bbcecc0eb7c26d2ce4e1ce"
     },
     {
       "path": "docs/engineering/ERROR_KNOWLEDGE_BASE.md",
-      "bytes": 6499,
-      "sha256": "ff8e3d99fc0192d14fd084ccde5e6e5b543bc2caffd6bde4f7dc30655cbf2686"
+      "bytes": 6648,
+      "sha256": "6c1aa754f2d5e44f7d4a627862ec10e5759318cdbd8ff3b11d62291992a99b0f"
     },
     {
       "path": "docs/engineering/GPT_DS_API_BENCHMARK.md",
@@ -1312,8 +1312,8 @@
     },
     {
       "path": "docs/engineering/REGRESSION_TEST_MATRIX.md",
-      "bytes": 5616,
-      "sha256": "001eeaadfb60d9fde3a5da345a0d2f16c0239c7a6325b71f4be228439ee3548e"
+      "bytes": 5765,
+      "sha256": "befe15d0c8325f0f32b9ab0b8a414f823de29d8ee6a337440880ec91937d37b5"
     },
     {
       "path": "docs/engineering/V3_DEPLOYMENT.md",
