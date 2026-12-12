@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkecg_ai_detection_workspace=self.webpackChunkecg_ai_detection_workspace||[]).push([[424],{66424:(function(s,n,t){t.r(n),t.d(n,{default:function(){return c}});var E=t(78974),e=t(52685),u=t(47806);function c(){var o=(0,e.useOutletContext)();return(0,u.jsx)(e.Outlet,{context:o})}})}]);

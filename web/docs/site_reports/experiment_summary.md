@@ -109,12 +109,12 @@ N/V 数据集的分区类别数：
 
 ### 数据构建与预处理图片
 
-- [label_distribution_all48_and_44.png](../../figures/07_preprocessing/label_distribution_all48_and_44.png) — MIT-BIH original labels and AAMI distribution。
-- [record_aami_counts_44.png](../../figures/07_preprocessing/record_aami_counts_44.png) — AAMI counts across the 44 included records。
-- [split_class_distribution_44.png](../../figures/07_preprocessing/split_class_distribution_44.png) — 44-record target-class distribution by split。
-- [100_raw_vs_filtered_first10s.png](../../figures/07_preprocessing/100_raw_vs_filtered_first10s.png) — Record 100 | MLII | first 10 seconds: filter comparison。
-- [200_raw_vs_filtered_first10s.png](../../figures/07_preprocessing/200_raw_vs_filtered_first10s.png) — Record 200 | MLII | first 10 seconds: filter comparison。
-- [split_class_distribution_44_nsvf.png](../../figures/07_preprocessing/split_class_distribution_44_nsvf.png) — 44-record target-class distribution by split。
+- [label_distribution_all48_and_44.png](../../../figures/07_preprocessing/label_distribution_all48_and_44.png) — MIT-BIH original labels and AAMI distribution。
+- [record_aami_counts_44.png](../../../figures/07_preprocessing/record_aami_counts_44.png) — AAMI counts across the 44 included records。
+- [split_class_distribution_44.png](../../../figures/07_preprocessing/split_class_distribution_44.png) — 44-record target-class distribution by split。
+- [100_raw_vs_filtered_first10s.png](../../../figures/07_preprocessing/100_raw_vs_filtered_first10s.png) — Record 100 | MLII | first 10 seconds: filter comparison。
+- [200_raw_vs_filtered_first10s.png](../../../figures/07_preprocessing/200_raw_vs_filtered_first10s.png) — Record 200 | MLII | first 10 seconds: filter comparison。
+- [split_class_distribution_44_nsvf.png](../../../figures/07_preprocessing/split_class_distribution_44_nsvf.png) — 44-record target-class distribution by split。
 
 
 ## N/V 二分类结果
@@ -160,23 +160,23 @@ N/V 数据集的分区类别数：
 
 ### 图像
 
-- [test_accuracy_comparison.png](../../figures/08_binary_classification/test_accuracy_comparison.png) — test accuracy comparison。
-- [test_precision_recall_f1_comparison.png](../../figures/08_binary_classification/test_precision_recall_f1_comparison.png) — test precision recall f1 comparison。
-- [test_macro_f1_comparison.png](../../figures/08_binary_classification/test_macro_f1_comparison.png) — test macro f1 comparison。
-- [test_confusion_matrix_logistic_regression.png](../../figures/08_binary_classification/test_confusion_matrix_logistic_regression.png) — test confusion matrix logistic regression。
-- [test_confusion_matrix_random_forest.png](../../figures/08_binary_classification/test_confusion_matrix_random_forest.png) — test confusion matrix random forest。
-- [test_confusion_matrix_cnn_1d.png](../../figures/08_binary_classification/test_confusion_matrix_cnn_1d.png) — test confusion matrix cnn 1d。
-- [cnn_train_validation_loss.png](../../figures/08_binary_classification/cnn_train_validation_loss.png) — cnn train validation loss。
-- [cnn_validation_macro_f1.png](../../figures/08_binary_classification/cnn_validation_macro_f1.png) — cnn validation macro f1。
-- [test_probability_distribution_logistic_regression.png](../../figures/08_binary_classification/test_probability_distribution_logistic_regression.png) — test probability distribution logistic regression。
-- [test_probability_distribution_random_forest.png](../../figures/08_binary_classification/test_probability_distribution_random_forest.png) — test probability distribution random forest。
-- [test_probability_distribution_cnn_1d.png](../../figures/08_binary_classification/test_probability_distribution_cnn_1d.png) — test probability distribution cnn 1d。
-- [test_ecg_examples_logistic_regression.png](../../figures/08_binary_classification/test_ecg_examples_logistic_regression.png) — test ecg examples logistic regression。
-- [test_ecg_examples_random_forest.png](../../figures/08_binary_classification/test_ecg_examples_random_forest.png) — test ecg examples random forest。
-- [test_ecg_examples_cnn_1d.png](../../figures/08_binary_classification/test_ecg_examples_cnn_1d.png) — test ecg examples cnn 1d。
-- [test_directional_errors_logistic_regression.png](../../figures/08_binary_classification/test_directional_errors_logistic_regression.png) — test directional errors logistic regression。
-- [test_directional_errors_random_forest.png](../../figures/08_binary_classification/test_directional_errors_random_forest.png) — test directional errors random forest。
-- [test_directional_errors_cnn_1d.png](../../figures/08_binary_classification/test_directional_errors_cnn_1d.png) — test directional errors cnn 1d。
+- [test_accuracy_comparison.png](../../../figures/08_binary_classification/test_accuracy_comparison.png) — test accuracy comparison。
+- [test_precision_recall_f1_comparison.png](../../../figures/08_binary_classification/test_precision_recall_f1_comparison.png) — test precision recall f1 comparison。
+- [test_macro_f1_comparison.png](../../../figures/08_binary_classification/test_macro_f1_comparison.png) — test macro f1 comparison。
+- [test_confusion_matrix_logistic_regression.png](../../../figures/08_binary_classification/test_confusion_matrix_logistic_regression.png) — test confusion matrix logistic regression。
+- [test_confusion_matrix_random_forest.png](../../../figures/08_binary_classification/test_confusion_matrix_random_forest.png) — test confusion matrix random forest。
+- [test_confusion_matrix_cnn_1d.png](../../../figures/08_binary_classification/test_confusion_matrix_cnn_1d.png) — test confusion matrix cnn 1d。
+- [cnn_train_validation_loss.png](../../../figures/08_binary_classification/cnn_train_validation_loss.png) — cnn train validation loss。
+- [cnn_validation_macro_f1.png](../../../figures/08_binary_classification/cnn_validation_macro_f1.png) — cnn validation macro f1。
+- [test_probability_distribution_logistic_regression.png](../../../figures/08_binary_classification/test_probability_distribution_logistic_regression.png) — test probability distribution logistic regression。
+- [test_probability_distribution_random_forest.png](../../../figures/08_binary_classification/test_probability_distribution_random_forest.png) — test probability distribution random forest。
+- [test_probability_distribution_cnn_1d.png](../../../figures/08_binary_classification/test_probability_distribution_cnn_1d.png) — test probability distribution cnn 1d。
+- [test_ecg_examples_logistic_regression.png](../../../figures/08_binary_classification/test_ecg_examples_logistic_regression.png) — test ecg examples logistic regression。
+- [test_ecg_examples_random_forest.png](../../../figures/08_binary_classification/test_ecg_examples_random_forest.png) — test ecg examples random forest。
+- [test_ecg_examples_cnn_1d.png](../../../figures/08_binary_classification/test_ecg_examples_cnn_1d.png) — test ecg examples cnn 1d。
+- [test_directional_errors_logistic_regression.png](../../../figures/08_binary_classification/test_directional_errors_logistic_regression.png) — test directional errors logistic regression。
+- [test_directional_errors_random_forest.png](../../../figures/08_binary_classification/test_directional_errors_random_forest.png) — test directional errors random forest。
+- [test_directional_errors_cnn_1d.png](../../../figures/08_binary_classification/test_directional_errors_cnn_1d.png) — test directional errors cnn 1d。
 
 重点 V 类指标：
 
@@ -233,20 +233,20 @@ N/V 数据集的分区类别数：
 
 ### 图像
 
-- [test_accuracy_comparison.png](../../figures/09_multiclass_classification/test_accuracy_comparison.png) — test accuracy comparison。
-- [test_precision_recall_f1_comparison.png](../../figures/09_multiclass_classification/test_precision_recall_f1_comparison.png) — test precision recall f1 comparison。
-- [test_macro_f1_comparison.png](../../figures/09_multiclass_classification/test_macro_f1_comparison.png) — test macro f1 comparison。
-- [test_confusion_matrix_logistic_regression.png](../../figures/09_multiclass_classification/test_confusion_matrix_logistic_regression.png) — test confusion matrix logistic regression。
-- [test_confusion_matrix_random_forest.png](../../figures/09_multiclass_classification/test_confusion_matrix_random_forest.png) — test confusion matrix random forest。
-- [test_confusion_matrix_cnn_1d.png](../../figures/09_multiclass_classification/test_confusion_matrix_cnn_1d.png) — test confusion matrix cnn 1d。
-- [cnn_train_validation_loss.png](../../figures/09_multiclass_classification/cnn_train_validation_loss.png) — cnn train validation loss。
-- [cnn_validation_macro_f1.png](../../figures/09_multiclass_classification/cnn_validation_macro_f1.png) — cnn validation macro f1。
-- [test_probability_distribution_logistic_regression.png](../../figures/09_multiclass_classification/test_probability_distribution_logistic_regression.png) — test probability distribution logistic regression。
-- [test_probability_distribution_random_forest.png](../../figures/09_multiclass_classification/test_probability_distribution_random_forest.png) — test probability distribution random forest。
-- [test_probability_distribution_cnn_1d.png](../../figures/09_multiclass_classification/test_probability_distribution_cnn_1d.png) — test probability distribution cnn 1d。
-- [test_ecg_examples_logistic_regression.png](../../figures/09_multiclass_classification/test_ecg_examples_logistic_regression.png) — test ecg examples logistic regression。
-- [test_ecg_examples_random_forest.png](../../figures/09_multiclass_classification/test_ecg_examples_random_forest.png) — test ecg examples random forest。
-- [test_ecg_examples_cnn_1d.png](../../figures/09_multiclass_classification/test_ecg_examples_cnn_1d.png) — test ecg examples cnn 1d。
+- [test_accuracy_comparison.png](../../../figures/09_multiclass_classification/test_accuracy_comparison.png) — test accuracy comparison。
+- [test_precision_recall_f1_comparison.png](../../../figures/09_multiclass_classification/test_precision_recall_f1_comparison.png) — test precision recall f1 comparison。
+- [test_macro_f1_comparison.png](../../../figures/09_multiclass_classification/test_macro_f1_comparison.png) — test macro f1 comparison。
+- [test_confusion_matrix_logistic_regression.png](../../../figures/09_multiclass_classification/test_confusion_matrix_logistic_regression.png) — test confusion matrix logistic regression。
+- [test_confusion_matrix_random_forest.png](../../../figures/09_multiclass_classification/test_confusion_matrix_random_forest.png) — test confusion matrix random forest。
+- [test_confusion_matrix_cnn_1d.png](../../../figures/09_multiclass_classification/test_confusion_matrix_cnn_1d.png) — test confusion matrix cnn 1d。
+- [cnn_train_validation_loss.png](../../../figures/09_multiclass_classification/cnn_train_validation_loss.png) — cnn train validation loss。
+- [cnn_validation_macro_f1.png](../../../figures/09_multiclass_classification/cnn_validation_macro_f1.png) — cnn validation macro f1。
+- [test_probability_distribution_logistic_regression.png](../../../figures/09_multiclass_classification/test_probability_distribution_logistic_regression.png) — test probability distribution logistic regression。
+- [test_probability_distribution_random_forest.png](../../../figures/09_multiclass_classification/test_probability_distribution_random_forest.png) — test probability distribution random forest。
+- [test_probability_distribution_cnn_1d.png](../../../figures/09_multiclass_classification/test_probability_distribution_cnn_1d.png) — test probability distribution cnn 1d。
+- [test_ecg_examples_logistic_regression.png](../../../figures/09_multiclass_classification/test_ecg_examples_logistic_regression.png) — test ecg examples logistic regression。
+- [test_ecg_examples_random_forest.png](../../../figures/09_multiclass_classification/test_ecg_examples_random_forest.png) — test ecg examples random forest。
+- [test_ecg_examples_cnn_1d.png](../../../figures/09_multiclass_classification/test_ecg_examples_cnn_1d.png) — test ecg examples cnn 1d。
 
 ### 训练集类别权重的验证集消融
 
@@ -267,7 +267,7 @@ N/V 数据集的分区类别数：
 | cnn_1d | V | 0.7689 | 0.6099 | 0.1590 | 0.4591 | 0.6497 | 1069 |
 | cnn_1d | F | 0.1111 | 0.0000 | 0.1111 | 0.0069 | 0.0000 | 18 |
 
-按训练集频数计算的正式类权重（N/S/V/F）为：`0.2749, 13.3521, 3.7888, 43.7597`。消融图：[`class_weight_validation_ablation.png`](../../figures/09_multiclass_classification/class_weight_validation_ablation.png)。
+按训练集频数计算的正式类权重（N/S/V/F）为：`0.2749, 13.3521, 3.7888, 43.7597`。消融图：[`class_weight_validation_ablation.png`](../../../figures/09_multiclass_classification/class_weight_validation_ablation.png)。
 
 ## 数据与方法说明及下一阶段建议
 

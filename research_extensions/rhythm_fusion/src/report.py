@@ -1,5 +1,6 @@
 """Build a Chinese research report with numbers read from real experiment artifacts."""
 import json
+import re
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import numpy as np
@@ -9,6 +10,22 @@ from .run import write, score
 
 def table(headers, rows):
     return "|"+"|".join(headers)+"|\n|"+"|".join(["---"]*len(headers))+"|\n"+"\n".join("|"+"|".join(map(str,r))+"|" for r in rows)+"\n"
+
+
+def research_sections(text, conclusion):
+    """Organize a generated report while retaining all quantitative sections."""
+    parts = re.split(r"(?m)^## (\d+)\. ([^\n]+)\n", text)
+    sections = {int(parts[i]): (parts[i + 1], parts[i + 2].strip())
+                for i in range(1, len(parts), 3)}
+    if set(sections) != set(range(1, 11)):
+        raise ValueError("Expected the ten source research sections")
+    def body(*keys):
+        return "\n\n".join("### " + sections[k][0] + "\n\n" + sections[k][1] for k in keys)
+    layout = [("Research Objective", body(2)), ("Data and Methods", body(1, 3)),
+              ("Experimental Configuration", body(4)), ("Results", body(5, 7)),
+              ("Discussion", body(6, 8)), ("Limitations", body(10)),
+              ("Conclusion", conclusion), ("Reproducibility", body(9))]
+    return parts[0].rstrip() + "\n\n" + "\n\n".join("## " + title + "\n\n" + content for title, content in layout) + "\n"
 
 
 def build_report():
@@ -28,8 +45,8 @@ def build_report():
     text+="本报告由已完成工件自动生成。研究范围为原训练与验证患者的回顾性开发实验；原正式测试患者不进入新增模型拟合、选型或效果确认。全部种子与折均报告，没有以最好一次结果代表总结果。\n\n"
     text+="## 1. 审查结论与既有工作\n\n"
     text+="原工程具备 MIT-BIH 加载、AAMI 映射、44 条非起搏记录、43 个患者组（201/202 合并）、31/6/6 锁定分区、253 点波形、0.5–40 Hz 四阶原型 Butterworth 双向 SOS 滤波、训练侧标量标准化与类别权重。LR 使用训练侧特征 StandardScaler，RF 使用训练侧 balanced_subsample，HeartbeatCNN 为三层 16/32/64 通道卷积。原正式二分类与四分类、患者 CV、权重消融和错误分析均已存在，网页包括工作台、实验中心、图库、互动游戏。\n\n"
-    text+="审查还发现 `src/evaluation/controlled_imbalance.py` 和 `reports/imbalance_experiments.md` 已实现 ContextHeartbeatCNN（4维过去RR＋focal loss）。因此本次并非项目首次加入节律分支，更不能主张 CNN＋RR 拼接首创。新增价值是 7 维历史特征及缺失掩码、四模型受控对照、外层评价与内部早停/校准分离、完整患者追溯和教学集成。CNN＋RR 既有原始论文与官方数据依据见 [一手来源核对](rhythm_fusion/reports/PRIMARY_SOURCES.md)。\n\n"
-    text+="原课程论文 `paper/`、原始数据、原正式模型、原实验报告均列入保护清单。开始时已有 Umi appData 和论文 QA 等未提交改动，本次不将其归入新增成果，不覆盖用户论文。\n\n"
+    text+="审查还发现 `src/evaluation/controlled_imbalance.py` 和 `reports/imbalance_experiments.md` 已实现 ContextHeartbeatCNN（4维过去RR＋focal loss）。本研究在既有节律分支上比较 7 维历史特征及缺失掩码、四模型受控对照、外层评价与内部早停/校准分离、完整患者追溯和教学集成。CNN＋RR 既有原始论文与官方数据依据见 [一手来源核对](rhythm_fusion/reports/PRIMARY_SOURCES.md)。\n\n"
+    text+="原课程论文、原始数据、模型及实验报告按保护清单保存，历史结果与当前研究分别追溯。\n\n"
     text+="## 2. 问题与可检验假设\n\nH1：相同评价条件下，节律融合改善部分异常类别；H2：收益因类别而异，S 与 F 未必一致；H3：按拍改善可能集中于少量患者，不能替代患者级稳定性。允许拒绝假设。\n\n"
     text+="原项目已有 S/F 困难与患者差异是研究动机，不是融合有效的先验结论。这里的患者是记录导出的匿名组键，除官方明确的201/202外，未使用生物识别核查潜在身份。\n\n"
     text+="## 3. 特征、模型与防泄漏\n\n定义记录内专家 QRS 事件位置为 pᵢ，rᵢ=(pᵢ−pᵢ₋₁)/360 秒。Hᵢ 包含当前 RR 之前最多5个完整RR，不含 rᵢ；mᵢ=median(Hᵢ)，dᵢ=median(|Hᵢ−mᵢ|)。\n\n"
@@ -42,7 +59,7 @@ def build_report():
     text+=f"实际完成 {config['outer_folds']} 外层折 × {len(seeds)} 种子 × 4模型 = {len(s['folds'])} 组完整训练；另有4组小规模Smoke Test，不混入结果。种子 {seeds}；外层折固定20261118，各种子复用相同折。每折内部使用6折StratifiedGroupKFold：第0折早停，第1折校准，其余患者拟合。拟合/早停/校准/评价四组患者两两互斥。分层折只近似平衡类别，不保证每折每类样本数相同。\n\n"
     text+=f"每模型最多{config['epochs']}轮、patience={config['patience']}、batch={config['batch_size']}，Adam lr={config['learning_rate']}、weight_decay={config['weight_decay']}，拟合侧逆频率类别权重，固定4类Macro-F1早停。CPU、2线程；本环境无CUDA。相比历史正式25轮训练，本轮预算更短、拟合患者更少，A0是相同预算重训的结构基线，不能直接与旧测试指标比较。\n\n"
     text+="A3在拟合、早停、校准、外层评价子集内部各自建立固定无自配对置换，同一映射用于全部训练种子；不跨子集交换，不使用标签构造置换。允许同一个子集内跨患者错配，因此该对照检验有效时序对应关系，不能精确分解全部生理机制或容量效应。A2/A3参数量一致；A2与A0容量仍不同。\n\n"
-    text+="先冻结完成单种子预算，再不改变超参数地补充另两个预定种子。组件 fingerprint、源码SHA、开发数据SHA和folds.json分别保留；汇总验证折完全相同并列出组件，未把单种子工件伪装成三种子。中断重跑验证已有checkpoint哈希后跳过完成项，未完成项从该job重新开始，不承诺逐batch恢复优化器。\n\n"
+    text+="先冻结完成单种子预算，再不改变超参数地补充另两个预定种子。组件 fingerprint、源码SHA、开发数据SHA和folds.json分别保留；汇总验证折完全相同并列出组件，每个种子关联独立工件。中断重跑验证已有checkpoint哈希后跳过完成项，未完成项从该job重新开始，恢复从未完成job开始。\n\n"
     rows=[]
     for fold in range(5):
         rr=next(r for r in s["folds"] if r["fold"]==fold and r["model"]=="A0" and r["seed"]==seeds[0])
@@ -57,7 +74,7 @@ def build_report():
     text+=table(["模型","OOF Macro-F1均值±SD","Accuracy","Balanced Accuracy","参数","单拍ms中位数"],[[m,stat(vals(m,"macro_f1")),stat(vals(m,"accuracy")),stat(vals(m,"balanced_accuracy")),modelrow(m,seeds[0])["parameters"],f"{np.median([r['latency_ms'] for r in s['models'] if r['model']==m]):.3f}"] for m in config["models"]])
     text+="\n推理为预热后30次batch=1调用的中位数（传输＋前向＋softmax，不含磁盘/滤波）；训练进程并发负载影响耗时，非硬件基准结论。每job另存P95、epoch、设备、训练时间及结构配置。\n\n"
     text+=table(["种子","A0","A1","A2","A3","A2−A0"],[[seed,*[f"{modelrow(m,seed)['pooled']['macro_f1']:.4f}" for m in config["models"]],f"{gains[i]:+.4f}"] for i,seed in enumerate(seeds)])
-    text+="\n以下P/R/F1为各seed合并OOF指标的均值；支持数与独立患者数在各seed相同，绝不乘以种子数。\n\n"
+    text+="\n以下P/R/F1为各seed合并OOF指标的均值；支持数与独立患者数在各seed相同，按原患者与心拍计数。\n\n"
     text+=table(["模型","类","Precision均值±SD","Recall均值±SD","F1均值±SD","支持拍数","独立患者"],[[m,c,*[stat([modelrow(m,sd)['pooled']['per_class'][c][key] for sd in seeds]) for key in ["precision","recall","f1"]],support[c]["support"],support[c]["subject_count"]] for m in config["models"] for c in classes])
     concentration=[]
     for i,c in enumerate(classes):
@@ -119,13 +136,14 @@ def build_report():
     if protected.exists():
         verification=json.loads(protected.read_text());text+=f"\n原始保护工件复验：{verification['checked_files']}个，变化{len(verification['changed'])}个，passed={verification['passed']}。完整SHA清单见 protection_manifest.json。\n\n"
     text+="初始沙箱TestClient挂起及第一轮浏览器定位器失败未计为通过；诊断与重跑见 validation/sandbox_diagnosis.md。命令、工作目录、退出码、原始输出及pytest.xml均保存，未执行项不写通过。\n\n"
-    text+="## 10. 创新边界、不足与后续\n\n可成立的贡献是既有轻量方法的可审计组合、严格患者隔离的实证比较和真实教学系统集成。是否有信息收益应同时对照RR-only、同容量错配模型、类别P/R、患者和种子；容量对照减少但不能彻底消除结构与优化轨迹的混杂。不能声称首次CNN＋RR、已发现临床机制、完成外部验证或可靠医疗风险筛查。\n\n"
+    text+="## 10. 创新边界、不足与后续\n\n可成立的贡献是既有轻量方法的可审计组合、严格患者隔离的实证比较和真实教学系统集成。是否有信息收益应同时对照RR-only、同容量错配模型、类别P/R、患者和种子；容量对照减少但不能彻底消除结构与优化轨迹的混杂。方法沿用形态与节律融合思路，临床机制、外部泛化及医疗风险识别仍待验证。\n\n"
     text+=f"本轮实际种子数{len(seeds)}/3。未完成：N/V新增四模型分组重复；外部数据库、前瞻性患者、连续ECG自动QRS检测、临床阈值选择、概率校准、人工复核成本和长预算敏感性。十二轮预算相对短，部分模型达到上限，部分折早停很早；这影响方法比较的外推范围，不能按外层效果调整预算后仍称同一预注册实验。\n\n"
     text+="特征中相对变化等于相对历史比值减1，存在明确的线性冗余，本轮保持预定义不按评价结果删改。开发集经原滤波边缘保护后掩码均可用；记录起点缺失处理已验证为安全行为，但缺失节律情况下的分类效能并未验证。未做真实缺失/自动QRS误检扰动实验。\n\n"
     text+="当前资料足以撰写如实限定的课程研究扩展章节；不满足临床有效性或外部泛化论文主张。后续应以新的独立患者/外部数据，在冻结流程后验证，并优先处理F支持集中与误报问题。\n"
+    text=research_sections(text, f"当前开发患者上，融合相对形态基线的合并OOF Macro-F1差值为 {stat(gains)}。类别权衡、患者支持与覆盖率见 Results；外部评价见 Limitations。")
     (BASE.parent/"INNOVATION_REPORT.md").write_text(text,encoding="utf-8")
-    draft="# 原课程论文建议新增章节（独立草稿）\n\n建议插入第5章结果分析末尾、第6章系统设计之前，使用“5.X 历史节律融合与患者级可靠性探索”。本文件不修改原DOCX/PDF，不替换原实验指标。\n\n"
-    draft+="### 研究动机与方法\n\n既有单心拍CNN在跨患者评价中存在类别及患者差异。本扩展把历史RR看作待检验的补充输入，采用原64维CNN表示与16维MLP节律表示拼接。七项历史特征及其缺失掩码只由记录内当前和过去专家QRS位置计算，缺失填充与波形/特征归一化均由当前内部拟合患者估计。该方法属于已有形态与节律信息融合思路的工程化研究，项目此前也已有4维RR的focal实验，因此不能声称首次提出。\n\n"
+    draft="# 原课程论文建议新增章节（独立草稿）\n\n建议插入第5章结果分析末尾、第6章系统设计之前，使用“5.X 历史节律融合与患者级可靠性探索”。本节基于已保存研究工件，作为独立章节草稿。\n\n"
+    draft+="### 研究动机与方法\n\n既有单心拍CNN在跨患者评价中存在类别及患者差异。本扩展把历史RR看作待检验的补充输入，采用原64维CNN表示与16维MLP节律表示拼接。七项历史特征及其缺失掩码只由记录内当前和过去专家QRS位置计算，缺失填充与波形/特征归一化均由当前内部拟合患者估计。该方法属于已有形态与节律信息融合思路的工程化研究，项目此前已有4维RR的focal实验，本研究扩展历史特征、受控比较和患者隔离评价。\n\n"
     draft+=f"### 分组对照与结果\n\n保持原44记录及31/6/6患者分区，只将原train＋val的37组86,286拍用于开发，原测试患者隔离。实际完成5折×{len(seeds)}种子×4模型，以独立内部患者早停并另留校准患者。四模型合并OOF Macro-F1分别为 A0 {stat(vals('A0','macro_f1'))}、A1 {stat(vals('A1','macro_f1'))}、A2 {stat(vals('A2','macro_f1'))}、A3 {stat(vals('A3','macro_f1'))}；均值±为训练种子标准差，并非患者置信区间。融合与基线差值{stat(gains)}。S类召回变化{stat(s_rec)}、Precision变化{stat(s_prec)}，F类F1变化{stat(f_gain)}；必须保留退化结果。S支持2,751拍/28患者，F支持429拍/14患者且集中，不能以心拍数替代独立患者量。\n\n"
     draft+="### 不确定性与边界\n\n采用1−最大分数及信息熵，在每折独立内部校准患者上按预定90%覆盖分位数冻结接受阈值，外层患者不参与阈值选择。图表同时报告Coverage、接受与拒识拍真实错误率、逐类保留召回及其分母。拒识降低接受拍错误率并不改变全部拍预测，Softmax分数和熵只是未校准代理，不是临床风险。\n\n"
     draft+="### 系统与局限\n\n新增节律融合与可靠性实验室，从真实结果文件和模型工件加载，支持患者留出单拍分析与游戏结束后的同一记录/位置联动。该闭环依赖专家定位、离线双向滤波与右侧波形窗口；开发患者已被回顾性分析，不能称为新的盲测或端到端实时异常发现。详细患者差异、所有seed/fold及拒识分母见独立 INNOVATION_REPORT.md，图01/03/04/06/07/08/09/10可选用于本节。\n"

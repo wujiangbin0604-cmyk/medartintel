@@ -20,6 +20,6 @@
 | GET /api/rl/policy-consistency、representation-analysis、transfer-results | 分析产物；无产物返回Planned |
 
 事件包含event_type、task_id、policy_id、timestamp、step及实际动作/掩码/估值/证据。
-tool_started在真实计算前发送，tool_completed含结果和实际elapsed_ms。规则策略Q值为null，不伪造值。
+tool_started在真实计算前发送，tool_completed含结果和实际elapsed_ms。规则策略的Q值返回null。
 任务最多排队4个、工具worker2个；训练worker1个。训练默认关闭，通过ECG_RL_ENABLE_TRAINING=1在受控研究主机启用。
 所有动作选择重复检查合法性。策略路径不从用户输入拼接，必须先在受控注册表匹配；缓存和checkpoint检查哈希。

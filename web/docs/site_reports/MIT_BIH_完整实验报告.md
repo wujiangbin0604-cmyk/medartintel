@@ -37,9 +37,9 @@ PhysioNet 页面记载 MIT-BIH 数据集由 48 条双通道、约半小时记录
 | V | 6977 | 6.9690 |
 | F | 800 | 0.7991 |
 
-![类别心拍数与受试者覆盖](../../figures/12_final_report/02_class_support_and_subject_coverage.png)
+![类别心拍数与受试者覆盖](../../../figures/12_final_report/02_class_support_and_subject_coverage.png)
 
-![跨患者类别集中度](../../figures/11_four_class_diagnosis/top_subject_class_concentration.png)
+![跨患者类别集中度](../../../figures/11_four_class_diagnosis/top_subject_class_concentration.png)
 
 跨受试者覆盖如下。有效受试者数为心拍份额 Shannon 熵转换得到的 `2^H` 描述量，只用于表现集中程度，不等于独立患者样本数或统计功效。
 
@@ -64,7 +64,7 @@ PhysioNet 页面记载 MIT-BIH 数据集由 48 条双通道、约半小时记录
 
 所有有效心拍均使用 MLII 导联、360 Hz 采样；观察图保留记录编号、专家标注位置和记录内时间。N/V 单心拍任务表现较好，但四分类中 S/F 数量少、跨患者异质性更明显。N/S/F 的标签差异不能仅靠一段短单拍波形完整表达；相邻 RR 间期、相邻心拍序列和受试者间差异可能提供上下文。四类错误样例见第五、六章及图 11。
 
-![项目实验流程](../../figures/12_final_report/10_project_workflow.png)
+![项目实验流程](../../../figures/12_final_report/10_project_workflow.png)
 
 ## 第三章 数据预处理与数据集构建
 
@@ -192,9 +192,9 @@ N/V 是本项目主要分类实验。以下测试指标直接从三模型既有 
 
 N/V CNN 的 Accuracy 为 0.9957、Macro-F1 为 0.9865、V Recall 为 0.9905。该结果是当前锁定患者测试集上的既有结果，不自动推广到其他医院、设备或人群。图 1 将其与四分类结果并列展示；图 9 比较 CNN 在 N、V 类上的逐类 Precision/Recall/F1。
 
-![任务间模型 Accuracy 与 Macro-F1](../../figures/12_final_report/01_task_model_performance.png)
+![任务间模型 Accuracy 与 Macro-F1](../../../figures/12_final_report/01_task_model_performance.png)
 
-![CNN 二分类与四分类逐类指标](../../figures/12_final_report/09_cnn_binary_vs_multiclass_per_class.png)
+![CNN 二分类与四分类逐类指标](../../../figures/12_final_report/09_cnn_binary_vs_multiclass_per_class.png)
 
 ## 第六章 N/S/V/F 四分类拓展实验
 
@@ -242,7 +242,7 @@ N/V CNN 的 Accuracy 为 0.9957、Macro-F1 为 0.9865、V Recall 为 0.9905。�
 
 **N/S/V/F · 1D-CNN**
 
-![四分类 CNN 主要误分类方向](../../figures/12_final_report/08_cnn_error_directions_descriptive.png)
+![四分类 CNN 主要误分类方向](../../../figures/12_final_report/08_cnn_error_directions_descriptive.png)
 
 主要错误方向及真实类内比例：
 
@@ -255,7 +255,7 @@ N/V CNN 的 Accuracy 为 0.9957、Macro-F1 为 0.9865、V Recall 为 0.9905。�
 
 常见测试错误包括 CNN 的 N→S 2,626 拍、F→N 216 拍、F→V 154 拍以及 V→N 4 拍。F 的 371 拍中，370 拍误判为 N 或 V；S 的 10 拍均未被 CNN 识别。波形图 11 为每个错误方向中，按该方向被预测类别概率的中位数选取的一个示例，避免挑选概率极端样本；图上同时列出四类概率、record、subject、原始符号及注释时间。
 
-![带概率的四类典型错误心拍](../../figures/12_final_report/11_error_case_ecg_with_probabilities_descriptive.png)
+![带概率的四类典型错误心拍](../../../figures/12_final_report/11_error_case_ecg_with_probabilities_descriptive.png)
 
 样本编号、记录和导联、专家原始符号、时间及预测概率：
 
@@ -266,7 +266,7 @@ N/V CNN 的 Accuracy 为 0.9957、Macro-F1 为 0.9865、V Recall 为 0.9905。�
 | 208:1293 | 208 | subject_208 | MLII | 754.314 | F | F | V | 0.906 | P(N)=0.05, P(S)=0.01, P(V)=0.91, P(F)=0.04 |
 | 116:1799 | 116 | subject_116 | MLII | 1357.183 | V | V | N | 0.509 | P(N)=0.51, P(S)=0.41, P(V)=0.06, P(F)=0.02 |
 
-示例样本可核对 [CSV](../../results/classification/nsvf44_v1/diagnosis/final_error_case_samples_descriptive_only.csv)。
+示例样本可核对 [CSV](../../../results/classification/nsvf44_v1/diagnosis/final_error_case_samples_descriptive_only.csv)。
 
 ### 6.2 类别权重消融
 
@@ -304,17 +304,17 @@ N/V CNN 的 Accuracy 为 0.9957、Macro-F1 为 0.9865、V Recall 为 0.9905。�
 | 全逆频率 | V | 1069 | 2512 | 0.3272 | 0.7689 | 0.4591 | 17.5113 |
 | 全逆频率 | F | 18 | 559 | 0.0036 | 0.1111 | 0.0069 | 3.8968 |
 
-![权重策略验证 Precision–Recall](../../figures/12_final_report/04_weight_strategy_precision_recall.png)
+![权重策略验证 Precision–Recall](../../../figures/12_final_report/04_weight_strategy_precision_recall.png)
 
-![真实与预测类别份额](../../figures/12_final_report/05_weight_strategy_prediction_shares.png)
+![真实与预测类别份额](../../../figures/12_final_report/05_weight_strategy_prediction_shares.png)
 
 全逆频率权重让模型在验证集上更常预测 S/F，部分少数类 Recall 上升，但相应误报增加、Precision 下降；例如全逆频率 F Recall 只有约 0.111，F Precision 约 0.0036，而 F 预测数量远大于真实支持数。截断权重改善 S 识别，但该验证折仍未正确识别 F。无权重/平滑权重在 S/F 上又容易完全不预测。证据支持“权重改变了决策偏好且存在 Precision–Recall 权衡”；不支持“权重越大越好”或“权重完全无效”。权重比较的训练/验证结果详表见 `results/classification/nsvf44_v1/diagnosis/weight_strategy_train_val_metrics.csv`。
 
 ### 6.3 受试者分布及患者级表现
 
-![按患者分层的测试表现](../../figures/12_final_report/07_subject_level_model_heatmap_descriptive.png)
+![按患者分层的测试表现](../../../figures/12_final_report/07_subject_level_model_heatmap_descriptive.png)
 
-四分类 CNN 的患者级指标如下；完整 2 个任务 × 3 模型的逐患者结果保存在 [CSV](../../results/classification/final_subject_test_metrics_descriptive_only.csv)。
+四分类 CNN 的患者级指标如下；完整 2 个任务 × 3 模型的逐患者结果保存在 [CSV](../../../results/classification/final_subject_test_metrics_descriptive_only.csv)。
 
 | 受试者 | 记录编号 | 记录数 | 样本数 | Accuracy | Macro-F1(出现类别) | Support-N | Recall-N | Support-S | Recall-S | Support-V | Recall-V | Support-F | Recall-F |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -357,7 +357,7 @@ N/V CNN 的 Accuracy 为 0.9957、Macro-F1 为 0.9865、V Recall 为 0.9905。�
 | 5 | Random Forest | 7 | 17039 | 14933 | 443 | 1298 | 365 | 0.9214 | 0.4736 | 0.9775 | 0.0813 | 0.8220 | 0.0000 |
 | 5 | 1D-CNN | 7 | 17039 | 14933 | 443 | 1298 | 365 | 0.3679 | 0.3127 | 0.3226 | 0.4447 | 0.9268 | 0.1397 |
 
-![已有五折患者分组交叉验证结果](../../figures/11_four_class_diagnosis/group_cv_fold_metrics.png)
+![已有五折患者分组交叉验证结果](../../../figures/11_four_class_diagnosis/group_cv_fold_metrics.png)
 
 F 类跨折支持数差别显著；存在 F 支持只有个位数的折，也有 F 样本集中在少数患者的折。Macro-F1 和逐类 Recall 的折间变化反映患者组成的重要影响。OOF 综合值与折均值略有差别，因为一个是合并全部 OOF 预测再计分，一个是逐折计算后求均值。
 

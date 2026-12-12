@@ -27,12 +27,12 @@ def build_analysis_report(service, root: Path, record_id: str, sample: int, task
             "normalization_sha256": file_sha256(dataset / "normalization.json"),
             "processing_config_sha256": file_sha256(dataset / "processing_config.json"),
             "normalization_fit_split": "train",
-            "model_artifacts": "Original six frozen project models; new research candidates are not deployed here.",
+            "model_artifacts": "Six frozen project models; research candidates use a separate registry.",
         },
         "limitations": [
-            "This is a retrospective annotated beat, not automatic detection on unannotated ECG.",
-            "Bidirectional filtering uses future signal context; historical playback is not live monitoring.",
-            "Class probabilities are model outputs and are not clinically calibrated diagnostic probabilities.",
-            "Agreement with one expert annotation is not population-level model accuracy or clinical validation.",
+            "Retrospective beat analysis uses expert annotation positions; automatic localization requires separate evaluation.",
+            "Bidirectional filtering uses future context; playback presents historical recordings.",
+            "Class probabilities are research model outputs; clinical calibration remains to be evaluated.",
+            "Agreement is evaluated for the selected annotated beat; population performance requires cohort evaluation.",
         ],
     }

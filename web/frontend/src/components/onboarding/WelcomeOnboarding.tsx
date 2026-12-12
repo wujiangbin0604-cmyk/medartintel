@@ -45,13 +45,13 @@ export default function WelcomeOnboarding() {
         <div className="welcome-brand"><span><ECGMark/></span><div><b>ECG-AI</b><small>医学人工智能，从一颗心跳开始</small></div></div>
         <motion.div className="welcome-intro" initial={{opacity:reduced?1:0}} animate={{opacity:1}} transition={{delay:reduced?0:.08,duration:reduced?0:.3}}>
           <span className="welcome-english">Welcome to ECG-AI</span><h1 id="welcome-title">欢迎来到 ECG-AI！</h1>
-          <h2>你能在真实的心电图中<br/>发现异常心跳吗？</h2>
+          <h2>你能在心电图中<br/>发现异常心跳吗？</h2>
           <p>从 <strong>Heartbeat Hunter · 心跳猎人</strong> 开始你的医学人工智能探索之旅。</p>
         </motion.div>
         <motion.div className="welcome-features" initial={{opacity:reduced?1:0}} animate={{opacity:1}} transition={{delay:reduced?0:.14,duration:reduced?0:.3}}>
-          <div><DatabaseOutlined/><span><b>真实 ECG，亲手发现</b><small>观察 MIT-BIH 波形，寻找 AAMI V 组心拍。</small></span></div>
+          <div><DatabaseOutlined/><span><b>观察 ECG 波形</b><small>观察 MIT-BIH 波形，寻找 AAMI V 组心拍。</small></span></div>
           <div><CheckCircleOutlined/><span><b>轻松闯关，逐拍复盘</b><small>三种难度，专家标注揭晓每一次选择。</small></span></div>
-          <div><RobotOutlined/><span><b>跟随好奇心，走近 AI</b><small>挑战结束后，在检测工作台比较真实模型预测。</small></span></div>
+          <div><RobotOutlined/><span><b>跟随好奇心，走近 AI</b><small>挑战结束后，在检测工作台比较模型预测。</small></span></div>
         </motion.div>
       </div>
       <div className="welcome-visual"><ECGPreview/></div>

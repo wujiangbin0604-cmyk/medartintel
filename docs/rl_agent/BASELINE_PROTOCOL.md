@@ -7,4 +7,4 @@ B08不是全路径最优监督Oracle。完整组合Oracle和B09 LLM对照尚待�
 多种子结果逐个保留，不能按外层成绩挑最好种子作为方法结果。
 接受样本Macro-F1使用固定四标签；BalancedAccuracy仅平均实际有support类别的recall。
 AURC_accepted只对获得并接受的预测作置信度排序，覆盖轴分母为全体任务，不能替代全任务AURC。
-缺少任何预测的拒识样本不伪造概率；没有接受时分类/ECE/risk为null，不写0表示良好性能。
+拒识样本缺少预测时概率为null；无接受样本时分类指标、ECE及risk均为null。

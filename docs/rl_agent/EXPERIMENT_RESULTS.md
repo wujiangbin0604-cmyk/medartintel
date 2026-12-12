@@ -1,4 +1,6 @@
-# 实际实验结果
+# 原型协议实验结果
+
+本页保存早期原型协议。当前多折研究以 [FINAL_RESEARCH_REPORT.md](FINAL_RESEARCH_REPORT.md)为权威入口，两个协议分别解释。
 
 | Method | Seed | F1 accepted | Coverage | Selective risk | Cost | Utility |
 |---|---:|---:|---:|---:|---:|---:|

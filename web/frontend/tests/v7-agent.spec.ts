@@ -20,7 +20,7 @@ test('真实Agent任务、轨迹回放与实时Q值',async({page,request})=>{
  await expect(page.getByRole('button',{name:'开始分析',exact:true})).toBeEnabled();
  await page.screenshot({path:path.join(out,'agent-desktop.png'),fullPage:true});
  await page.getByRole('button',{name:'同拍策略比较',exact:true}).click();
- await expect(page.getByRole('heading',{name:'同一心拍的实际策略路径'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'同一心拍的策略路径'})).toBeVisible();
  await page.screenshot({path:path.join(out,'agent-comparison.png'),fullPage:true});
  expect(errors).toEqual([]);
 });

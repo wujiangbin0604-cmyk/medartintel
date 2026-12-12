@@ -31,4 +31,4 @@
 
 ## 系统
 
-/agent、/rl-lab、/agent-lab 及后端 Agent API、SSE 和证据追溯已集成。自动化页面证据见 results/rl_agent/validation/browser.json。页面验收不等同于临床验证。
+/agent、/rl-lab、/agent-lab 及后端 Agent API、SSE 和证据追溯已集成。自动化页面证据见 results/rl_agent/validation/browser.json。页面交互验证与临床效用评价分别组织，后者尚待开展。

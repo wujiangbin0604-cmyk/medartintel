@@ -53,9 +53,9 @@
 | V | 32 | subject_208 | 985 | 14.118 | 37.724 | 16.000 |
 | F | 16 | subject_208 | 370 | 46.250 | 93.250 | 3.054 |
 
-![受试者×类别支持数热力图](../../figures/11_four_class_diagnosis/subject_class_counts_heatmap.png)
+![受试者×类别支持数热力图](../../../figures/11_four_class_diagnosis/subject_class_counts_heatmap.png)
 
-![各类心拍的患者集中度](../../figures/11_four_class_diagnosis/top_subject_class_concentration.png)
+![各类心拍的患者集中度](../../../figures/11_four_class_diagnosis/top_subject_class_concentration.png)
 
 患者间差异的主要事实：训练集 F 有 10/31 个受试者提供，且单个患者贡献 88.1%；验证集 S 由患者 232 主导；正式测试 F 几乎全部来自患者 208。这样的 split 使少数类性能很容易被一个患者的形态与信号特征主导。
 
@@ -84,7 +84,7 @@
 | logistic_regression | subject_219 | 219 | 2141 | 0.711 | 0.551 | N,S,V,F | 0.707 | 0.571 | 0.857 | 1.000 |
 | random_forest | subject_219 | 219 | 2141 | 0.992 | 0.480 | N,S,V,F | 1.000 | 0.000 | 0.857 | 0.000 |
 
-![受试者级测试指标热力图](../../figures/11_four_class_diagnosis/per_subject_test_metrics_descriptive_only.png)
+![受试者级测试指标热力图](../../../figures/11_four_class_diagnosis/per_subject_test_metrics_descriptive_only.png)
 
 ### 测试集误分类方向
 
@@ -117,7 +117,7 @@
 
 CNN 测试标签支持与预测份额已保存于 `test_prediction_class_shares_descriptive_only.csv`。CNN 的主要误分方向包括 N→S、F→N、F→V；其中 F 来源受试者高度集中，因此波形对比用于查看实际例子。
 
-![CNN 典型错误心拍波形](../../figures/11_four_class_diagnosis/cnn_test_error_waveforms_descriptive_only.png)
+![CNN 典型错误心拍波形](../../../figures/11_four_class_diagnosis/cnn_test_error_waveforms_descriptive_only.png)
 
 图中每个面板注明 record、subject、标注样本、时间、原始专家符号与 AAMI 真实/预测类别。曲线使用滤波后物理单位 mV，标注点为 t=0；测试波形只作已暴露数据的定性说明。
 
@@ -186,8 +186,8 @@ CNN 测试标签支持与预测份额已保存于 `test_prediction_class_shares_
 | cnn_1d | weighted | 0.719 | 0.473 | 0.931 | 19.414 | 0.111 | 3.897 |
 | cnn_1d | unweighted | 0.852 | 0.391 | 0.000 | 0.000 | 0.000 | 0.000 |
 
-![权重方案的训练与验证指标及预测份额](../../figures/11_four_class_diagnosis/cnn_weight_strategies_train_val.png)
-![传统模型与 CNN 既有加权验证对照](../../figures/11_four_class_diagnosis/existing_model_weight_ablation_validation.png)
+![权重方案的训练与验证指标及预测份额](../../../figures/11_four_class_diagnosis/cnn_weight_strategies_train_val.png)
+![传统模型与 CNN 既有加权验证对照](../../../figures/11_four_class_diagnosis/existing_model_weight_ablation_validation.png)
 
 绝对权重不能单独证明原因；更强的证据是同一 CNN 与相同 train/validation 下的策略对照。如果全逆频率提升 S/F Recall，却显著提高少数类预测占比并压低 Precision，则“过度预测”是可观测的代价。平滑/截断方案应结合 Macro-F1、类别 Recall/Precision 与训练-验证差值判断，不按 Accuracy 单项选择。
 
@@ -221,9 +221,9 @@ CNN 测试标签支持与预测份额已保存于 `test_prediction_class_shares_
 | random_forest | 5 | 7 | 17039 | 14933 | 443 | 1298 | 365 | 0.474 |
 | cnn_1d | 5 | 7 | 17039 | 14933 | 443 | 1298 | 365 | 0.313 |
 
-![五折患者分组 CV 指标](../../figures/11_four_class_diagnosis/group_cv_fold_metrics.png)
+![五折患者分组 CV 指标](../../../figures/11_four_class_diagnosis/group_cv_fold_metrics.png)
 
-![五折患者分组 CV 混淆矩阵](../../figures/11_four_class_diagnosis/group_cv_confusion_matrices.png)
+![五折患者分组 CV 混淆矩阵](../../../figures/11_four_class_diagnosis/group_cv_confusion_matrices.png)
 
 fold 间 F 的验证支持数差异很大；Macro-F1 与类别 Recall 的折间波动是稳定性信息，而非单个最高折表现。分层以心拍为辅助目标但不拆患者；患者组成不均仍然限制估计。
 
@@ -278,14 +278,14 @@ fold 间 F 的验证支持数差异很大；Macro-F1 与类别 Recall 的折间�
 
 ## 诊断图逐图说明
 
-- [`subject_class_counts_heatmap.png`](../../figures/11_four_class_diagnosis/subject_class_counts_heatmap.png) — 每位受试者各类心拍支持数。使用 log10(count+1) 显示数量级，空格代表该受试者在该类没有可训练样本。
-- [`top_subject_class_concentration.png`](../../figures/11_four_class_diagnosis/top_subject_class_concentration.png) — 各类别心拍最多的受试者，展示 F、S 等类别由少数患者主导的程度。
-- [`per_subject_test_metrics_descriptive_only.png`](../../figures/11_four_class_diagnosis/per_subject_test_metrics_descriptive_only.png) — 既有锁定测试集按受试者分解的 Accuracy、present-class Macro-F1 与 Recall；无该类样本时留空。仅回顾性诊断。
-- [`cnn_test_error_waveforms_descriptive_only.png`](../../figures/11_four_class_diagnosis/cnn_test_error_waveforms_descriptive_only.png) — CNN 测试集 N→S、F→N 与 F→V 代表波形及误分类分析。
-- [`cnn_weight_strategies_train_val.png`](../../figures/11_four_class_diagnosis/cnn_weight_strategies_train_val.png) — 同一 CNN 的 train/validation 指标及预测类别占比，比较无权重、平方根平滑、10 倍截断和全逆频率。
-- [`group_cv_fold_metrics.png`](../../figures/11_four_class_diagnosis/group_cv_fold_metrics.png) — train+validation 的五折患者分组 CV，每折 Macro-F1 与 Accuracy，展示受试者间波动。
-- [`group_cv_confusion_matrices.png`](../../figures/11_four_class_diagnosis/group_cv_confusion_matrices.png) — 每个分组 CV 外折的行归一化混淆矩阵，同时标出原始计数和 F 支持数。
-- [`existing_model_weight_ablation_validation.png`](../../figures/11_four_class_diagnosis/existing_model_weight_ablation_validation.png) — 复用既有验证集加权/无权重消融，比较 LR、RF、CNN 对 S/F 的预测份额变化。
+- [`subject_class_counts_heatmap.png`](../../../figures/11_four_class_diagnosis/subject_class_counts_heatmap.png) — 每位受试者各类心拍支持数。使用 log10(count+1) 显示数量级，空格代表该受试者在该类没有可训练样本。
+- [`top_subject_class_concentration.png`](../../../figures/11_four_class_diagnosis/top_subject_class_concentration.png) — 各类别心拍最多的受试者，展示 F、S 等类别由少数患者主导的程度。
+- [`per_subject_test_metrics_descriptive_only.png`](../../../figures/11_four_class_diagnosis/per_subject_test_metrics_descriptive_only.png) — 既有锁定测试集按受试者分解的 Accuracy、present-class Macro-F1 与 Recall；无该类样本时留空。仅回顾性诊断。
+- [`cnn_test_error_waveforms_descriptive_only.png`](../../../figures/11_four_class_diagnosis/cnn_test_error_waveforms_descriptive_only.png) — CNN 测试集 N→S、F→N 与 F→V 代表波形及误分类分析。
+- [`cnn_weight_strategies_train_val.png`](../../../figures/11_four_class_diagnosis/cnn_weight_strategies_train_val.png) — 同一 CNN 的 train/validation 指标及预测类别占比，比较无权重、平方根平滑、10 倍截断和全逆频率。
+- [`group_cv_fold_metrics.png`](../../../figures/11_four_class_diagnosis/group_cv_fold_metrics.png) — train+validation 的五折患者分组 CV，每折 Macro-F1 与 Accuracy，展示受试者间波动。
+- [`group_cv_confusion_matrices.png`](../../../figures/11_four_class_diagnosis/group_cv_confusion_matrices.png) — 每个分组 CV 外折的行归一化混淆矩阵，同时标出原始计数和 F 支持数。
+- [`existing_model_weight_ablation_validation.png`](../../../figures/11_four_class_diagnosis/existing_model_weight_ablation_validation.png) — 复用既有验证集加权/无权重消融，比较 LR、RF、CNN 对 S/F 的预测份额变化。
 
 ## 输出文件
 

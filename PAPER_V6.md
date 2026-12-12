@@ -25,4 +25,4 @@ python deploy/ubuntu22/build_release.py --manifest-only
 python deploy/build_complete_delivery.py --output-dir releases/v6-rebuilt
 ```
 
-输出目录中同名ZIP已存在时制作器停止，使用新目录即可。运行验收复用本机已验证的Python 3.12依赖；未将Windows验证写成Ubuntu容器或远程服务器已部署。
+输出目录中同名ZIP已存在时制作器停止，使用新目录即可。运行验收复用本机已验证的Python 3.12依赖；验证环境为 Windows 与 Python 3.12。

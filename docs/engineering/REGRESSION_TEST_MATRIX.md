@@ -72,4 +72,4 @@ Root cause: deploy/local.py checked saved-model versions but omitted the mandato
 
 ## 2026-12-10 final verification evidence
 
-Full Python regression: 206 passed + 11 subtests, 0 failures/errors/skips (44.49s); TypeScript passed; production browser 4 passed; final launcher verified 2894 files, 6 production models and 60 research checkpoints. Commands, fixture hashes, the initial four missing-development-pool failures and scope limitations are documented in [2026-12-10 verification](../../GITHUB_READINESS_CHECK_20261210.md). Verified source is local commit dbe08cd, based on f7e38a9. The user authorized publication of the V6 paper replacement and startup fix; Experience Lab integration and server deployment are outside this publication. V7 paper artifacts were removed by user request; older DOC-010/011/012 records above are historical and their retired paper-format tools are not current gates. Current V6 gates: paper/qa/v6_header_fix_20261210/check.json. No live LLM API requests.
+2026年12月10日的环境、失败、复验与发布范围统一见 [验证记录](../../GITHUB_READINESS_CHECK_20261210.md)。

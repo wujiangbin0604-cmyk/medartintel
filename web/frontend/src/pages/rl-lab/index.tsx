@@ -19,7 +19,7 @@ export default function RLLab(){
  const control=async(op:string)=>{try{setJob(await request<any>('/api/rl/training/'+job.run_id+'/'+op,{method:'POST',body:'{}'}));}catch(e){setError((e as Error).message);}};
  const current=runs.find(r=>r.run_id===selected),history=current?.history||[];
  const chart=(label:string,keys:string[],validation=false)=><Chart label={label} height={280} option={{legend:{data:keys},xAxis:{type:'value',name:'Steps'},yAxis:{type:'value'},series:keys.map((key,i)=>({name:key,type:'line',showSymbol:false,lineStyle:{color:['#7654bd','#27a392','#1672bf'][i]},data:history.map((r:any)=>[r.step,validation?r.validation[key]:r[key]])}))}}/>;
- return <main className="v7-agent"><header className="agent-top"><div><span className="agent-version">MedArtIntel V7 / Research</span><h1>Reinforcement Learning Lab</h1><p>从真实交互经验中，观察策略如何演化。</p></div><Space><Link to="/agent">心电 Agent</Link><Link to="/agent-lab">研究结果</Link></Space></header>
+ return <main className="v7-agent"><header className="agent-top"><div><span className="agent-version">MedArtIntel V7 / Research</span><h1>Reinforcement Learning Lab</h1><p>查看预算约束下的策略训练与评价结果。</p></div><Space><Link to="/agent">心电 Agent</Link><Link to="/agent-lab">研究结果</Link></Space></header>
  {error?<Alert type="error" title={error} closable onClose={()=>setError('')} />:null}
  <FormalResearch/>
  <div className="rl-layout"><section className="rl-control"><h2>训练控制台</h2><Tag color={enabled?'cyan':'default'}>{enabled?'研究主机训练已启用':'训练入口未启用'}</Tag><Form form={form} layout="vertical" onFinish={start} initialValues={{algorithm:'double_dqn',seed:42,steps:25000,learning_rate:.0003,batch_size:128,buffer_size:100000,gamma:.99,budget:.5,quantiles:50}}>
@@ -28,7 +28,7 @@ export default function RLLab(){
  <Form.Item name="quantiles" label="QR 分位数"><Select options={[50,100,200].map(value=>({value,label:String(value)}))}/></Form.Item><Button htmlType="submit" type="primary" block disabled={!enabled||job?.status==='Queued'||job?.status==='Running'}>创建训练任务</Button></Form>
  {job?<><p>任务 {job.run_id} · {job.status}</p><Space wrap><Button onClick={()=>control('pause')}>暂停</Button><Button onClick={()=>control('resume')}>继续</Button><Button danger onClick={()=>control('cancel')}>取消</Button></Space></>:null}
  <p className="agent-footnote">仅使用策略训练患者采样；验证效用选择 checkpoint。</p></section>
- <section className="rl-curves"><div className="agent-panel-heading"><h2>真实训练曲线</h2><Select aria-label="训练记录" style={{minWidth:240,maxWidth:'100%'}} value={selected||undefined} onChange={setSelected} options={runs.map(r=>({value:r.run_id,label:r.run_id}))}/></div>
+ <section className="rl-curves"><div className="agent-panel-heading"><h2>训练曲线</h2><Select aria-label="训练记录" style={{minWidth:240,maxWidth:'100%'}} value={selected||undefined} onChange={setSelected} options={runs.map(r=>({value:r.run_id,label:r.run_id}))}/></div>
  {!history.length?<Alert type="info" title="暂无训练历史" description="完成训练后加载实际 history.json。"/>:null}
  {chart('Episode Reward',['episode_reward'])}<div className="rl-chart-pair">{chart('Q Loss',['q_loss'])}{chart('覆盖率与选择风险',['coverage','selective_risk'],true)}</div><div className="rl-chart-pair">{chart('验证MacroF1与成本',['macro_f1','average_cost'],true)}{chart('Epsilon',['epsilon'])}</div>
  {current?<Button onClick={()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(current,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=selected+'.json';a.click();URL.revokeObjectURL(url);}}>下载原始曲线 JSON</Button>:null}</section></div>

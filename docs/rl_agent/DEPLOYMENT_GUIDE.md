@@ -1,17 +1,9 @@
-# 部署
+# 部署指南
 
-迁移后的开发副本为 D:\MedArtIntel_V7；E盘原件保留，临时训练产物最终复制到results/rl_agent。
-分支 feature/v7-rl-ecg-agent。完整zip包含V6静态资源和原始数据，Update zip要求已有V6目录。
+本地环境和首次启动统一见 [DEPLOY_LOCAL.md](../../DEPLOY_LOCAL.md)。研究与 Agent 依赖使用根目录 `requirements-rl.txt`，启动后访问 `/agent`。Linux 使用 Python 3.12 虚拟环境及同一 uvicorn 模块。
 
-```powershell
-cd D:\MedArtIntel_V7
-.\.venv\Scripts\python.exe -m pip install -r requirements-rl.txt
-.\.venv\Scripts\python.exe -m uvicorn web.backend.production:app --host 127.0.0.1 --port 8000
-```
+仓库提供构建后的 `web/frontend/dist`；重建使用 `npm ci`、`npm run typecheck`、`npm run build`。发布包文件以构建器产生的清单逐项核对。
 
-Linux：python3.12 -m venv .venv，.venv/bin/python -m pip install -r requirements-rl.txt，然后同一uvicorn模块。
-使用已构建dist无需Node。重建前端：cd web/frontend；npm ci；npm run typecheck；npm run build。
-研究机可设置ECG_RL_ENABLE_TRAINING=1。公网服务应通过现有访问控制隔离训练入口，不在网页暴露LLM密钥。
-Provider变量：ECG_LLM_BASE_URL（包含/v1）、ECG_LLM_MODEL、ECG_LLM_API_KEY。Ollama可用http://127.0.0.1:11434/v1。
-ECG_RL_ARTIFACTS可更换实验根目录。任务/训练的单进程管理要求一个worker；Nginx对SSE关闭buffering。
-本轮验收为Windows本机，未声称Linux容器、外部LLM或远程服务器实际部署成功。
+模型地址、模型 ID、密钥及请求预算统一见 [Agent 使用指南](USER_GUIDE.md#模型服务)。`ECG_RL_ARTIFACTS` 可更换实验根目录。研究机以 `ECG_RL_ENABLE_TRAINING=1` 启用训练；公网访问控制需隔离训练入口，密钥只保存在服务端。
+
+任务与训练管理采用单 worker；Nginx 的 SSE 接口关闭 buffering。完整更新步骤见 [SERVER_UPDATE_GUIDE.md](SERVER_UPDATE_GUIDE.md)。验证环境为 Windows 本机；容器及远程部署结果分别记录。

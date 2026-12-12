@@ -40,4 +40,4 @@ ANALYZE_RR→rhythm_at 的过去事件特征；质量/形态→真实滤波信�
 
 已具备 PyTorch、NumPy、FastAPI、pytest、本地 Node 依赖和原始数据。
 缺失 Gymnasium/TensorBoard，在隔离 .venv 中安装。无可用 LLM 密钥；Provider 应配置后使用，不能生成虚假调用记录。
-服务器发布包可本地制作，远程服务器部署不在本轮已验证状态中。
+服务器发布包可本地制作，运行验证环境为 Windows 本机，远程部署另行记录。

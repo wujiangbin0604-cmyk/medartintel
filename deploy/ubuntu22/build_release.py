@@ -29,6 +29,9 @@ def selected_files():
     for pattern in ("*.json", "*.ts", ".umirc.ts"):
         files.update((ROOT / "web/frontend").glob(pattern))
     tree("web/docs/site_reports")
+    tree("docs")
+    tree("paper")
+    files.update(ROOT / name for name in ("requirements-rl.txt", "AGENTS.md", "PAPER_V6.md"))
     # Research inference uses the exported alignment/JSON/checkpoints, never training NPZ.
     for folder in ("research_extensions/rhythm_fusion/src", "research_extensions/rhythm_fusion/configs",
                    "research_extensions/rhythm_fusion/data", "research_extensions/rhythm_fusion/results/cv_cpu_v1",
