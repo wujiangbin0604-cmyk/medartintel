@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="852.48pt" height="435.268125pt" viewBox="0 0 852.48 435.268125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T22:31:55.332465</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 435.268125 
+L 852.48 435.268125 
+L 852.48 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.824 198.8364 
+L 384.336 198.8364 
+Q 391.32 198.8364 391.32 194.91528 
+L 391.32 103.42248 
+Q 391.32 99.50136 384.336 99.50136 
+L 25.824 99.50136 
+Q 18.84 99.50136 18.84 103.42248 
+L 18.84 194.91528 
+Q 18.84 198.8364 25.824 198.8364 
+z
+" clip-path="url(#pb4adbd29d5)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 444.864 198.8364 
+L 803.376 198.8364 
+Q 810.36 198.8364 810.36 194.91528 
+L 810.36 103.42248 
+Q 810.36 99.50136 803.376 99.50136 
+L 444.864 99.50136 
+Q 437.88 99.50136 437.88 103.42248 
+L 437.88 194.91528 
+Q 437.88 198.8364 444.864 198.8364 
+z
+" clip-path="url(#pb4adbd29d5)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 25.824 362.2164 
+L 384.336 362.2164 
+Q 391.32 362.2164 391.32 358.29528 
+L 391.32 266.80248 
+Q 391.32 262.88136 384.336 262.88136 
+L 25.824 262.88136 
+Q 18.84 262.88136 18.84 266.80248 
+L 18.84 358.29528 
+Q 18.84 362.2164 25.824 362.2164 
+z
+" clip-path="url(#pb4adbd29d5)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 444.864 362.2164 
+L 803.376 362.2164 
+Q 810.36 362.2164 810.36 358.29528 
+L 810.36 266.80248 
+Q 810.36 262.88136 803.376 262.88136 
+L 444.864 262.88136 
+Q 437.88 262.88136 437.88 266.80248 
+L 437.88 358.29528 
+Q 437.88 362.2164 444.864 362.2164 
+z
+" clip-path="url(#pb4adbd29d5)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 395.645499 151.78296 
+Q 414.597677 151.78296 432.208214 151.78296 
+" clip-path="url(#pb4adbd29d5)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 427.008214 149.18296 
+L 432.208214 151.78296 
+L 427.008214 154.38296 
+z
+" clip-path="url(#pb4adbd29d5)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 205.08 235.475641 
+Q 205.08 249.160428 205.08 261.503573 
+" clip-path="url(#pb4adbd29d5)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 207.68 256.303573 
+L 205.08 261.503573 
+L 202.48 256.303573 
+z
+" clip-path="url(#pb4adbd29d5)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 395.645499 315.16296 
+Q 414.597677 315.16296 432.208214 315.16296 
+" clip-path="url(#pb4adbd29d5)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 427.008214 312.56296 
+L 432.208214 315.16296 
+L 427.008214 317.76296 
+z
+" clip-path="url(#pb4adbd29d5)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 624.12 202.104 
+L 624.12 233.47296 
+L 205.08 233.47296 
+" clip-path="url(#pb4adbd29d5)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="205.08" y="136.03203" transform="rotate(-0 205.08 136.03203)">RQ1 跨患者分类</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(149.08 160.74165)">波形—节律互补</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(129.08 183.07915)">患者、类别与OOF预测</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="624.12" y="136.03203" transform="rotate(-0 624.12 136.03203)">RQ2 可靠性</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(560.12 160.74165)">接受风险—覆盖率</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(536.12 183.14165)">校准患者与外层患者隔离</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="205.08" y="299.41203" transform="rotate(-0 205.08 299.41203)">RQ3 预算决策</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(133.08 324.0904)">任务效用—信息成本</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(117.08 346.4904)">同患者配对并内平均种子</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="624.12" y="299.41203" transform="rotate(-0 624.12 299.41203)">RQ4 可复用知识</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(536.12 324.0904)">存在性—复现性—泛化性</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(536.12 346.4279)">探针、干预、迁移与验证</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 21px; font-family: 'SimSun'; text-anchor: middle" x="426.24" y="25.246875" transform="rotate(-0 426.24 25.246875)">四个递进科学问题与证据单位</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 13px; font-family: 'SimSun'; text-anchor: middle" x="426.24" y="426.24" transform="rotate(-0 426.24 426.24)">示意图；预测成绩、工具工作流和稳定经验是不同的评价对象。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb4adbd29d5">
+   <rect x="7.2" y="71.4" width="838.08" height="326.76"/>
+  </clipPath>
+ </defs>
+</svg>

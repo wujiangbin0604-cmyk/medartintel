@@ -1,0 +1,668 @@
+{
+  "key": "acharya2017",
+  "doi": "10.1016/j.compbiomed.2017.08.022",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.compbiomed.2017.08.022",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "title": "A deep convolutional neural network model to classify heartbeats",
+  "authors": [
+    "U. Rajendra Acharya",
+    "Shu Lih Oh",
+    "Yuki Hagiwara",
+    "Jen Hong Tan",
+    "Muhammad Adam",
+    "Arkadiusz Gertych",
+    "Ru San Tan"
+  ],
+  "year": 2017,
+  "venue": "Computers in Biology and Medicine",
+  "volume": "89",
+  "issue": "",
+  "pages": "389-396",
+  "retrieved_metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T21:20:23Z",
+      "timestamp": 1797024023948,
+      "version": "4.11.3"
+    },
+    "reference-count": 39,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2017-10-01T00:00:00Z",
+          "timestamp": 1506816000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "clinicalkey.jp",
+        "clinicalkey.com",
+        "clinicalkey.es",
+        "clinicalkey.com.au",
+        "clinicalkey.fr",
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Computers in Biology and Medicine"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.compbiomed.2017.08.022",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          8,
+          25
+        ]
+      ],
+      "date-time": "2017-08-25T04:31:57Z",
+      "timestamp": 1503635517000
+    },
+    "page": "389-396",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1337,
+    "special_numbering": "C",
+    "title": [
+      "A deep convolutional neural network model to classify heartbeats"
+    ],
+    "prefix": "10.1016",
+    "volume": "89",
+    "author": [
+      {
+        "given": "U. Rajendra",
+        "family": "Acharya",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shu Lih",
+        "family": "Oh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuki",
+        "family": "Hagiwara",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jen Hong",
+        "family": "Tan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muhammad",
+        "family": "Adam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Arkadiusz",
+        "family": "Gertych",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ru San",
+        "family": "Tan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib1",
+        "series-title": "Cardiovascular Diseases (CVDs)",
+        "author": "World Health Organization",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib2",
+        "series-title": "Heart Diseases and Disorders",
+        "author": "Heart Rhythm Society",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib3",
+        "series-title": "Categories of Arrhythmias",
+        "author": "Texas Heart Institute",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib4",
+        "series-title": "Types of Arrhythmias",
+        "author": "National Heart Lung and Blood Institute",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib5",
+        "series-title": "Advances in Cardiac Signal Processing",
+        "author": "Acharya",
+        "year": "2007"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib6",
+        "series-title": "Testing and Reporting Performance Results of Cardiac Rhythm and ST Segment Measurement Algorithms",
+        "author": "American National Standards Institute",
+        "year": "2012"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib7",
+        "series-title": "Electrocardiogram",
+        "author": "National Heart Lung and Blood Institute",
+        "year": "2016"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib8",
+        "doi-asserted-by": "crossref",
+        "first-page": "133",
+        "DOI": "10.1016/j.compbiomed.2014.02.012",
+        "article-title": "Current methods in electrocardiogram characterization",
+        "volume": "48",
+        "author": "Martis",
+        "year": "2014",
+        "journal-title": "Comput. Biol. Med."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib9",
+        "doi-asserted-by": "crossref",
+        "first-page": "436",
+        "DOI": "10.1038/nature14539",
+        "article-title": "Deep learning",
+        "volume": "521",
+        "author": "Yann",
+        "year": "2015",
+        "journal-title": "Nature"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib10",
+        "first-page": "35",
+        "article-title": "Deep learning",
+        "volume": "13",
+        "author": "Goodfellow",
+        "year": "2015",
+        "journal-title": "Nat. Methods"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib11",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ins.2017.04.012",
+        "article-title": "Automated detection of arrhythmias using different intervals of tachycardia ECG segments with convolutional neural network",
+        "volume": "405",
+        "author": "Acharya",
+        "year": "2017",
+        "journal-title": "Inf. Sci. (Ny)."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib12",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ins.2016.10.013",
+        "article-title": "Automated characterization and classification of coronary artery disease and myocardial infarction by decomposition of ECG signals: a comparative study",
+        "volume": "377",
+        "author": "Acharya",
+        "year": "2017",
+        "journal-title": "Inf. Sci. (Ny)."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib13",
+        "doi-asserted-by": "crossref",
+        "first-page": "190",
+        "DOI": "10.1016/j.ins.2017.06.027",
+        "article-title": "Application of deep convolutional neural network for automated detection of myocardial infarction using ECG signals",
+        "volume": "416",
+        "author": "Acharya",
+        "year": "2017",
+        "journal-title": "Inf. Sci. (Ny)."
+      },
+      {
+        "issue": "23",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib14",
+        "doi-asserted-by": "crossref",
+        "first-page": "e215",
+        "DOI": "10.1161/01.CIR.101.23.e215",
+        "article-title": "PhysioBank, PhysioToolkit, and PhysioNet: components of a new research resource for complex physiologic signals",
+        "volume": "101",
+        "author": "Goldberger",
+        "year": "2000",
+        "journal-title": "Circulation"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib15",
+        "doi-asserted-by": "crossref",
+        "first-page": "275",
+        "DOI": "10.1016/j.dsp.2005.12.003",
+        "article-title": "Optimal selection of wavelet basis function applied to ECG signal denoising",
+        "volume": "16",
+        "author": "Singh",
+        "year": "2006",
+        "journal-title": "Digit. Signal Process. A Rev. J."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib16",
+        "doi-asserted-by": "crossref",
+        "first-page": "230",
+        "DOI": "10.1109/TBME.1985.325532",
+        "article-title": "A real-time QRS detection algorithm",
+        "volume": "BME-32",
+        "author": "Pan",
+        "year": "1985",
+        "journal-title": "IEEE Trans. Biomed. Eng."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib17",
+        "doi-asserted-by": "crossref",
+        "first-page": "85",
+        "DOI": "10.1016/j.neunet.2014.09.003",
+        "article-title": "Deep Learning in neural networks: an overview",
+        "volume": "61",
+        "author": "Schmidhuber",
+        "year": "2015",
+        "journal-title": "Neural Netw."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib18",
+        "doi-asserted-by": "crossref",
+        "first-page": "162",
+        "DOI": "10.21629/JSEE.2017.01.18",
+        "article-title": "Convolutional neural networks for time series classification",
+        "volume": "28",
+        "author": "Zhao",
+        "year": "2017",
+        "journal-title": "J. Syst. Eng. Electron."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib19",
+        "series-title": "Recent Advances in Convolutional Neural Networks",
+        "first-page": "1",
+        "author": "Gu",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "K. He, X. Zhang, S. Ren, and J. Sun, “Delving deep into rectifiers: surpassing human-level performance on imagenet classification,” in Proceedings of the IEEE International Conference on Computer Vision, 2016, vols. 11–18–Dece, pp. 1026–1034.",
+        "DOI": "10.1109/ICCV.2015.123"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib21",
+        "series-title": "“Notes on convolutional neural networks,” In Pract",
+        "first-page": "47",
+        "author": "Bouvrie",
+        "year": "2006"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib22",
+        "series-title": "Pattern Classification. 2nd",
+        "author": "Duda",
+        "year": "2001"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib23",
+        "first-page": "25",
+        "article-title": "Model-based parameter estimation applied on electrocardiogram signal",
+        "volume": "3",
+        "author": "Bani-Hasan",
+        "year": "2011",
+        "journal-title": "J. Comput. Biol. Bioinforma. Res."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib24",
+        "series-title": "2007 6th Int. Conf. Information, Commun. Signal Process. ICICS",
+        "first-page": "25",
+        "article-title": "Detection of ventricular arrhythmias using roots location in AR-modelling",
+        "author": "Kafieh",
+        "year": "2007"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib25",
+        "first-page": "63",
+        "article-title": "Approximation by rational functions",
+        "volume": "1",
+        "author": "Jozef",
+        "year": "2001",
+        "journal-title": "Meas. Sci. Rev."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib26",
+        "volume": "2",
+        "author": "Longadge",
+        "year": "2013",
+        "journal-title": "Cl. Imbalance Problem Data Min. Rev."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib27",
+        "doi-asserted-by": "crossref",
+        "first-page": "2507",
+        "DOI": "10.1109/TBME.2006.880879",
+        "article-title": "Robust neural-network-based classification of premature ventricular contractions using wavelet transform and timing interval features",
+        "volume": "53",
+        "author": "Inan",
+        "year": "2006",
+        "journal-title": "IEEE Trans. Biomed. Eng."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib28",
+        "doi-asserted-by": "crossref",
+        "first-page": "353",
+        "DOI": "10.1109/TBME.2009.2031243",
+        "article-title": "Robust detection of premature ventricular contractions using a wave-based bayesian framework",
+        "volume": "57",
+        "author": "Sayadi",
+        "year": "2010",
+        "journal-title": "IEEE Trans. Biomed. Eng."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib29",
+        "series-title": "Conf. Proc. Annu. Int. Conf. IEEE Eng. Med. Biol. Soc",
+        "first-page": "1697",
+        "article-title": "Application of higher order cumulants to ECG signals for the cardiac health diagnosis",
+        "author": "Martis",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib30",
+        "doi-asserted-by": "crossref",
+        "first-page": "269",
+        "DOI": "10.1016/j.knosys.2013.09.016",
+        "article-title": "Automated detection of atrial fibrillation using Bayesian paradigm",
+        "volume": "54",
+        "author": "Martis",
+        "year": "2013",
+        "journal-title": "Knowl. Base. Syst."
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib31",
+        "series-title": "Conf. Proc. Annu. Int. Conf. IEEE Eng. Med. Biol. Soc. IEEE Eng. Med. Biol. Soc. Annu. Conf",
+        "first-page": "57",
+        "article-title": "Application of higher order spectra for accurate delineation of atrial arrhythmia",
+        "volume": "vol. 2013",
+        "author": "Prasad",
+        "year": "2013"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib32",
+        "doi-asserted-by": "crossref",
+        "first-page": "888",
+        "DOI": "10.1016/j.bspc.2013.08.008",
+        "article-title": "Application of higher order statistics for atrial arrhythmia classification",
+        "volume": "8",
+        "author": "Martis",
+        "year": "2013",
+        "journal-title": "Biomed. Signal Process. Control"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib33",
+        "doi-asserted-by": "crossref",
+        "first-page": "295",
+        "DOI": "10.1016/j.bspc.2014.04.001",
+        "article-title": "Computer aided diagnosis of atrial arrhythmia using dimensionality reduction methods on transform domain representation",
+        "volume": "13",
+        "author": "Martis",
+        "year": "2014",
+        "journal-title": "Biomed. Signal Process. Control"
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib34",
+        "doi-asserted-by": "crossref",
+        "first-page": "11792",
+        "DOI": "10.1016/j.eswa.2012.04.072",
+        "article-title": "Application of principal component analysis to ECG signals for automated diagnosis of cardiac health",
+        "volume": "39",
+        "author": "Martis",
+        "year": "2012",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib35",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1016/j.bspc.2012.08.004",
+        "article-title": "Cardiac decision making using higher order spectra",
+        "volume": "8",
+        "author": "Martis",
+        "year": "2013",
+        "journal-title": "Biomed. Signal Process. Control"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib36",
+        "doi-asserted-by": "crossref",
+        "first-page": "1350014",
+        "DOI": "10.1142/S0129065713500147",
+        "article-title": "Application of higher order cumulant features for cardiac health diagnosis using ECG signals",
+        "volume": "23",
+        "author": "Martis",
+        "year": "2013",
+        "journal-title": "Int. J. Neural Syst."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib37",
+        "doi-asserted-by": "crossref",
+        "first-page": "437",
+        "DOI": "10.1016/j.bspc.2013.01.005",
+        "article-title": "ECG beat classification using PCA, LDA, ICA and discrete wavelet transform",
+        "volume": "8",
+        "author": "Martis",
+        "year": "2013",
+        "journal-title": "Biomed. Signal Process. Control"
+      },
+      {
+        "key": "10.1016/j.compbiomed.2017.08.022_bib38",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1016/j.knosys.2013.02.007",
+        "article-title": "Characterization of ECG beats from cardiac arrhythmia using discrete cosine transform in PCA framework",
+        "volume": "45",
+        "author": "Martis",
+        "year": "2013",
+        "journal-title": "Knowl. Base. Syst."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.compbiomed.2017.08.022_bib39",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.3390/e18080285",
+        "article-title": "ECG classification using wavelet Packet Entropy and random forests",
+        "volume": "18",
+        "author": "Li",
+        "year": "2016",
+        "journal-title": "Entropy"
+      }
+    ],
+    "container-title": [
+      "Computers in Biology and Medicine"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0010482517302810?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0010482517302810?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          8,
+          1
+        ]
+      ],
+      "date-time": "2022-08-01T15:45:16Z",
+      "timestamp": 1659368716000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0010482517302810"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "references-count": 39,
+    "alternative-id": [
+      "S0010482517302810"
+    ],
+    "URL": "https://doi.org/10.1016/j.compbiomed.2017.08.022",
+    "relation": {},
+    "ISSN": [
+      "0010-4825"
+    ],
+    "issn-type": [
+      {
+        "value": "0010-4825",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A deep convolutional neural network model to classify heartbeats",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Computers in Biology and Medicine",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.compbiomed.2017.08.022",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2017 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "status": "metadata_verified"
+}

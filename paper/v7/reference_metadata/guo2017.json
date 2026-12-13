@@ -1,0 +1,104 @@
+{
+  "key": "guo2017",
+  "doi": "",
+  "url": "https://proceedings.mlr.press/v70/guo17a.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "On Calibration of Modern Neural Networks",
+  "authors": [
+    "Chuan Guo",
+    "Geoff Pleiss",
+    "Yu Sun",
+    "Kilian Q. Weinberger"
+  ],
+  "date": [
+    "2017/07/17"
+  ],
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "On Calibration of Modern Neural NetworksChuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. WeinbergerConfidence calibration – the problem of predictin..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "On Calibration of Modern Neural Networks"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v70/guo17a.html"
+    ],
+    "citation_pdf_url": [
+      "http://proceedings.mlr.press/v70/guo17a/guo17a.pdf"
+    ],
+    "citation_firstpage": [
+      "1321"
+    ],
+    "citation_lastpage": [
+      "1330"
+    ],
+    "citation_author": [
+      "Chuan Guo",
+      "Geoff Pleiss",
+      "Yu Sun",
+      "Kilian Q. Weinberger"
+    ],
+    "citation_publication_date": [
+      "2017/07/17"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "On Calibration of Modern Neural Networks"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "Confidence calibration – the problem of predicting probability estimates representative of the true correctness likelihood – is important for classification ..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v70/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "On Calibration of Modern Neural Networks"
+    ],
+    "og:description": [
+      "Confidence calibration – the problem of predicting probability estimates representative of the true correctness likelihood – is important for classification models in many applications. We discover..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2017-07-17T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v70/guo17a.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v70/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  }
+}

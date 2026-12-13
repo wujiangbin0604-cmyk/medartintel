@@ -1,0 +1,55 @@
+{
+  "key": "elyaniv2010",
+  "doi": "",
+  "url": "https://jmlr.org/papers/v11/el-yaniv10a.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "On the Foundations of Noise-free Selective Classification",
+  "authors": [
+    "Ran El-Yaniv",
+    "Yair Wiener"
+  ],
+  "date": [
+    "2010"
+  ],
+  "metadata": {
+    "citation_title": [
+      "On the Foundations of Noise-free Selective Classification"
+    ],
+    "citation_author": [
+      "Ran El-Yaniv",
+      "Yair Wiener"
+    ],
+    "citation_journal_title": [
+      "Journal of Machine Learning Research"
+    ],
+    "citation_volume": [
+      "11"
+    ],
+    "citation_issue": [
+      "53"
+    ],
+    "citation_firstpage": [
+      "1605"
+    ],
+    "citation_lastpage": [
+      "1641"
+    ],
+    "citation_pdf_url": [
+      "http://jmlr.org/papers/volume11/el-yaniv10a/el-yaniv10a.pdf"
+    ],
+    "citation_publication_date": [
+      "2010"
+    ],
+    "citation_public_url": [
+      "http://jmlr.org/papers/v11/el-yaniv10a.html"
+    ],
+    "citation_abstract_html_url": [
+      "http://jmlr.org/papers/v11/el-yaniv10a.html"
+    ],
+    "citation_issn": [
+      "1533-7928"
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-12",
+  "files": [
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/draft/ECG_AI_课程论文_修订版V2.md",
+      "sha256": "136d7048b9cb090e22648e30c403ad9fdf5e482d2ece7150108b7ceac1bfeac0",
+      "bytes": 49364
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/draft/ECG_AI_课程论文_完整研究版V6.md",
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611",
+      "bytes": 86805
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/draft/ECG_AI_课程论文_最终优化版V3.md",
+      "sha256": "b62a17f9535f322d4eff402716d88b5e55253ff3858f921a574f34b8c053fe08",
+      "bytes": 63550
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "sha256": "04a95c5d8afdab2710fafe8e2472b55f6e99b44e68bb8eaa9363b454e7dee92d",
+      "bytes": 63557
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/draft/ECG_AI_课程论文_语言润色版V4.md",
+      "sha256": "552a8797ef350318c03d5735dc30983372aab6ff8a5ba8f350696b618938df96",
+      "bytes": 63485
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_修订版V2.docx",
+      "sha256": "d7be0a31083e8b4529bb8857ebbb9857597b2e12a86a9895a01a0a605c73de56",
+      "bytes": 2253726
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_修订版V2.pdf",
+      "sha256": "1846c9d2c09630e27e72ee559b441b8b114fadc065820b369fe1f68160b74a9a",
+      "bytes": 1699424
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.docx",
+      "sha256": "267236cc0974f119660858ea4287771f19c2ac5a335e29c1bb774e6a357314ef",
+      "bytes": 5305357
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.pdf",
+      "sha256": "14faf712541324ef016e5ed00530ab8f6ae8d2e3cffebb4a8c00cd8536045539",
+      "bytes": 3234947
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_最终优化版V3.docx",
+      "sha256": "a016925c9de42290776178857281c7c1ebcbded32713ef4f13567e017ae064b7",
+      "bytes": 4102220
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_最终优化版V3.pdf",
+      "sha256": "29bd2002151cbeb8d3783e3639938da6c2b7d0f63f44f1f7c4bc162f15e8e5d1",
+      "bytes": 2550858
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_自然表达版V5.docx",
+      "sha256": "1c54aa084246ffc7771cf736c4c9b66ff2df098bf6c72d835e6a432e89e94e93",
+      "bytes": 4102353
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_自然表达版V5.pdf",
+      "sha256": "8c13229b69a47443066b32a15b3d3e194459e3281afaafefee8e2dc0350a1aa5",
+      "bytes": 2548015
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_语言润色版V4.docx",
+      "sha256": "30ef7ef1fe71ac80565b35a1086a3179ccbd3f4120f284b6a72a990617bd06df",
+      "bytes": 4101664
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/final/ECG_AI_课程论文_语言润色版V4.pdf",
+      "sha256": "3edacd93d45c0492168d74be665f156298ad87b8bf8a270fec9bffa87fbfa35e",
+      "bytes": 2548117
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "sha256": "04a95c5d8afdab2710fafe8e2472b55f6e99b44e68bb8eaa9363b454e7dee92d",
+      "bytes": 63557
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/reference/v5/final/ECG_AI_课程论文_自然表达版V5.docx",
+      "sha256": "1c54aa084246ffc7771cf736c4c9b66ff2df098bf6c72d835e6a432e89e94e93",
+      "bytes": 4102353
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.docx",
+      "sha256": "93ec8da79f500ec5810f4143270e1c9ab748507e0683895ef7771a9c09d534a2",
+      "bytes": 5312242
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611",
+      "bytes": 86805
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.pdf",
+      "sha256": "68d5d87cd662ad9fde8b15dfcb5e165daaf10774f14a4ec29984e27da2aac050",
+      "bytes": 3235057
+    },
+    {
+      "root": "E:\\医学人工智能",
+      "path": "paper/review/V6_课程项目评分.md",
+      "sha256": "ad67ea70c96968e0b6cbd80d62f391b73381c8b66f408fc6b25747cd9642d0e8",
+      "bytes": 1623
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/draft/ECG_AI_课程论文_修订版V2.md",
+      "sha256": "136d7048b9cb090e22648e30c403ad9fdf5e482d2ece7150108b7ceac1bfeac0",
+      "bytes": 49364
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/draft/ECG_AI_课程论文_完整研究版V6.md",
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611",
+      "bytes": 86805
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/draft/ECG_AI_课程论文_最终优化版V3.md",
+      "sha256": "b62a17f9535f322d4eff402716d88b5e55253ff3858f921a574f34b8c053fe08",
+      "bytes": 63550
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "sha256": "04a95c5d8afdab2710fafe8e2472b55f6e99b44e68bb8eaa9363b454e7dee92d",
+      "bytes": 63557
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/draft/ECG_AI_课程论文_语言润色版V4.md",
+      "sha256": "552a8797ef350318c03d5735dc30983372aab6ff8a5ba8f350696b618938df96",
+      "bytes": 63485
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_修订版V2.docx",
+      "sha256": "d7be0a31083e8b4529bb8857ebbb9857597b2e12a86a9895a01a0a605c73de56",
+      "bytes": 2253726
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_修订版V2.pdf",
+      "sha256": "1846c9d2c09630e27e72ee559b441b8b114fadc065820b369fe1f68160b74a9a",
+      "bytes": 1699424
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.docx",
+      "sha256": "267236cc0974f119660858ea4287771f19c2ac5a335e29c1bb774e6a357314ef",
+      "bytes": 5305357
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_完整研究版V6.pdf",
+      "sha256": "14faf712541324ef016e5ed00530ab8f6ae8d2e3cffebb4a8c00cd8536045539",
+      "bytes": 3234947
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_最终优化版V3.docx",
+      "sha256": "a016925c9de42290776178857281c7c1ebcbded32713ef4f13567e017ae064b7",
+      "bytes": 4102220
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_最终优化版V3.pdf",
+      "sha256": "29bd2002151cbeb8d3783e3639938da6c2b7d0f63f44f1f7c4bc162f15e8e5d1",
+      "bytes": 2550858
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_自然表达版V5.docx",
+      "sha256": "1c54aa084246ffc7771cf736c4c9b66ff2df098bf6c72d835e6a432e89e94e93",
+      "bytes": 4102353
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_自然表达版V5.pdf",
+      "sha256": "8c13229b69a47443066b32a15b3d3e194459e3281afaafefee8e2dc0350a1aa5",
+      "bytes": 2548015
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_语言润色版V4.docx",
+      "sha256": "30ef7ef1fe71ac80565b35a1086a3179ccbd3f4120f284b6a72a990617bd06df",
+      "bytes": 4101664
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/final/ECG_AI_课程论文_语言润色版V4.pdf",
+      "sha256": "3edacd93d45c0492168d74be665f156298ad87b8bf8a270fec9bffa87fbfa35e",
+      "bytes": 2548117
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "sha256": "04a95c5d8afdab2710fafe8e2472b55f6e99b44e68bb8eaa9363b454e7dee92d",
+      "bytes": 63557
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/reference/v5/final/ECG_AI_课程论文_自然表达版V5.docx",
+      "sha256": "1c54aa084246ffc7771cf736c4c9b66ff2df098bf6c72d835e6a432e89e94e93",
+      "bytes": 4102353
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.docx",
+      "sha256": "93ec8da79f500ec5810f4143270e1c9ab748507e0683895ef7771a9c09d534a2",
+      "bytes": 5312242
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611",
+      "bytes": 86805
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.pdf",
+      "sha256": "68d5d87cd662ad9fde8b15dfcb5e165daaf10774f14a4ec29984e27da2aac050",
+      "bytes": 3235057
+    },
+    {
+      "root": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210",
+      "path": "paper/review/V6_课程项目评分.md",
+      "sha256": "ad67ea70c96968e0b6cbd80d62f391b73381c8b66f408fc6b25747cd9642d0e8",
+      "bytes": 1623
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "key": "mondejar2019",
+  "doi": "10.1016/j.bspc.2018.08.007",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.bspc.2018.08.007",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "title": "Heartbeat classification fusing temporal and morphological information of ECGs via ensemble of classifiers",
+  "authors": [
+    "V. Mondéjar-Guerra",
+    "J. Novo",
+    "J. Rouco",
+    "M.G. Penedo",
+    "M. Ortega"
+  ],
+  "year": 2019,
+  "venue": "Biomedical Signal Processing and Control",
+  "volume": "47",
+  "issue": "",
+  "pages": "41-48",
+  "retrieved_metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T07:36:59Z",
+      "timestamp": 1796974619014,
+      "version": "4.11.3"
+    },
+    "reference-count": 41,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2019-01-01T00:00:00Z",
+          "timestamp": 1546300800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Spanish Ministry of Economy, Industry and Competitiveness and the European Regional Development Fund",
+        "award": [
+          "RTC-2016-5143-1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "RTC-2016-5143-1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "https://ror.org/034900433",
+            "id-type": "ROR",
+            "asserted-by": "crossref"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Biomedical Signal Processing and Control"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.bspc.2018.08.007",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          23
+        ]
+      ],
+      "date-time": "2018-08-23T00:11:47Z",
+      "timestamp": 1534983107000
+    },
+    "page": "41-48",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 274,
+    "special_numbering": "C",
+    "title": [
+      "Heartbeat classification fusing temporal and morphological information of ECGs via ensemble of classifiers"
+    ],
+    "prefix": "10.1016",
+    "volume": "47",
+    "author": [
+      {
+        "given": "V.",
+        "family": "Mondéjar-Guerra",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.",
+        "family": "Novo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.",
+        "family": "Rouco",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.G.",
+        "family": "Penedo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Ortega",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "9",
+        "key": "10.1016/j.bspc.2018.08.007_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "3561",
+        "DOI": "10.1016/j.eswa.2012.12.063",
+        "article-title": "ECG arrhythmia classification based on optimum-path forest",
+        "volume": "40",
+        "author": "da S. Luz",
+        "year": "2013",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.bspc.2018.08.007_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "1196",
+        "DOI": "10.1109/TBME.2004.827359",
+        "article-title": "Automatic classification of heartbeats using ECG morphology and heartbeat interval features",
+        "volume": "51",
+        "author": "de Chazal",
+        "year": "2004",
+        "journal-title": "IEEE Trans. Biomed. Eng."
+      },
+      {
+        "issue": "7334",
+        "key": "10.1016/j.bspc.2018.08.007_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "415",
+        "DOI": "10.1136/bmj.324.7334.415",
+        "article-title": "Introduction. I – Leads, rate, rhythm, and cardiac axis",
+        "volume": "324",
+        "author": "Meek",
+        "year": "2002",
+        "journal-title": "BMJ"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.bspc.2018.08.007_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "230",
+        "DOI": "10.1109/TBME.1985.325532",
+        "article-title": "A real-time QRS detection algorithm",
+        "volume": "BME-32",
+        "author": "Pan",
+        "year": "1985",
+        "journal-title": "IEEE Trans. Biomed. Eng."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.bspc.2018.08.007_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "245",
+        "DOI": "10.1016/j.cmpb.2008.04.006",
+        "article-title": "QRS complexes detection for ECG signal: the difference operation method",
+        "volume": "91",
+        "author": "Yeh",
+        "year": "2008",
+        "journal-title": "Comput. Methods Prog. Biomed."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.bspc.2018.08.007_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "1261",
+        "DOI": "10.1007/s00034-013-9691-3",
+        "article-title": "Denoising and R-Peak detection of electrocardiogram signal based on EMD and improved approximate envelope",
+        "volume": "33",
+        "author": "Li",
+        "year": "2014",
+        "journal-title": "Circ. Syst. Signal Process."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.bspc.2018.08.007_bib0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "574",
+        "DOI": "10.1177/0142331212460720",
+        "article-title": "Detection of electrocardiogram characteristic points using lifting wavelet transform and Hilbert transform",
+        "volume": "35",
+        "author": "Li",
+        "year": "2013",
+        "journal-title": "Trans. Inst. Meas. Control"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.bspc.2018.08.007_bib0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "45",
+        "DOI": "10.1109/51.932724",
+        "article-title": "The impact of the MIT-BIH arrhythmia database",
+        "volume": "20",
+        "author": "Moody",
+        "year": "2001",
+        "journal-title": "IEEE Eng. Med. Biol. Mag."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.bspc.2018.08.007_bib0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "2168",
+        "DOI": "10.1109/TBME.2011.2113395",
+        "article-title": "Optimization of ECG classification by means of feature selection",
+        "volume": "58",
+        "author": "Mar",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Biomed. Eng."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.bspc.2018.08.007_bib0050",
+        "doi-asserted-by": "crossref",
+        "first-page": "566",
+        "DOI": "10.1007/BF02513350",
+        "article-title": "Combined wavelet transformation and radial basis neural networks for classifying life-threatening cardiac arrhythmias",
+        "volume": "37",
+        "author": "Al-Fahoum",
+        "year": "1999",
+        "journal-title": "Med. Biol. Eng. Comput."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.bspc.2018.08.007_bib0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "1265",
+        "DOI": "10.1109/10.959322",
+        "article-title": "ECG beat recognition using fuzzy hybrid neural network",
+        "volume": "48",
+        "author": "Osowski",
+        "year": "2001",
+        "journal-title": "IEEE Trans. Biomed. Eng."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0060",
+        "series-title": "Weighted SVMs and Feature Relevance Assessment in Supervised Heart Beat Classification",
+        "first-page": "212",
+        "author": "de Lannoy",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0065",
+        "first-page": "10",
+        "article-title": "Heartbeat classification using normalized RR intervals and morphological features",
+        "author": "Lin",
+        "year": "2014",
+        "journal-title": "Math. Probl. Eng."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "165",
+        "DOI": "10.1016/j.bspc.2016.07.010",
+        "article-title": "Heartbeat classification using projected and dynamic features of ECG signal",
+        "volume": "31",
+        "author": "Chen",
+        "year": "2017",
+        "journal-title": "Biomed. Signal Process. Control"
+      },
+      {
+        "issue": "Suppl. C",
+        "key": "10.1016/j.bspc.2018.08.007_bib0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "144",
+        "DOI": "10.1016/j.cmpb.2015.12.008",
+        "article-title": "ECG-based heartbeat classification for arrhythmia detection: a survey",
+        "volume": "127",
+        "author": "da S. Luz",
+        "year": "2016",
+        "journal-title": "Comput. Methods Prog. Biomed."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "242",
+        "DOI": "10.1016/j.bspc.2017.12.004",
+        "article-title": "Classification of imbalanced ECG beats using re-sampling techniques and AdaBoost ensemble classifier",
+        "volume": "41",
+        "author": "Rajesh",
+        "year": "2018",
+        "journal-title": "Biomed. Signal Process. Control"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.bspc.2018.08.007_bib0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "5751",
+        "DOI": "10.1016/j.eswa.2010.02.033",
+        "article-title": "A comparative study of DWT, CWT and DCT transformations in ecg arrhythmias classification",
+        "volume": "37",
+        "author": "Khorrami",
+        "year": "2010",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.bspc.2018.08.007_bib0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "11792",
+        "DOI": "10.1016/j.eswa.2012.04.072",
+        "article-title": "Application of principal component analysis to ECG signals for automated diagnosis of cardiac health",
+        "volume": "39",
+        "author": "Martis",
+        "year": "2012",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0095",
+        "article-title": "Genetic algorithm for the optimization of features and neural networks in ECG signals classification",
+        "author": "Li",
+        "year": "2017",
+        "journal-title": "Scientific Reports"
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "152",
+        "DOI": "10.1016/j.bspc.2017.11.010",
+        "article-title": "Feature fusion for imbalanced ECG data analysis",
+        "volume": "41",
+        "author": "Lu",
+        "year": "2018",
+        "journal-title": "Biomed. Signal Process. Control"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.bspc.2018.08.007_bib0105",
+        "doi-asserted-by": "crossref",
+        "first-page": "667",
+        "DOI": "10.1109/TITB.2008.923147",
+        "article-title": "Classification of electrocardiogram signals with Support Vector Machines and Particle Swarm Optimization",
+        "volume": "12",
+        "author": "Melgani",
+        "year": "2008",
+        "journal-title": "IEEE Trans. Inf. Technol. Biomed."
+      },
+      {
+        "issue": "Suppl. C",
+        "key": "10.1016/j.bspc.2018.08.007_bib0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "79",
+        "DOI": "10.1016/j.compbiomed.2013.11.019",
+        "article-title": "Heartbeat classification using disease-specific feature selection",
+        "volume": "46",
+        "author": "Zhang",
+        "year": "2014",
+        "journal-title": "Comput. Biol. Med."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.bspc.2018.08.007_bib0115",
+        "doi-asserted-by": "crossref",
+        "first-page": "339",
+        "DOI": "10.1007/s00034-015-0068-7",
+        "article-title": "A new ECG signal classification based on wpd and apen feature extraction",
+        "volume": "35",
+        "author": "Li",
+        "year": "2016",
+        "journal-title": "Circ. Syst. Signal Process."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.bspc.2018.08.007_bib0120",
+        "doi-asserted-by": "crossref",
+        "first-page": "1187",
+        "DOI": "10.1007/s00034-015-0108-3",
+        "article-title": "Novel ECG signal classification based on KICA nonlinear feature extraction",
+        "volume": "35",
+        "author": "Li",
+        "year": "2016",
+        "journal-title": "Circ. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0125",
+        "series-title": "Ensemble Methods in Machine Learning",
+        "first-page": "1",
+        "author": "Dietterich",
+        "year": "2000"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.bspc.2018.08.007_bib0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "123",
+        "DOI": "10.1007/BF00058655",
+        "article-title": "Bagging predictors",
+        "volume": "24",
+        "author": "Breiman",
+        "year": "1996",
+        "journal-title": "Mach. Learn."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.bspc.2018.08.007_bib0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "119",
+        "DOI": "10.1006/jcss.1997.1504",
+        "article-title": "A decision-theoretic generalization of on-line learning and an application to boosting",
+        "volume": "55",
+        "author": "Freund",
+        "year": "1997",
+        "journal-title": "J. Comput. Syst. Sci."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.bspc.2018.08.007_bib0140",
+        "first-page": "263",
+        "article-title": "Solving multiclass learning problems via error-correcting output codes",
+        "volume": "2",
+        "author": "Dietterich",
+        "year": "1995",
+        "journal-title": "J. Artif. Int. Res."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0145",
+        "series-title": "Multiple Classifier Systems",
+        "first-page": "16",
+        "article-title": "Experiments with classifier combining rules",
+        "author": "Duin",
+        "year": "2000"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.bspc.2018.08.007_bib0150",
+        "doi-asserted-by": "crossref",
+        "first-page": "3858",
+        "DOI": "10.1109/TGRS.2007.898446",
+        "article-title": "Fusion of Support Vector Machines for classification of multisensor data",
+        "volume": "45",
+        "author": "Waske",
+        "year": "2007",
+        "journal-title": "IEEE Trans. Geosci. Remote Sens."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.bspc.2018.08.007_bib0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "226",
+        "DOI": "10.1109/34.667881",
+        "article-title": "On combining classifiers",
+        "volume": "20",
+        "author": "Kittler",
+        "year": "1998",
+        "journal-title": "IEEE Trans. Pattern Anal. Mach. Intell."
+      },
+      {
+        "issue": "23",
+        "key": "10.1016/j.bspc.2018.08.007_bib0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "e215",
+        "DOI": "10.1161/01.CIR.101.23.e215",
+        "article-title": "PhysioBank, PhysioToolkit, and PhysioNet: components of a new research resource for complex physiologic signals",
+        "volume": "101",
+        "author": "Goldberger",
+        "year": "2000",
+        "journal-title": "Circulation"
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0165",
+        "series-title": "Testing and Reporting Performance Results of Cardiac Rhythm and ST Segment Measurement Algorithms",
+        "year": "1998"
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "45",
+        "DOI": "10.1109/EMBC.2013.6609433",
+        "article-title": "Detection of supraventricular and ventricular ectopic beats using a single lead ECG",
+        "author": "de Chazal",
+        "year": "2013",
+        "journal-title": "2013 35th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)"
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0175",
+        "first-page": "209",
+        "article-title": "1d-local binary pattern based feature extraction for classification of epileptic EEG signals",
+        "volume": "243",
+        "author": "Kaya",
+        "year": "2014",
+        "journal-title": "Appl. Math. Comput."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.bspc.2018.08.007_bib0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "273",
+        "DOI": "10.1007/BF00994018",
+        "article-title": "Support-vector networks",
+        "volume": "20",
+        "author": "Cortes",
+        "year": "1995",
+        "journal-title": "Mach. Learn."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0185",
+        "series-title": "Tenth International Workshop on Frontiers in Handwriting Recognition. Université de Rennes 1",
+        "article-title": "“One against one” or “one against all”: which one is better for handwriting recognition with SVMs?",
+        "author": "Milgram",
+        "year": "2006"
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "105",
+        "DOI": "10.1109/CIC.2007.4745432",
+        "article-title": "An ECG classification model based on multilead wavelet transform features",
+        "author": "Soria",
+        "year": "2007",
+        "journal-title": "2007 Computers in Cardiology"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.bspc.2018.08.007_bib0195",
+        "doi-asserted-by": "crossref",
+        "first-page": "37",
+        "DOI": "10.1177/001316446002000104",
+        "article-title": "A coefficient of agreement for nominal scales",
+        "volume": "20",
+        "author": "Cohen",
+        "year": "1960",
+        "journal-title": "Educ. Psychol. Meas."
+      },
+      {
+        "key": "10.1016/j.bspc.2018.08.007_bib0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "777",
+        "DOI": "10.1109/ICMLA.2008.34",
+        "article-title": "Comparison of evaluation metrics in classification applications with imbalanced datasets",
+        "author": "Fatourechi",
+        "year": "2008",
+        "journal-title": "2008 Seventh International Conference on Machine Learning and Applications"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.bspc.2018.08.007_bib0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "804",
+        "DOI": "10.1109/21.376493",
+        "article-title": "A k-nearest neighbor classification rule based on Dempster–Shafer theory",
+        "volume": "25",
+        "author": "Denoeux",
+        "year": "1995",
+        "journal-title": "IEEE Trans. Syst. Man Cybern."
+      }
+    ],
+    "container-title": [
+      "Biomedical Signal Processing and Control"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1746809418301976?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1746809418301976?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2019,
+          1,
+          15
+        ]
+      ],
+      "date-time": "2019-01-15T09:15:31Z",
+      "timestamp": 1547543731000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1746809418301976"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    },
+    "references-count": 41,
+    "alternative-id": [
+      "S1746809418301976"
+    ],
+    "URL": "https://doi.org/10.1016/j.bspc.2018.08.007",
+    "relation": {},
+    "ISSN": [
+      "1746-8094"
+    ],
+    "issn-type": [
+      {
+        "value": "1746-8094",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Heartbeat classification fusing temporal and morphological information of ECGs via ensemble of classifiers",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Biomedical Signal Processing and Control",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.bspc.2018.08.007",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2018 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "status": "metadata_verified"
+}

@@ -1,0 +1,44 @@
+{
+  "key": "chow2015",
+  "doi": "",
+  "url": "https://proceedings.neurips.cc/paper/2015/hash/64223ccf70bbb65a3a4aceac37e21016-Abstract.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "Risk-Sensitive and Robust Decision-Making: a CVaR Optimization Approach",
+  "authors": [
+    "Chow, Yinlam",
+    "Tamar, Aviv",
+    "Mannor, Shie",
+    "Pavone, Marco"
+  ],
+  "date": [
+    "2015"
+  ],
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1, shrink-to-fit=no"
+    ],
+    "citation_title": [
+      "Risk-Sensitive and Robust Decision-Making: a CVaR Optimization Approach"
+    ],
+    "citation_author": [
+      "Chow, Yinlam",
+      "Tamar, Aviv",
+      "Mannor, Shie",
+      "Pavone, Marco"
+    ],
+    "citation_journal_title": [
+      "Advances in Neural Information Processing Systems"
+    ],
+    "citation_volume": [
+      "28"
+    ],
+    "citation_pdf_url": [
+      "https://proceedings.neurips.cc/paper_files/paper/2015/file/64223ccf70bbb65a3a4aceac37e21016-Paper.pdf"
+    ],
+    "citation_publication_date": [
+      "2015"
+    ]
+  }
+}

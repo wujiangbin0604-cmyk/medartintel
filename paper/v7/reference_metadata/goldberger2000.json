@@ -1,0 +1,519 @@
+{
+  "key": "goldberger2000",
+  "doi": "10.1161/01.CIR.101.23.e215",
+  "url": "https://api.crossref.org/works/10.1161%2F01.CIR.101.23.e215",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+  "authors": [
+    "Ary L. Goldberger",
+    "Luis A. N. Amaral",
+    "Leon Glass",
+    "Jeffrey M. Hausdorff",
+    "Plamen Ch. Ivanov",
+    "Roger G. Mark",
+    "Joseph E. Mietus",
+    "George B. Moody",
+    "Chung-Kang Peng",
+    "H. Eugene Stanley"
+  ],
+  "year": 2000,
+  "venue": "Circulation",
+  "volume": "101",
+  "issue": "23",
+  "pages": "",
+  "retrieved_metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T22:25:47Z",
+      "timestamp": 1797027947181,
+      "version": "4.11.3"
+    },
+    "reference-count": 25,
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "issue": "23",
+    "content-domain": {
+      "domain": [
+        "www.ahajournals.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Circulation"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2000,
+          6,
+          13
+        ]
+      ]
+    },
+    "abstract": "<jats:p>\n                    <jats:italic>Abstract</jats:italic>\n                    —The newly inaugurated Research Resource for Complex Physiologic Signals, which was created under the auspices of the National Center for Research Resources of the National Institutes of Health, is intended to stimulate current research and new investigations in the study of cardiovascular and other complex biomedical signals. The resource has 3 interdependent components. PhysioBank is a large and growing archive of well-characterized digital recordings of physiological signals and related data for use by the biomedical research community. It currently includes databases of multiparameter cardiopulmonary, neural, and other biomedical signals from healthy subjects and from patients with a variety of conditions with major public health implications, including life-threatening arrhythmias, congestive heart failure, sleep apnea, neurological disorders, and aging. PhysioToolkit is a library of open-source software for physiological signal processing and analysis, the detection of physiologically significant events using both classic techniques and novel methods based on statistical physics and nonlinear dynamics, the interactive display and characterization of signals, the creation of new databases, the simulation of physiological and other signals, the quantitative evaluation and comparison of analysis methods, and the analysis of nonstationary processes. PhysioNet is an on-line forum for the dissemination and exchange of recorded biomedical signals and open-source software for analyzing them. It provides facilities for the cooperative analysis of data and the evaluation of proposed new algorithms. In addition to providing free electronic access to PhysioBank data and PhysioToolkit software via the World Wide Web (http://www.physionet.org), PhysioNet offers services and training via on-line tutorials to assist users with varying levels of expertise.\n                  </jats:p>",
+    "DOI": "10.1161/01.cir.101.23.e215",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2012,
+          6,
+          11
+        ]
+      ],
+      "date-time": "2012-06-11T20:42:29Z",
+      "timestamp": 1339447349000
+    },
+    "update-policy": "https://doi.org/10.1161/crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12857,
+    "title": [
+      "PhysioBank, PhysioToolkit, and PhysioNet"
+    ],
+    "prefix": "10.1161",
+    "volume": "101",
+    "author": [
+      {
+        "given": "Ary L.",
+        "family": "Goldberger",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luis A. N.",
+        "family": "Amaral",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leon",
+        "family": "Glass",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeffrey M.",
+        "family": "Hausdorff",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Plamen Ch.",
+        "family": "Ivanov",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roger G.",
+        "family": "Mark",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joseph E.",
+        "family": "Mietus",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "George B.",
+        "family": "Moody",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chung-Kang",
+        "family": "Peng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "H. Eugene",
+        "family": "Stanley",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Margret and H.A. Rey Laboratory for Nonlinear Dynamics in Medicine, Beth Israel Deaconess Medical Center/Harvard Medical School, Boston, Mass (A.L.G., J.M.H., J.E.M., C.-K.P); the Center for Polymer Studies and Department of Physics, Boston University, Boston, Mass (L.A.N.A., P.Ch.I., H.E.S.); the Division of Health Sciences and Technology, Harvard University/Massachusetts Institute of Technology, Cambridge, Mass (R.G.M., G.B.M.); and the Centre for Nonlinear Dynamics in Physiology and..."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "276",
+    "reference": [
+      {
+        "key": "e_1_3_2_1_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Glass L Mackey MC. From Clocks to Chaos: The Rhythms of Life. Princeton NJ: Princeton University Press; 1988.",
+        "DOI": "10.1515/9780691221793"
+      },
+      {
+        "key": "e_1_3_2_2_2",
+        "first-page": "80",
+        "volume": "284",
+        "year": "1999",
+        "unstructured": "Service RF. Complex systems: exploring the systems of life. Science.. 1999;284:80–81, 83.",
+        "journal-title": "Science."
+      },
+      {
+        "key": "e_1_3_2_3_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1161/circ.91.3.722"
+      },
+      {
+        "key": "e_1_3_2_4_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1161/circ.96.3.842"
+      },
+      {
+        "key": "e_1_3_2_5_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0378-4371(97)00508-6"
+      },
+      {
+        "key": "e_1_3_2_6_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1161/circ.100.20.2079"
+      },
+      {
+        "key": "e_1_3_2_7_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1152/ajpregu.1998.275.3.R720"
+      },
+      {
+        "key": "e_1_3_2_8_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/20924"
+      },
+      {
+        "key": "e_1_3_2_9_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0140-6736(96)90948-4"
+      },
+      {
+        "key": "e_1_3_2_10_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nm0898-882"
+      },
+      {
+        "key": "e_1_3_2_11_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1209/epl/i1998-00366-3"
+      },
+      {
+        "key": "e_1_3_2_12_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Moody GB Mark RG. The MIT-BIH arrhythmia database on CD-ROM and software for use with it. Computers Cardiol. 1990;185–188.",
+        "DOI": "10.1109/CIC.1990.144205"
+      },
+      {
+        "key": "e_1_3_2_13_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Moody GB Mark RG. A database to support development and evaluation of intelligent intensive care monitoring. Computers Cardiol. 1996;657–660.",
+        "DOI": "10.1109/CIC.1996.542622"
+      },
+      {
+        "key": "e_1_3_2_14_2",
+        "unstructured": "Moody GB Feldman CL Bailey JJ. Standards and applicable databases for long-term ECG monitoring. J Electrocardiol. 1993;26(suppl):151–155."
+      },
+      {
+        "key": "e_1_3_2_15_2",
+        "first-page": "S5",
+        "volume": "53",
+        "year": "1998",
+        "unstructured": "Rockwell RC, Abeles RP. Sharing and archiving data is fundamental to scientific progress. J Gerontol B Psychol Sci Soc Sci. 1998;53:S5–S8. Editorial.",
+        "journal-title": "J Gerontol B Psychol Sci Soc Sci"
+      },
+      {
+        "key": "e_1_3_2_16_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1126/science.285.5436.2045"
+      },
+      {
+        "key": "e_1_3_2_17_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1126/science.7992048"
+      },
+      {
+        "key": "e_1_3_2_18_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1540-8167.1999.tb00683.x"
+      },
+      {
+        "key": "e_1_3_2_19_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1161/res.67.4.2208611"
+      },
+      {
+        "key": "e_1_3_2_20_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1161/circ.99.21.2819"
+      },
+      {
+        "key": "e_1_3_2_21_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1540-8167.1999.tb00281.x"
+      },
+      {
+        "key": "e_1_3_2_22_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1161/res.72.1.8417837"
+      },
+      {
+        "key": "e_1_3_2_23_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/32170"
+      },
+      {
+        "key": "e_1_3_2_24_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1161/circ.98.16.1688"
+      },
+      {
+        "key": "e_1_3_2_25_2",
+        "first-page": "617",
+        "volume": "391",
+        "year": "1998",
+        "unstructured": "Time to withdraw an undesirable privilege? Nature. 1998;391:617. Editorial.",
+        "journal-title": "Nature"
+      }
+    ],
+    "container-title": [
+      "Circulation"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.ahajournals.org/doi/full/10.1161/01.CIR.101.23.e215",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          30
+        ]
+      ],
+      "date-time": "2025-03-30T16:13:27Z",
+      "timestamp": 1743351207000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.ahajournals.org/doi/10.1161/01.CIR.101.23.e215"
+      }
+    },
+    "subtitle": [
+      "Components of a New Research Resource for Complex Physiologic Signals"
+    ],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          6,
+          13
+        ]
+      ]
+    },
+    "references-count": 25,
+    "journal-issue": {
+      "issue": "23",
+      "published-print": {
+        "date-parts": [
+          [
+            2000,
+            6,
+            13
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1161/01.CIR.101.23.e215"
+    ],
+    "URL": "https://doi.org/10.1161/01.cir.101.23.e215",
+    "relation": {
+      "is-referenced-by": [
+        {
+          "id-type": "doi",
+          "id": "10.1186/s13054-024-04926-y",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.1007/s13246-026-01699-2",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.1007/s13755-025-00367-1",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.1007/s44174-025-00378-2",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.1007/s10439-026-04211-9",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.1007/s44163-025-00292-y",
+          "asserted-by": "object"
+        },
+        {
+          "id-type": "doi",
+          "id": "10.1186/s40537-025-01126-5",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "0009-7322",
+      "1524-4539"
+    ],
+    "issn-type": [
+      {
+        "value": "0009-7322",
+        "type": "print"
+      },
+      {
+        "value": "1524-4539",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2000,
+          6,
+          13
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2000-06-13",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "status": "metadata_verified"
+}

@@ -1,0 +1,22 @@
+{
+  "default_run_properties": [
+    {
+      "rFonts": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "hAnsi": "Times New Roman",
+        "cs": "Times New Roman"
+      }
+    },
+    {
+      "lang": {
+        "val": "en-US",
+        "eastAsia": "zh-CN",
+        "bidi": "ar-SA"
+      }
+    }
+  ],
+  "header_parts_preserved": true,
+  "native_parity_if_field_preserved": true,
+  "footer_fields_centered": true
+}

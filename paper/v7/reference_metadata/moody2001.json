@@ -1,0 +1,262 @@
+{
+  "key": "moody2001",
+  "doi": "10.1109/51.932724",
+  "url": "https://api.crossref.org/works/10.1109%2F51.932724",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "title": "The impact of the MIT-BIH Arrhythmia Database",
+  "authors": [
+    "G.B. Moody",
+    "R.G. Mark"
+  ],
+  "year": 2001,
+  "venue": "IEEE Engineering in Medicine and Biology Magazine",
+  "volume": "20",
+  "issue": "3",
+  "pages": "45-50",
+  "retrieved_metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T21:20:23Z",
+      "timestamp": 1797024023824,
+      "version": "4.11.3"
+    },
+    "reference-count": 14,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2001,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2001-01-01T00:00:00Z",
+          "timestamp": 978307200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Eng. Med. Biol. Mag."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "DOI": "10.1109/51.932724",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          8,
+          24
+        ]
+      ],
+      "date-time": "2002-08-24T14:32:16Z",
+      "timestamp": 1030199536000
+    },
+    "page": "45-50",
+    "source": "Crossref",
+    "is-referenced-by-count": 4484,
+    "title": [
+      "The impact of the MIT-BIH Arrhythmia Database"
+    ],
+    "prefix": "10.1109",
+    "volume": "20",
+    "author": [
+      {
+        "given": "G.B.",
+        "family": "Moody",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "R.G.",
+        "family": "Mark",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1126/science.134.3486.1214"
+      },
+      {
+        "key": "ref2",
+        "article-title": "Performance measures for arrhythmia detectors",
+        "volume-title": "Computers in Cardiology 1980.",
+        "author": "Schluter",
+        "year": "1981"
+      },
+      {
+        "key": "ref3",
+        "first-page": "205",
+        "article-title": "An annotated ECG database for evaluating arrhythmia detectors",
+        "volume-title": "Frontiers of Engineering in Health Care-1982, Proc. 4th Annu. Conf. IEEE EMBS.",
+        "author": "Mark"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CIC.1990.144205"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/51.932728"
+      },
+      {
+        "key": "ref6",
+        "first-page": "71",
+        "article-title": "How can we predict real-world performance of an arrhythmia detector?",
+        "volume-title": "Computers in Cardiology 1983.",
+        "author": "Moody",
+        "year": "1984"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-94-009-6012-1_26"
+      },
+      {
+        "key": "ref8",
+        "volume-title": "Testing and Reporting Performance Results of Ventricular Arrhythmia Detection Algorithms [AAMI ECAR]. Assoc. for the Advancement of Medical Instrumentation",
+        "year": "1987"
+      },
+      {
+        "key": "ref9",
+        "year": "1998",
+        "journal-title": "American National Standard for Ambulatory Electrocardiographs. AAMI/ANSI Standard EC38:1998"
+      },
+      {
+        "key": "ref10",
+        "year": "1998",
+        "journal-title": "American National Standard for Testing and Reporting Performance Results of Cardiac Rhythm and ST Segment Measurement Algorithms. AAMI/ANSI Standard EC57:1998"
+      },
+      {
+        "key": "ref11",
+        "first-page": "151",
+        "article-title": "Standards and applicable databases for long-term ECG monitoring",
+        "volume": "26",
+        "author": "Moody",
+        "year": "1993",
+        "journal-title": "J. Electrocardiology"
+      },
+      {
+        "key": "ref12",
+        "first-page": "263",
+        "article-title": "Development, distribution, and use of the American Heart Association database for ventricular arrhythmia detector evaluation",
+        "volume-title": "Computers in Cardiology 1980.",
+        "author": "Hermes",
+        "year": "1981"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CIC.1990.144191"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CIC.1998.731793"
+      }
+    ],
+    "container-title": [
+      "IEEE Engineering in Medicine and Biology Magazine"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx5/51/20186/00932724.pdf?arnumber=932724",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          17
+        ]
+      ],
+      "date-time": "2025-04-17T02:05:14Z",
+      "timestamp": 1744855514000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://ieeexplore.ieee.org/document/932724/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "references-count": 14,
+    "journal-issue": {
+      "issue": "3"
+    },
+    "URL": "https://doi.org/10.1109/51.932724",
+    "relation": {},
+    "ISSN": [
+      "0739-5175"
+    ],
+    "issn-type": [
+      {
+        "value": "0739-5175",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    }
+  },
+  "status": "metadata_verified"
+}

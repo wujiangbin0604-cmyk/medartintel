@@ -1,0 +1,102 @@
+{
+  "key": "sundararajan2017",
+  "doi": "",
+  "url": "https://proceedings.mlr.press/v70/sundararajan17a.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "Axiomatic Attribution for Deep Networks",
+  "authors": [
+    "Mukund Sundararajan",
+    "Ankur Taly",
+    "Qiqi Yan"
+  ],
+  "date": [
+    "2017/07/17"
+  ],
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "Axiomatic Attribution for Deep NetworksMukund Sundararajan, Ankur Taly, Qiqi YanWe study the problem of attributing the prediction of a deep networ..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "Axiomatic Attribution for Deep Networks"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v70/sundararajan17a.html"
+    ],
+    "citation_pdf_url": [
+      "http://proceedings.mlr.press/v70/sundararajan17a/sundararajan17a.pdf"
+    ],
+    "citation_firstpage": [
+      "3319"
+    ],
+    "citation_lastpage": [
+      "3328"
+    ],
+    "citation_author": [
+      "Mukund Sundararajan",
+      "Ankur Taly",
+      "Qiqi Yan"
+    ],
+    "citation_publication_date": [
+      "2017/07/17"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "Axiomatic Attribution for Deep Networks"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "We study the problem of attributing the prediction of a deep network to its input features, a problem previously studied by several other works. We identify ..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v70/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "Axiomatic Attribution for Deep Networks"
+    ],
+    "og:description": [
+      "We study the problem of attributing the prediction of a deep network to its input features, a problem previously studied by several other works. We identify two fundamental axioms—Sensitivity and I..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2017-07-17T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v70/sundararajan17a.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v70/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  }
+}

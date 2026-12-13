@@ -1,0 +1,325 @@
+{
+  "key": "dechazal2004",
+  "doi": "10.1109/TBME.2004.827359",
+  "url": "https://api.crossref.org/works/10.1109%2FTBME.2004.827359",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "title": "Automatic Classification of Heartbeats Using ECG Morphology and Heartbeat Interval Features",
+  "authors": [
+    "P. deChazal",
+    "M. O'Dwyer",
+    "R.B. Reilly"
+  ],
+  "year": 2004,
+  "venue": "IEEE Transactions on Biomedical Engineering",
+  "volume": "51",
+  "issue": "7",
+  "pages": "1196-1206",
+  "retrieved_metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T17:28:24Z",
+      "timestamp": 1797010104844,
+      "version": "4.11.3"
+    },
+    "reference-count": 23,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "7",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2004,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2004-07-01T00:00:00Z",
+          "timestamp": 1088640000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Trans. Biomed. Eng."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2004,
+          7
+        ]
+      ]
+    },
+    "DOI": "10.1109/tbme.2004.827359",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2004,
+          6,
+          21
+        ]
+      ],
+      "date-time": "2004-06-21T15:00:43Z",
+      "timestamp": 1087830043000
+    },
+    "page": "1196-1206",
+    "source": "Crossref",
+    "is-referenced-by-count": 1373,
+    "title": [
+      "Automatic Classification of Heartbeats Using ECG Morphology and Heartbeat Interval Features"
+    ],
+    "prefix": "10.1109",
+    "volume": "51",
+    "author": [
+      {
+        "given": "P.",
+        "family": "deChazal",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "O'Dwyer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "R.B.",
+        "family": "Reilly",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref1",
+        "volume-title": "The Only EKG Book You’ll Ever Need",
+        "author": "Thaler",
+        "year": "1999"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.740880"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1540-8159.1994.tb02398.x"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF02518922"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0141-5425(89)90067-8"
+      },
+      {
+        "key": "ref6",
+        "volume-title": "Arrhythmias",
+        "author": "Kastor",
+        "year": "1994"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/51.376755"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IEMBS.1990.691837"
+      },
+      {
+        "key": "ref9",
+        "first-page": "66",
+        "article-title": "Applications of artificial neural networks for ECG signal detection and classification",
+        "volume": "26",
+        "author": "Hu",
+        "year": "1993",
+        "journal-title": "J. Electrocardiol."
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.959322"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.623058"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.846677"
+      },
+      {
+        "key": "ref13",
+        "volume-title": "American National Standard",
+        "year": "1998"
+      },
+      {
+        "key": "ref15",
+        "volume-title": "MIT-BIH Arrhythmia Database",
+        "author": "Mark",
+        "year": "1997"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/cbmr.1994.1006"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CIC.1997.647889"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/CBO9780511812651"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1155/S1110865702206150"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1067/mod.2000.109032"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/oso/9780198538493.001.0001"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CIC.1997.647890"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.740882"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.771194"
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Biomedical Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx5/10/29004/01306572.pdf?arnumber=1306572",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          20
+        ]
+      ],
+      "date-time": "2025-03-20T07:56:43Z",
+      "timestamp": 1742457403000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://ieeexplore.ieee.org/document/1306572/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          7
+        ]
+      ]
+    },
+    "references-count": 23,
+    "journal-issue": {
+      "issue": "7",
+      "published-print": {
+        "date-parts": [
+          [
+            2004,
+            7
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1109/tbme.2004.827359",
+    "relation": {},
+    "ISSN": [
+      "0018-9294"
+    ],
+    "issn-type": [
+      {
+        "value": "0018-9294",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2004,
+          7
+        ]
+      ]
+    }
+  },
+  "status": "metadata_verified"
+}

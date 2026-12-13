@@ -1,0 +1,104 @@
+{
+  "key": "kornblith2019",
+  "doi": "",
+  "url": "https://proceedings.mlr.press/v97/kornblith19a.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "Similarity of Neural Network Representations Revisited",
+  "authors": [
+    "Simon Kornblith",
+    "Mohammad Norouzi",
+    "Honglak Lee",
+    "Geoffrey Hinton"
+  ],
+  "date": [
+    "2019/05/24"
+  ],
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "Similarity of Neural Network Representations RevisitedSimon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey HintonRecent work has sought to..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "Similarity of Neural Network Representations Revisited"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v97/kornblith19a.html"
+    ],
+    "citation_pdf_url": [
+      "http://proceedings.mlr.press/v97/kornblith19a/kornblith19a.pdf"
+    ],
+    "citation_firstpage": [
+      "3519"
+    ],
+    "citation_lastpage": [
+      "3529"
+    ],
+    "citation_author": [
+      "Simon Kornblith",
+      "Mohammad Norouzi",
+      "Honglak Lee",
+      "Geoffrey Hinton"
+    ],
+    "citation_publication_date": [
+      "2019/05/24"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "Similarity of Neural Network Representations Revisited"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "Recent work has sought to understand the behavior of neural networks by comparing representations between layers and between different trained models. We exa..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v97/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "Similarity of Neural Network Representations Revisited"
+    ],
+    "og:description": [
+      "Recent work has sought to understand the behavior of neural networks by comparing representations between layers and between different trained models. We examine methods for comparing neural networ..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2019-05-24T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v97/kornblith19a.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v97/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  }
+}

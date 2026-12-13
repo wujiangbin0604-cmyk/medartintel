@@ -1,0 +1,42 @@
+{
+  "key": "shim2018",
+  "doi": "",
+  "url": "https://proceedings.neurips.cc/paper/2018/hash/e5841df2166dd424a57127423d276bbe-Abstract.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "Joint Active Feature Acquisition and Classification with Variable-Size Set Encoding",
+  "authors": [
+    "Shim, Hajin",
+    "Hwang, Sung Ju",
+    "Yang, Eunho"
+  ],
+  "date": [
+    "2018"
+  ],
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1, shrink-to-fit=no"
+    ],
+    "citation_title": [
+      "Joint Active Feature Acquisition and Classification with Variable-Size Set Encoding"
+    ],
+    "citation_author": [
+      "Shim, Hajin",
+      "Hwang, Sung Ju",
+      "Yang, Eunho"
+    ],
+    "citation_journal_title": [
+      "Advances in Neural Information Processing Systems"
+    ],
+    "citation_volume": [
+      "31"
+    ],
+    "citation_pdf_url": [
+      "https://proceedings.neurips.cc/paper_files/paper/2018/file/e5841df2166dd424a57127423d276bbe-Paper.pdf"
+    ],
+    "citation_publication_date": [
+      "2018"
+    ]
+  }
+}

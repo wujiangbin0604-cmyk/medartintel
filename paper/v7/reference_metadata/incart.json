@@ -1,0 +1,19 @@
+{
+  "key": "incart",
+  "doi": "",
+  "url": "https://physionet.org/content/incartdb/1.0.0/",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "St Petersburg INCART 12-lead Arrhythmia Database v1.0.0",
+  "authors": [],
+  "date": [],
+  "metadata": {
+    "description": [
+      "Annotated ECG recordings extracted from 32 Holter records."
+    ],
+    "viewport": [
+      "width=device-width, initial-scale=1.0"
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="852.48pt" height="435.268125pt" viewBox="0 0 852.48 435.268125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T22:31:55.083373</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 435.268125 
+L 852.48 435.268125 
+L 852.48 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.616 198.8364 
+L 258.624 198.8364 
+Q 263.28 198.8364 263.28 194.91528 
+L 263.28 103.42248 
+Q 263.28 99.50136 258.624 99.50136 
+L 19.616 99.50136 
+Q 14.96 99.50136 14.96 103.42248 
+L 14.96 194.91528 
+Q 14.96 198.8364 19.616 198.8364 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 298.976 198.8364 
+L 537.984 198.8364 
+Q 542.64 198.8364 542.64 194.91528 
+L 542.64 103.42248 
+Q 542.64 99.50136 537.984 99.50136 
+L 298.976 99.50136 
+Q 294.32 99.50136 294.32 103.42248 
+L 294.32 194.91528 
+Q 294.32 198.8364 298.976 198.8364 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 578.336 198.8364 
+L 817.344 198.8364 
+Q 822 198.8364 822 194.91528 
+L 822 103.42248 
+Q 822 99.50136 817.344 99.50136 
+L 578.336 99.50136 
+Q 573.68 99.50136 573.68 103.42248 
+L 573.68 194.91528 
+Q 573.68 198.8364 578.336 198.8364 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 19.616 362.2164 
+L 258.624 362.2164 
+Q 263.28 362.2164 263.28 358.29528 
+L 263.28 266.80248 
+Q 263.28 262.88136 258.624 262.88136 
+L 19.616 262.88136 
+Q 14.96 262.88136 14.96 266.80248 
+L 14.96 358.29528 
+Q 14.96 362.2164 19.616 362.2164 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 298.976 362.2164 
+L 537.984 362.2164 
+Q 542.64 362.2164 542.64 358.29528 
+L 542.64 266.80248 
+Q 542.64 262.88136 537.984 262.88136 
+L 298.976 262.88136 
+Q 294.32 262.88136 294.32 266.80248 
+L 294.32 358.29528 
+Q 294.32 362.2164 298.976 362.2164 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 578.336 362.2164 
+L 817.344 362.2164 
+Q 822 362.2164 822 358.29528 
+L 822 266.80248 
+Q 822 262.88136 817.344 262.88136 
+L 578.336 262.88136 
+Q 573.68 262.88136 573.68 266.80248 
+L 573.68 358.29528 
+Q 573.68 362.2164 578.336 362.2164 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #f1f5f6; stroke: #416274; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 266.833762 151.78296 
+Q 278.802071 151.78296 289.428739 151.78296 
+" clip-path="url(#p6b98d9f930)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 284.228739 149.18296 
+L 289.428739 151.78296 
+L 284.228739 154.38296 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 546.193762 151.78296 
+Q 558.162071 151.78296 568.788739 151.78296 
+" clip-path="url(#p6b98d9f930)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 563.588739 149.18296 
+L 568.788739 151.78296 
+L 563.588739 154.38296 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 418.48 235.475641 
+Q 418.48 249.160428 418.48 261.503573 
+" clip-path="url(#p6b98d9f930)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 421.08 256.303573 
+L 418.48 261.503573 
+L 415.88 256.303573 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 290.766238 315.16296 
+Q 278.797929 315.16296 268.171261 315.16296 
+" clip-path="url(#p6b98d9f930)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 273.371261 317.76296 
+L 268.171261 315.16296 
+L 273.371261 312.56296 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 697.84 378.514991 
+Q 697.84 373.000044 697.84 368.826738 
+" clip-path="url(#p6b98d9f930)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 695.24 374.026738 
+L 697.84 368.826738 
+L 700.44 374.026738 
+z
+" clip-path="url(#p6b98d9f930)" style="fill: #476474; stroke: #476474; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 697.84 202.104 
+L 697.84 233.47296 
+L 418.48 233.47296 
+" clip-path="url(#p6b98d9f930)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 139.12 365.484 
+L 139.12 380.51496 
+L 697.84 380.51496 
+" clip-path="url(#p6b98d9f930)" style="fill: none; stroke: #476474; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="139.12" y="136.03203" transform="rotate(-0 139.12 136.03203)">信息与表征</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(71.12 160.74165)">波形形态 / 历史RR</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(91.12 183.14165)">患者独立输入</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="418.48" y="136.03203" transform="rotate(-0 418.48 136.03203)">分类与可靠性</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(358.48 160.7104)">类别差异 / 校准</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(346.48 183.1104)">覆盖率与选择性风险</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="697.84" y="136.03203" transform="rotate(-0 697.84 136.03203)">自主证据获取</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(609.84 160.7104)">状态 / 合法工具 / 成本</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(617.84 183.14165)">有限预算中的序贯决策</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="139.12" y="299.41203" transform="rotate(-0 139.12 299.41203)">策略知识分析</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(59.12 324.05915)">探针 / 干预 / 稳定性</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(75.12 346.5529)">跨患者与队列迁移</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="418.48" y="299.41203" transform="rotate(-0 418.48 299.41203)">LLM协同与经验</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(342.48 324.12165)">任务解析 / 事实组织</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(354.48 346.45915)">候选经验独立验证</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 18px; font-family: 'SimSun'; text-anchor: middle" x="697.84" y="299.41203" transform="rotate(-0 697.84 299.41203)">可复现研究载体</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(621.84 324.0904)">冻结工件 / 患者统计</text>
+    <text style="font-size: 16px; font-family: 'SimSun'" transform="translate(633.84 346.4904)">平台追溯与可视化</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 21px; font-family: 'SimSun'; text-anchor: middle" x="426.24" y="25.246875" transform="rotate(-0 426.24 25.246875)">心电智能分析的统一研究路线</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 13px; font-family: 'SimSun'; text-anchor: middle" x="426.24" y="426.24" transform="rotate(-0 426.24 426.24)">示意图；实证结论分别由分类、RL、协同与经验研究的独立协议支持。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6b98d9f930">
+   <rect x="7.2" y="71.4" width="838.08" height="326.76"/>
+  </clipPath>
+ </defs>
+</svg>

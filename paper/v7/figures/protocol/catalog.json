@@ -1,0 +1,2093 @@
+{
+  "protocol": "NSVF",
+  "figures": [
+    {
+      "id": "nsvf_performance_cost",
+      "title": "NSVF成本、接受Macro-F1与覆盖率",
+      "protocol": "NSVF",
+      "replaces": "V2_Fig22",
+      "png": "paper/v7/figures/protocol/nsvf_performance_cost.png",
+      "svg": "paper/v7/figures/protocol/nsvf_performance_cost.svg",
+      "csv": "paper/v7/figures/protocol/nsvf_performance_cost.csv",
+      "source_sha256": {
+        "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210\\results\\rl_agent\\formal_summary\\method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed"
+      },
+      "filter": "method_outer_seed.csv: protocol=nsvf; selected eleven methods; status=Completed; 135 rows.",
+      "aggregation": "Small points are raw run rows; large points and coverage bars are equal-run arithmetic means. Macro-F1 excludes undefined runs only; coverage retains all runs. No NSV rows and no patient-level confidence interval.",
+      "caption_suggestion": "NSVF正式外层评价的性能—成本分布及原生覆盖率。小点为单次外层—种子运行，大点为方法运行均值；固定方法5次、学习策略25次。右图覆盖率以每次运行全部外层心拍为分母。CVaR推理策略的接受Macro-F1仅1/25次具有定义，未定义值不补零。",
+      "groupby": [
+        "method"
+      ],
+      "display_values": [
+        {
+          "method": "B01_LR",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.2759908318484189,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 1.0,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.5129940334353152,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.019999999999999997,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.5589821003059456,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "B02_RF",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4209216139474691,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 1.0,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.10758578208696097,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.039999999999999994,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.6372426537391173,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "B03_CNN",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.37503532418515817,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 1.0,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.38338686778184144,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.07999999999999999,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.2301606033455244,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "B04_Fusion",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.442586804652579,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 1.0,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.26495953216079726,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.15,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.05512140351760804,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "B08_Rule",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.37924115525355073,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.8207287876363534,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.3255725351964515,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.12670606297788808,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.22251605250708928,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "B09_Greedy",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.3501518950455268,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.19949447375736598,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.302269311965629,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.3057791608268004,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.4633037436385242,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "B10_Supervised",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4704643822600241,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.8421550117239892,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.1087239532608983,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.32148401060339565,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.207709924738488,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "M_cvar_qr_dqn",
+          "row_count": 25,
+          "macro_f1": {
+            "mean": 0.4997081001848372,
+            "valid_rows": 1
+          },
+          "coverage": {
+            "mean": 0.004624264624264624,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": 0.00048007681228996637,
+            "valid_rows": 1
+          },
+          "average_tool_cost": {
+            "mean": 0.006376752000408527,
+            "valid_rows": 25
+          },
+          "mean_reward": {
+            "mean": -0.30037186799552446,
+            "valid_rows": 25
+          }
+        },
+        {
+          "method": "M_double_dqn",
+          "row_count": 25,
+          "macro_f1": {
+            "mean": 0.46747513827160836,
+            "valid_rows": 25
+          },
+          "coverage": {
+            "mean": 0.6841860805249412,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": 0.22161392600001278,
+            "valid_rows": 25
+          },
+          "average_tool_cost": {
+            "mean": 0.21591620512152962,
+            "valid_rows": 25
+          },
+          "mean_reward": {
+            "mean": -0.0543168951613516,
+            "valid_rows": 25
+          }
+        },
+        {
+          "method": "M_dqn",
+          "row_count": 25,
+          "macro_f1": {
+            "mean": 0.47215148334989243,
+            "valid_rows": 25
+          },
+          "coverage": {
+            "mean": 0.7011654505586504,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": 0.2011772570590482,
+            "valid_rows": 25
+          },
+          "average_tool_cost": {
+            "mean": 0.24147174206066047,
+            "valid_rows": 25
+          },
+          "mean_reward": {
+            "mean": -0.05507619851067176,
+            "valid_rows": 25
+          }
+        },
+        {
+          "method": "M_qr_dqn",
+          "row_count": 25,
+          "macro_f1": {
+            "mean": 0.44554646258240493,
+            "valid_rows": 25
+          },
+          "coverage": {
+            "mean": 0.4748899232001315,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": 0.253196680384314,
+            "valid_rows": 25
+          },
+          "average_tool_cost": {
+            "mean": 0.16429239206700955,
+            "valid_rows": 25
+          },
+          "mean_reward": {
+            "mean": -0.1667038009661341,
+            "valid_rows": 25
+          }
+        }
+      ],
+      "limitations": "Axes combine conditional classification quality with cost; coverage must be read jointly. Repeated seeds share the same 37 patient groups. The CVaR main-table arm changes inference, not training.",
+      "csv_rows": 135,
+      "width_inches": 6.35,
+      "height_inches": 4.6,
+      "minimum_text_pt": 8.7,
+      "all_text_inside_canvas": true,
+      "raw_experiments_unchanged": true,
+      "output_sha256": {
+        "png": "1ba8cd1fc088ec32151ce9036c334b91f80d544f300e355829bef481a8b0e2e2",
+        "svg": "13f88fb2d1c1484e9c9008b07f142a258b53626e40ee3c703f0f8c33ff660951",
+        "csv": "5e96975bc034bd4b39fe8d5cc1310769f1a5f257974a1dc5b617d373afe15ccc"
+      }
+    },
+    {
+      "id": "nsvf_ablation",
+      "title": "NSVF独立重训消融",
+      "protocol": "NSVF",
+      "replaces": "V2_Fig25",
+      "png": "paper/v7/figures/protocol/nsvf_ablation.png",
+      "svg": "paper/v7/figures/protocol/nsvf_ablation.svg",
+      "csv": "paper/v7/figures/protocol/nsvf_ablation.csv",
+      "source_sha256": {
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A00_full\\evaluation\\metrics.json": "cd15bd3ff349b381025d2e82edd77c6b8ff7d9abca3590be7deb27b5f4309d36",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A01_without_RR_seed42\\evaluation\\metrics.json": "7dbf95646e998fba7592c3f8b5097cbaab84f25cc04f7047d03a8d32c40d4a07",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "146f08a5490cc686ca45dbdcf8194e370cc09a9e466def520099a9dd36e7b8dd",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A03_without_quality_seed42\\evaluation\\metrics.json": "e2e5794f940c4a9a2b2fe958790874b3016c31167dec7644dc1e05b1df60098a",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A04_without_morphology_seed42\\evaluation\\metrics.json": "f9c9146d04334aa892549a6d1a12f8840f8bdb8bd7452146d003c7221ec591b1",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A05_without_cost_seed42\\evaluation\\metrics.json": "ca58a1fb3b9114f35b54d5eafa5c381668822495f458a3bf8f28b78073a63608",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A06_without_abstention_seed42\\evaluation\\metrics.json": "09c20f282d686ccc1fe7e83b110bb932b1d20edc2d55721e76b2a436728f9a8d",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "21276d04a6f3c24c696cf754983f817043b07119af775915d0914bf627a8b391",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "4b9369fa0ee84a774805230233ce21c80fe5517cce24ab3ef7c95b03f93a92e5",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "c7f81f8bcdcf930aec277aff25943475faa496329fbc25f93cf1dfe311b82298",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A10_fixed_order\\evaluation\\metrics.json": "38f83dada1e4a4bbfc3acdb93d64716dacc83a25dd68bfdff3266b3effc2470a",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A11_single_classifier_seed42\\evaluation\\metrics.json": "df827b800b1eebd66f69719e06d26d8485e7081125efb5b10605ac1b5f75bb1a",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "f9a4cdab66c8645f24850835605a8786c0c7f356e93dcd9261eb5e94be0ec1e9",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A00_full\\evaluation\\metrics.json": "957f315ab47323a387f901aa9596978834c9c8c6bd3c067fcdf90aff059fd7a1",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A01_without_RR_seed42\\evaluation\\metrics.json": "9b749975f9b460af68b72911ad8154095386320510c9412d118a4f36046a79ff",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "0f2567d38eda621764dc3cb85e121b4b6b52a6ec8a75b5f1d60e3562b3db3132",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A03_without_quality_seed42\\evaluation\\metrics.json": "f72ba364d049308ac44c3ebe193a0a6111681f1432655b9566fd042aa3c55731",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A04_without_morphology_seed42\\evaluation\\metrics.json": "0bd7bc2a7b7d075945105bf425e3a8428bc6b81f0cc102538668046230252879",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A05_without_cost_seed42\\evaluation\\metrics.json": "475d721994bb28341b079bab00b96294578c19c6a9269f3dbb7901303a03dca5",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A06_without_abstention_seed42\\evaluation\\metrics.json": "82532900af3d35c6a4f8316efcf31cad38e12c0cba12481e28f3a1f877b43b78",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "b81764c129a6e7fc08d182947df5ce7279eeb4577143368faada81c23dd332c5",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "f8c7c476df7a6ab0bc4c12e09b0ff7906db2f42ddf464be10b5217d42337cd0c",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "8f5197c6a035caaa885a86b09659cc3e56bbd40375ed98dcb64a8bf0985a1cce",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A10_fixed_order\\evaluation\\metrics.json": "7a7c156d28af1f766670b324f99775c2f415717f612b14eb295ebf93de5086f1",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A11_single_classifier_seed42\\evaluation\\metrics.json": "7fcb41dccb1f93b2a9dec35c463720162260b840fc1669afda43b966eb068d68",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "128c5f5d8a248e737beec3761808132d7cd3becba3250b2706c803c49548351a",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A00_full\\evaluation\\metrics.json": "4eea4c6c8cc7f9586522ea315346739eee0b0ead486f82c3f716ef4d22189842",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A01_without_RR_seed42\\evaluation\\metrics.json": "2d31a2d190151893ec0b60e723eee353270fe58dbf953fb45401ab1c820984c3",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "104cc00d89af971c37f1aadf8e9c838b3a2817fba2ac0cf9a8d45efd47f7d367",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A03_without_quality_seed42\\evaluation\\metrics.json": "6f56aff2bdaa8189f01cdbb2a1775547431ebadc981bb63723ccda32120f0e4a",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A04_without_morphology_seed42\\evaluation\\metrics.json": "f918edf26b3b5a5e72defa9b919353d21d0977a06405897f468b724f7c0e5dfa",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A05_without_cost_seed42\\evaluation\\metrics.json": "3afbb9d676daecb1a5586031c69a01bda9dda147dc6ce87f721c5e35e884a69b",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A06_without_abstention_seed42\\evaluation\\metrics.json": "77b17801c5dbf4c0fe9056498b946b675526279141527e9554c13ab634fd269a",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "572eadf0bc25f5b9c443426819ee6c49632e5a96508aa216025842d24d0b8c79",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "4b4129002a29b7f60f12aa0421c0df405e45b5b67dc14db6f0a520fae0346811",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "741951975bbc5c96788ca73e3bfdcbce4b61edbc2f8b229a6183ca9beb2b5bbe",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A10_fixed_order\\evaluation\\metrics.json": "437c6fe03ed7bdf492117b1ea5db9cb0ea1343facd41987adb40312955bee803",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A11_single_classifier_seed42\\evaluation\\metrics.json": "07e2b54c9cf85322bad582740d3f5a8c8abb19fcea720e66d9dcb650d0d17492",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "a831d6b2a5e3db32486587fdc8ccd91da848dd9406bcfef1345750dd33566581",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A00_full\\evaluation\\metrics.json": "177e3e5aaf57e8d567219a72e120c12331a25b4bead94714cb13d684824e3772",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A01_without_RR_seed42\\evaluation\\metrics.json": "57b8e2051cb8a9509fe37261cbb41b6d9d06a2b53da801775beac3cf265d3ef9",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "6ac1294d4c9f52c8d4284c11a057c2a75d90cb45e2f5d63ffea42880faf1265d",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A03_without_quality_seed42\\evaluation\\metrics.json": "a42907ab887b1166c838de872b19ba449e9d01f47c63c788eec676479475559b",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A04_without_morphology_seed42\\evaluation\\metrics.json": "f55af7a1faa413ecd2d439f0ab8b3459e168786ba91c5eb315f34e5e338964ab",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A05_without_cost_seed42\\evaluation\\metrics.json": "32d2721e65790cfdd6a47b10af4cb41dd48cd837dddf3ae1c054020eb5bee18c",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A06_without_abstention_seed42\\evaluation\\metrics.json": "fdd9e4604c5f4bb7e92cfac326a537a8bf8457e1bf66c743ed4716de57a64d41",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "64c07f8886b898d785d25af65376818ada91372950d1b6a3a11b09562903b177",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "7542279fc9a89fceca56dc0b3ca5169492a4c83085b8db80e604da5d7d3444ce",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "505ecd81ca344c69261f14a527376384ce0750c2cf0208a76c92e4591ea222f6",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A10_fixed_order\\evaluation\\metrics.json": "993c7e88f2a5d1aed541fedb772cc1c92c23c00bbc79fd1bab62592839ae5ab3",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A11_single_classifier_seed42\\evaluation\\metrics.json": "d77e93594b4d00a2ed0683075aa7d54ef4b1b707fbd4cc869b40b9caed7bd5a1",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "9761589150e4b53723571da0a2bb1b3c06ebb49ff0fa25d788e85e65e1b16a8b",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A00_full\\evaluation\\metrics.json": "8c4e32cfa0d75092bf98a71e352288ee8abf86ebbf63bc5c2449da88b9af16e6",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A01_without_RR_seed42\\evaluation\\metrics.json": "8c0509025aef4ae0447f0a834b25c825b9a36232f6950ee63a13c6b6826b221c",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "ccf52f577992dc53249b50c5ce3446e666f0917a0e0613d3c5beeacbecdb5009",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A03_without_quality_seed42\\evaluation\\metrics.json": "4c3aeaa47be8ffd9f8827f5e71ea18e4a07fa6852ae4ee7313903a786df234b6",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A04_without_morphology_seed42\\evaluation\\metrics.json": "725e618aa6bbd2052ef5db6e61a1ccfd11e62ab32b982b027f9e1f52e0ebf304",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A05_without_cost_seed42\\evaluation\\metrics.json": "5e730cc56954e640d1147a78c37e0b16b73bd2967f46d106b47dd1a5a6e8d340",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A06_without_abstention_seed42\\evaluation\\metrics.json": "5893cd7edc7e468a41672c4b88f66a86ab4790cede0b87142da0b715efda1961",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "60f3ebc8df2bdf773e751e445e1cd05ec4154fbf2c21f1c905591b8b9af16ac8",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "f7f63e3269a862f95851de4d0e51de5ed1e3567cb6ca5c5c645acd1a8e5a06a8",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "838b5fefe65766961372f38cdaf3abb588955ca35f90ee2f5dc0136e6399bbc6",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A10_fixed_order\\evaluation\\metrics.json": "eff8e1089e6d87f7c83422f4fb7493fbac442a315fbcd1b69ae711b672224e85",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A11_single_classifier_seed42\\evaluation\\metrics.json": "ace8bd17db269c2c608eb3011f78d091f6082f135ad135049fd1646f510de71d",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "19c118444310ce45cf41f4dde3dd14f34873e43b53d554e27afacfcad7f9a9a3"
+      },
+      "filter": "Only results/rl_agent/ablations_v2/nsvf/fold*/<condition>/evaluation/metrics.json; exclude every posthoc_evaluation path; seed=42; thirteen conditions × five folds.",
+      "aggregation": "Each dot is one full natural outer-patient evaluation. Diamonds are means of the five outer-fold values, with no patient CI. Macro-F1 denominator is accepted beats; coverage denominator is all natural outer beats.",
+      "caption_suggestion": "NSVF组件研究。每条件在五个患者外层上以seed42评价，小圆点为折结果，菱形为等折均值，虚线为完整策略均值。完整策略复用原权重，固定顺序为非学习对照，其余11条件独立重训。图不包含事后掩蔽；总计65条评价不等于65名患者。",
+      "groupby": [
+        "method"
+      ],
+      "display_values": [
+        {
+          "method": "A00_full",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.47815909299889076,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.7511642713627532,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.22604197222910102,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.059042927866648644,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A01_without_RR",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.43435538348739067,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.2857064157254035,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.11150837782922043,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.21228373442282106,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A02_without_disagreement",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4290787679279339,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.7280458921652759,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.23259610490705654,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.23429256631725912,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A03_without_quality",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.45451314489951733,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.5874535743542375,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.205781926070519,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.11234163568964442,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A04_without_morphology",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.5037389554431069,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.5659334772765694,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.17244385909906262,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.03410817239561671,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A05_without_cost",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4689193061345832,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.5196302833162274,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.2630310395660861,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.17093889511881682,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A06_without_abstention",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4443773555171603,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 1.0,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.2182897078249492,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.1900803455547717,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A07_without_calibration_features",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.43271520116814716,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.6967658210098643,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.23398819054489378,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.16295294143939917,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A08_without_budget_feature",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4937252786963941,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.5316957190020339,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.18162610086924208,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.09788297089144686,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A09_without_availability_features",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.48423175671510343,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.5518215956466698,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.20375883389071991,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.013278966989164481,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A10_fixed_order",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4410780749532848,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 1.0,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.37,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.04960442890323733,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A11_single_classifier",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.23337288773918768,
+            "valid_rows": 4
+          },
+          "coverage": {
+            "mean": 0.1340247308310737,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.06399999999999999,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.47718301102438143,
+            "valid_rows": 5
+          }
+        },
+        {
+          "method": "A12_without_balanced_training",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.38632304958991226,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.9244574995939037,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.1302181759350093,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.47931459375028307,
+            "valid_rows": 5
+          }
+        }
+      ],
+      "limitations": "Only seed42 is shown. Patient groups overlap across training fits, not across outer evaluation roles. Full and fixed-order conditions are not counted among the 110 independent retraining jobs.",
+      "csv_rows": 65,
+      "width_inches": 6.35,
+      "height_inches": 4.6,
+      "minimum_text_pt": 8.7,
+      "all_text_inside_canvas": true,
+      "raw_experiments_unchanged": true,
+      "output_sha256": {
+        "png": "32c1225208692b6b7c58a843bedc9998367f78b9237ffce764c4875a4553b964",
+        "svg": "d74365ce6001850cb98a85d8dbe919d88f5f50d8f6af5065e5d10d19d8929ec3",
+        "csv": "b4bd1136ddfe609b65361e4074d72bbba0ede0b168b6b88f20fee7d29bb7e0b6"
+      }
+    },
+    {
+      "id": "nsvf_error_penalty",
+      "title": "NSVF错误惩罚敏感性",
+      "protocol": "NSVF",
+      "replaces": "V2_Fig26",
+      "png": "paper/v7/figures/protocol/nsvf_error_penalty.png",
+      "svg": "paper/v7/figures/protocol/nsvf_error_penalty.svg",
+      "csv": "paper/v7/figures/protocol/nsvf_error_penalty.csv",
+      "source_sha256": {
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_1.0_seed42\\evaluation\\metrics.json": "6871be7cf4f6f90e853c6e98afef740d947a7f9d73f14450e16f9ce4b496e8c4",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_2.0_seed42\\evaluation\\metrics.json": "50fdf9ca3b7550be997a95646c3d6231f37f16533c304d254e35bf5b97eeec00",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_3.0_seed42\\evaluation\\metrics.json": "8caef679e02beb985f941008ffdbc7e4ec87dc5d911dcfad83a0c156c723bec1",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_5.0_seed42\\evaluation\\metrics.json": "c6f67663e37290c38c6a8af0f914485f42e2317e8935e021043de03c2c6db21a",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_1.0_seed42\\evaluation\\metrics.json": "67e3b528621ac2b7b28b2ba4932d666f69807de1d43d845e58c1d6eb49f2293f",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_2.0_seed42\\evaluation\\metrics.json": "210c6e709941906ef694fa06524ecadb0aaa5f248fca4fa8fd9b40dcb2e9bccd",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_3.0_seed42\\evaluation\\metrics.json": "a3f4af24222a777e4575a54631419658edd2fee35863071524343a7d16738179",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_5.0_seed42\\evaluation\\metrics.json": "745a0f7cebeda81c6c88b67c0f68ded6dd35bf850459ee185ccad9bbb17e8934",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_1.0_seed42\\evaluation\\metrics.json": "2de2fb85db9dd254e046fac46a4bc53ca1af89e09e9b92588ebb250712d1aed7",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_2.0_seed42\\evaluation\\metrics.json": "6df614a38f1602781663cb62a6af0f1d99d2c944d5fd137370cd2a1439aa22c2",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_3.0_seed42\\evaluation\\metrics.json": "2ee837651346112ab1e5600c4219aafdd705f97e3977923dad38ff2e939faf2c",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_5.0_seed42\\evaluation\\metrics.json": "c69e0425520d85de0e92e2e01e4393f8624e18ccb6ebc930afa159859af9ed3f",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_1.0_seed42\\evaluation\\metrics.json": "82e881d96c9e2bfad524e219e9f52726755a947ae8d0e7ea82543875c9229356",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_2.0_seed42\\evaluation\\metrics.json": "055eeedc62585ad9b40ec1c8a7cc6764c1cf45176b1d031685531fdd33aa5ab6",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_3.0_seed42\\evaluation\\metrics.json": "69f563f3c6d0708cfb1280e3634781186398928718c8ba55ce1415b11111a4ef",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_5.0_seed42\\evaluation\\metrics.json": "e315d5ea4139a3a981a692f849499b6405deea72b0e3fa11dd5f515bfb266ae2",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_1.0_seed42\\evaluation\\metrics.json": "15493cbfa44865f95fb7ab3e1a4bbd6564d9f9ccee6835a0f12789fa47984ebb",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_2.0_seed42\\evaluation\\metrics.json": "3e6188e1f59cd2fec5de09c16877257ef0479f75c9000b18e9ae3924426b380c",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_3.0_seed42\\evaluation\\metrics.json": "4463a7a5e50112ef33dc4e29fc684da6a8e81977149d54af4c45f180d7b79550",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_5.0_seed42\\evaluation\\metrics.json": "9cefb7a991a03f334e3c9d36666896fb0b80c525cc5514c0d7ba4ccb7bed0016"
+      },
+      "filter": "NSVF only, alpha in {1,2,3,5}, fold0..4, seed42; directly read twenty evaluation/metrics.json files.",
+      "aggregation": "Equal-fold mean of five raw run metrics at each alpha; individual fold traces retained. No NSV values, no seed replication, no reversal of already-averaged plot CSV.",
+      "caption_suggestion": "NSVF错误接受惩罚α的独立重训扫描。每一设置为五个患者外层的seed42结果，灰线逐折显示，蓝线为等折均值；竖虚线表示默认α＝2。分类指标使用策略接受集合，覆盖率使用全部外层心拍。预声明扫描不以外层结果选择奖励。",
+      "groupby": [
+        "alpha"
+      ],
+      "display_values": [
+        {
+          "alpha": 1.0,
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4492100698544778,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.8822497163007681,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.19952425929305817,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.06338789331680193,
+            "valid_rows": 5
+          }
+        },
+        {
+          "alpha": 2.0,
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.4910196111901965,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.7103384305369125,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.22783695502408383,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": 0.05772080554452634,
+            "valid_rows": 5
+          }
+        },
+        {
+          "alpha": 3.0,
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.47999110449547605,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.6434544699524509,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.18285573616390666,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.14630087025975888,
+            "valid_rows": 5
+          }
+        },
+        {
+          "alpha": 5.0,
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.48908651528693337,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.31356430915823635,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.2565332007366348,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.3184167029985313,
+            "valid_rows": 5
+          }
+        }
+      ],
+      "limitations": "This is the error-penalty subset of 210 registered development sensitivity jobs. It does not summarize all reward dimensions or the separate 50-run reward confirmation.",
+      "csv_rows": 20,
+      "width_inches": 6.35,
+      "height_inches": 3.6,
+      "minimum_text_pt": 8.7,
+      "all_text_inside_canvas": true,
+      "raw_experiments_unchanged": true,
+      "output_sha256": {
+        "png": "00ebb9816a6edbb64a24d09eccaa5b85bf37e55d16e3dbaa9def8b165028c189",
+        "svg": "9da7d257e821e949cc7664e225ecf05e470b96dc869a4d987a6c98bf8f54166d",
+        "csv": "6905049127d207c2864f476b3c939f0ec7c273abd2623f682cbc12a64e09c7bb"
+      }
+    },
+    {
+      "id": "nsvf_risk_criteria",
+      "title": "NSVF风险准则与覆盖损失",
+      "protocol": "NSVF",
+      "replaces": "V2_Fig30",
+      "png": "paper/v7/figures/protocol/nsvf_risk_criteria.png",
+      "svg": "paper/v7/figures/protocol/nsvf_risk_criteria.svg",
+      "csv": "paper/v7/figures/protocol/nsvf_risk_criteria.csv",
+      "source_sha256": {
+        "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210\\results\\rl_agent\\formal_summary\\method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\risk_sensitive_v2\\nsvf\\summary.json": "6cb4501e92312963a453a429ecbaad0fad075acf69d10974138aca406cda01c3"
+      },
+      "filter": "risk_sensitive_v2/nsvf/summary.json; ten explicit (scope,risk,tau) conditions, each five folds × five seeds, plus formal NSVF R01_ExpectedDP five-fold reference; 255 rows.",
+      "aggregation": "Equal-run means. risk_error drops only undefined empty-acceptance metrics, with valid n shown. Coverage and reward are defined on every episode cohort. No NSV rows or averaging across risk scopes.",
+      "caption_suggestion": "NSVF风险准则研究。蓝色为冻结均值QR-DQN后的推理期准则变换，橙色为训练及推理均采用CVaR τ＝0.2的独立策略，绿色为期望动态规划参照。QR各条件25个外层—种子结果，期望DP为5个外层结果；圆点为运行、菱形为均值。接受错误率对空接受运行未定义，图中标出有效运行数；覆盖与效用保留全部运行。",
+      "groupby": [
+        "scope",
+        "risk",
+        "tau"
+      ],
+      "display_values": [
+        {
+          "scope": "expected_reference",
+          "risk": "expected_dp",
+          "tau": 1.0,
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.3958927190790963,
+            "valid_rows": 5
+          },
+          "coverage": {
+            "mean": 0.4416089210509961,
+            "valid_rows": 5
+          },
+          "selective_risk": {
+            "mean": 0.3953799310015304,
+            "valid_rows": 5
+          },
+          "average_tool_cost": {
+            "mean": 0.20582898348800086,
+            "valid_rows": 5
+          },
+          "mean_reward": {
+            "mean": -0.4050875580502121,
+            "valid_rows": 5
+          },
+          "risk_error": {
+            "mean": 0.3953799310015304,
+            "valid_rows": 5
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "cvar",
+          "tau": 0.1,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.0012942612942612945,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.3023511822067295,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.0017152658662092624,
+            "valid_rows": 1
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "cvar",
+          "tau": 0.2,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.004624264624264624,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.30037186799552446,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.00048007681228996637,
+            "valid_rows": 1
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "cvar",
+          "tau": 0.5,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.048308998904176066,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.3038219636397836,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.14046478058941148,
+            "valid_rows": 13
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "cvar",
+          "tau": 1.0,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.4748899232001316,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.1667038009661341,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.253196680384314,
+            "valid_rows": 25
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "mean",
+          "tau": 1.0,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.4748899232001316,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.1667038009661341,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.253196680384314,
+            "valid_rows": 25
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "quantile",
+          "tau": 0.1,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.012755865708155558,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.3028201488135075,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.05326452198760341,
+            "valid_rows": 5
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "quantile",
+          "tau": 0.2,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.05161639331186276,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.307475791965553,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.11843424800613475,
+            "valid_rows": 15
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "quantile",
+          "tau": 0.5,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.5869885041123211,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.08425635331675169,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.24736232248391513,
+            "valid_rows": 24
+          }
+        },
+        {
+          "scope": "inference_only",
+          "risk": "quantile",
+          "tau": 1.0,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.999997670083877,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.0651853545799729,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.32297673938175087,
+            "valid_rows": 25
+          }
+        },
+        {
+          "scope": "training_and_inference",
+          "risk": "cvar",
+          "tau": 0.2,
+          "row_count": 25,
+          "macro_f1": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "coverage": {
+            "mean": 0.015835983871645663,
+            "valid_rows": 25
+          },
+          "selective_risk": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "average_tool_cost": {
+            "mean": null,
+            "valid_rows": 0
+          },
+          "mean_reward": {
+            "mean": -0.29754326065664116,
+            "valid_rows": 25
+          },
+          "risk_error": {
+            "mean": 0.10666950839254806,
+            "valid_rows": 7
+          }
+        }
+      ],
+      "limitations": "The main formal-table CVaR arm is inference-only. Trained CVaR is a separate arm. Repeated seeds share patient cohorts; lower conditional error with very low coverage is not overall safety.",
+      "csv_rows": 255,
+      "width_inches": 6.35,
+      "height_inches": 4.6,
+      "minimum_text_pt": 8.5,
+      "all_text_inside_canvas": true,
+      "raw_experiments_unchanged": true,
+      "output_sha256": {
+        "png": "b2afee0aa5b917762db71018ebde4ac78973e91496d60132aec78f99d271a098",
+        "svg": "f8756a4097e7403999d94cb27a9d17265c85973a013ad9b41c1cd522bb31829d",
+        "csv": "36cdc067d74a18d55c11af4cc69ec3a25c0024a903db3ed5839bd1d05464ab73"
+      }
+    },
+    {
+      "id": "nsvf_knowledge_probes",
+      "title": "NSVF患者独立概念探针",
+      "protocol": "NSVF",
+      "replaces": "V2_Fig37",
+      "png": "paper/v7/figures/protocol/nsvf_knowledge_probes.png",
+      "svg": "paper/v7/figures/protocol/nsvf_knowledge_probes.svg",
+      "csv": "paper/v7/figures/protocol/nsvf_knowledge_probes.csv",
+      "source_sha256": {
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\intervention_v2\\nsvf\\fold0\\summary.json": "da6b7b194d1012ea987712ee680b25ba212ded1ee0110d09bd87321f41a393b8",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold0\\probe_results.csv": "bac3263cdb1439755001a5d0f4f0cb8543880b367c29a0fd83746d440cd53230",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold1\\probe_results.csv": "10c9b7927db56ab429ba96ad18601ecf0ef378720e907e09638db72591888804",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold2\\probe_results.csv": "a17b3689a75629b9c8922a75549cddf696bfbfbe30b99457cd2708a54710293c",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold3\\probe_results.csv": "88d675a39d0ef875d25f1ac98c8c66668dca7c983507bc73a081ad5da523d72c",
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold4\\probe_results.csv": "d29858b194a56462691a523e43ec009fd17136483ec1e8994d53ef04f168502a"
+      },
+      "filter": "representation_v2/nsvf/fold*/probe_results.csv; five specified representation conditions; five binary concepts only; policy seed42 except deterministic raw/supervised controls; raw layer for input, h2 otherwise. Continuation advantage uses regression and is excluded from AUROC axes.",
+      "aggregation": "Five outer-fold probe values averaged equally within representation/concept. Right dots are five foldwise incremental AUROCs, not nine fold/seed pooled values. Concept targets are defined offline; labels and future outcomes are not policy inputs.",
+      "caption_suggestion": "NSVF患者独立线性探针。左图显示原状态、随机网络、早期策略、监督Q网络及已训练Double DQN第二隐藏层的外层AUROC，均固定seed42后对五折等权平均；右图显示已训练表示相对同折原状态的AUROC增量及逐折结果。概念支持量随有效状态而变，详见配套CSV。训练侧稳定性门槛仍为0/5种子、0/5外层通过，外层AUROC不参与门槛选择。",
+      "groupby": [
+        "condition",
+        "concept"
+      ],
+      "display_values": [
+        {
+          "condition": "Early policy",
+          "concept": "RR_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.7400435886040194,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9377051936530367,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.001855308824805002,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Early policy",
+          "concept": "additional_model_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.8011308113741495,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9371411167594971,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.007357521539185785,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Early policy",
+          "concept": "current_error",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.5791488164438343,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.6543182926957536,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.044494856124816705,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Early policy",
+          "concept": "evidence_sufficiency",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.9310463408201439,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.995217218530976,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.002437179712217197,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Early policy",
+          "concept": "model_conflict",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.9047121290171021,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.976200777172186,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.016131549187161708,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Random net",
+          "concept": "RR_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.7448786189462642,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9322599676818835,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.00730053479595838,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Random net",
+          "concept": "additional_model_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.8015097604957377,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9390438559125215,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.005454782386161439,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Random net",
+          "concept": "current_error",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.6001521943591026,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.6845001992863431,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.07467676271540605,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Random net",
+          "concept": "evidence_sufficiency",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.9336493301751311,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9955803133416596,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.0020740849015334684,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Random net",
+          "concept": "model_conflict",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.9061659451431563,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9803365963244788,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.011995730034868979,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Raw state",
+          "concept": "RR_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.7368328888173121,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.939560502477842,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.0,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Raw state",
+          "concept": "additional_model_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.8024535976473167,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.944498638298683,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.0,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Raw state",
+          "concept": "current_error",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.5666516016347193,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.609823436570937,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.0,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Raw state",
+          "concept": "evidence_sufficiency",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.9238856435950229,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9976543982431931,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.0,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Raw state",
+          "concept": "model_conflict",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.9313963049357351,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9923323263593478,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.0,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Supervised Q",
+          "concept": "RR_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.7393626655184639,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9411327958225773,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.0015722933447352982,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Supervised Q",
+          "concept": "additional_model_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.7926454408799035,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9432118251130157,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.0012868131856672127,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Supervised Q",
+          "concept": "current_error",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.5874250452643477,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.6668635811302586,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.05704014455932155,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Supervised Q",
+          "concept": "evidence_sufficiency",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.8975579065603879,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9969935713192392,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.0006608269239540166,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Supervised Q",
+          "concept": "model_conflict",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.8730051700963746,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9705366993599058,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.021795626999441885,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Trained policy",
+          "concept": "RR_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.7406856724317885,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9303857732409841,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.009174729236857738,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Trained policy",
+          "concept": "additional_model_utility",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.8023399640978781,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9354931396779879,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.009005498620695041,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Trained policy",
+          "concept": "current_error",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.5823004692814193,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.6615984282483579,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": 0.05177499167742096,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Trained policy",
+          "concept": "evidence_sufficiency",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.9308238104669307,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.995544470496297,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.002109927746896156,
+            "valid_rows": 5
+          }
+        },
+        {
+          "condition": "Trained policy",
+          "concept": "model_conflict",
+          "row_count": 5,
+          "macro_f1": {
+            "mean": 0.8999259870819662,
+            "valid_rows": 5
+          },
+          "auroc": {
+            "mean": 0.9752720111396593,
+            "valid_rows": 5
+          },
+          "incremental_auroc_over_raw": {
+            "mean": -0.017060315219688295,
+            "valid_rows": 5
+          }
+        }
+      ],
+      "limitations": "Probe cohorts are balanced descriptive reachable-state samples, not natural prevalence performance. Their state counts are not independent patient counts. Absolute decodability does not establish an extra learned concept or causal medical knowledge.",
+      "csv_rows": 125,
+      "width_inches": 6.35,
+      "height_inches": 4.15,
+      "minimum_text_pt": 8.7,
+      "all_text_inside_canvas": true,
+      "raw_experiments_unchanged": true,
+      "output_sha256": {
+        "png": "844a6b3b9d0980695b7a2070f4f568feb8530f316e3ef4b75c9031ae40b77b4d",
+        "svg": "1dc9df78e6616aad24c453c340e3414385cc9645bb53bca34c7732b60f77c0a6",
+        "csv": "7b2264bed8d6114c1912b9b99b67bd065298b0d40100def359e0de3981dcbf24"
+      }
+    },
+    {
+      "id": "nsvf_incart_transfer",
+      "title": "NSVF在INCART上的冻结与少样本迁移",
+      "protocol": "NSVF",
+      "replaces": "V2_Fig41",
+      "png": "paper/v7/figures/protocol/nsvf_incart_transfer.png",
+      "svg": "paper/v7/figures/protocol/nsvf_incart_transfer.svg",
+      "csv": "paper/v7/figures/protocol/nsvf_incart_transfer.csv",
+      "source_sha256": {
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\external_v2\\nsvf\\summary.json": "ee4016fad2401b43e3c30ea314ece138507811d97f6e19dbea89b31868dee692"
+      },
+      "filter": "external_v2/nsvf/summary.json; T01 at zero-label transfer, T02–T05 with labels_per_class_cap=50; all preset 2k/10k/25k interaction steps; eleven exact rows.",
+      "aggregation": "No averaging across protocols, label budgets, methods, folds or seeds. Each plotted point is one frozen external evaluation. Horizontal references have no policy interaction training and are not repeated data points.",
+      "caption_suggestion": "NSVF在INCART留出患者上的迁移。实际评价为10名患者、53320拍、29个F拍，源策略仅来自单外层seed42。冻结源策略及仅适配基分类器为水平参照；其余曲线使用每类最多50个目标拟合标签与预定交互预算。目标拟合F类实际仅18拍。接受Macro-F1与全部心拍覆盖率分别显示，曲线点不是独立队列。",
+      "groupby": [],
+      "display_values": [],
+      "limitations": "Single source outer split and seed42, one fixed external patient partition. Shared 10 evaluation patients across every arm. No external cross-validation or clinical conclusion; the 50-per-class cap is not achieved for F.",
+      "csv_rows": 11,
+      "width_inches": 6.35,
+      "height_inches": 3.8,
+      "minimum_text_pt": 8.7,
+      "all_text_inside_canvas": true,
+      "raw_experiments_unchanged": true,
+      "output_sha256": {
+        "png": "7b12646197cc8f563bd5889e520f1687e740009f0fcfc9ac43d3cf326e3974e5",
+        "svg": "72d1ed1f364aad4f0b9a18aa6b6f04963c1947d127e5ccdac95add1a80720b77",
+        "csv": "7bfde83b0d53e075b42dbe64ca98a198b559ea0483a805a7e9bebed68d9b21f1"
+      }
+    },
+    {
+      "id": "nsvf_cost_shift",
+      "title": "NSVF成本环境变化",
+      "protocol": "NSVF",
+      "replaces": "V2_Fig46",
+      "png": "paper/v7/figures/protocol/nsvf_cost_shift.png",
+      "svg": "paper/v7/figures/protocol/nsvf_cost_shift.svg",
+      "csv": "paper/v7/figures/protocol/nsvf_cost_shift.csv",
+      "source_sha256": {
+        "D:\\MedArtIntel_V7\\results\\rl_agent\\cost_shift_v2\\nsvf\\summary.json": "5cf24cd13a25a77b5bd2fb07418a3ebef5b4872c3da2f35c67215d0d84b6815b"
+      },
+      "filter": "cost_shift_v2/nsvf/summary.json; all 135 rows, three tools × three multipliers × five arms × three seeds; no NSV rows.",
+      "aggregation": "Within each (multiplier,group), mean of nine raw rows (three tool-specific cost shifts × three seeds). Utility and cost refer to full natural external episode cohorts. No CI or patient-independence claim.",
+      "caption_suggestion": "NSVF在INCART上的工具成本环境变化。每点为三个目标工具的单独成本变动与三个策略种子共9次评价的等运行均值；五组分别保留固定成本训练、成本随机化且可见、成本随机化且隐藏、目标微调和目标从头训练。所有组共享10名外部评价患者，成本倍率不是API费用。",
+      "groupby": [
+        "multiplier",
+        "group"
+      ],
+      "display_values": [
+        {
+          "multiplier": 0.5,
+          "group": "fixed_training_cost_visible",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.42670917989483154,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.5759919146453281,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.2145795823955989,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.04283435442193883,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 0.5,
+          "group": "random_cost_blind",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.380277022551766,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.7377719429857464,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.20671230307576893,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.04357651912978241,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 0.5,
+          "group": "random_cost_visible",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.425762013319742,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.6546657497707761,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.23996705426356588,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.03698860131699591,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 0.5,
+          "group": "target_finetuned",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.4288469998526183,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.8779632408102027,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.1691950904392765,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": 0.319200133366675,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 0.5,
+          "group": "target_scratch",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.4122991240634235,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.9371884637826123,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.2024993748437109,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": 0.11937150954405272,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 1.0,
+          "group": "fixed_training_cost_visible",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.4264799108826737,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.5797074268567142,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.23803625906476622,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.0634488622155539,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 1.0,
+          "group": "random_cost_blind",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.3798123603321816,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.7360277569392348,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.22867935733933484,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.0683361465366341,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 1.0,
+          "group": "random_cost_visible",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.42512493134773155,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.6635846461615403,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.2635597024256064,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.05806395348837209,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 1.0,
+          "group": "target_finetuned",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.4286365359976963,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.8780945236309077,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.18406514128532134,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": 0.30796411602900725,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 1.0,
+          "group": "target_scratch",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.41967006225973286,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.9485058764691172,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.22653894723680917,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": 0.1324189172293073,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 2.0,
+          "group": "fixed_training_cost_visible",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.42584641986055816,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.5861069434025173,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.28541276985913144,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.10717591897974496,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 2.0,
+          "group": "random_cost_blind",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.3790533210274606,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.7304992914895391,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.27282797782779034,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.11778380011669583,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 2.0,
+          "group": "random_cost_visible",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.426413541945641,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.6672834875385513,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.30744875802283905,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": -0.0895551179461532,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 2.0,
+          "group": "target_finetuned",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.4286996225618184,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.8751771276152371,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.21060763107443528,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": 0.28405561807118446,
+            "valid_rows": 9
+          }
+        },
+        {
+          "multiplier": 2.0,
+          "group": "target_scratch",
+          "row_count": 9,
+          "macro_f1": {
+            "mean": 0.41160222310580596,
+            "valid_rows": 9
+          },
+          "coverage": {
+            "mean": 0.932370592648162,
+            "valid_rows": 9
+          },
+          "average_cost": {
+            "mean": 0.2805492206384929,
+            "valid_rows": 9
+          },
+          "mean_reward": {
+            "mean": 0.03424572809869134,
+            "valid_rows": 9
+          }
+        }
+      ],
+      "limitations": "Averaging across three different shifted tools summarizes a preset environment family, not one joint simultaneous cost increase. Repeated seeds share ten external patients; no proof of general transfer efficiency.",
+      "csv_rows": 135,
+      "width_inches": 6.35,
+      "height_inches": 3.8,
+      "minimum_text_pt": 8.7,
+      "all_text_inside_canvas": true,
+      "raw_experiments_unchanged": true,
+      "output_sha256": {
+        "png": "738736458a5580d2e6f4fcbb704618a0ac4d1efc2946f9b0dc8466785561c091",
+        "svg": "06da8b77e0df17b45a6f0db845e1f992a737e4068706ead7f564f13a178dfe4d",
+        "csv": "534d087c873d7c1f59bbf538a7eaa4028274605527ac7216cfa8a599d774305a"
+      }
+    }
+  ],
+  "source_integrity_checks": {
+    "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210\\results\\rl_agent\\formal_summary\\method_outer_seed.csv": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A00_full\\evaluation\\metrics.json": "cd15bd3ff349b381025d2e82edd77c6b8ff7d9abca3590be7deb27b5f4309d36",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A01_without_RR_seed42\\evaluation\\metrics.json": "7dbf95646e998fba7592c3f8b5097cbaab84f25cc04f7047d03a8d32c40d4a07",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "146f08a5490cc686ca45dbdcf8194e370cc09a9e466def520099a9dd36e7b8dd",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A03_without_quality_seed42\\evaluation\\metrics.json": "e2e5794f940c4a9a2b2fe958790874b3016c31167dec7644dc1e05b1df60098a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A04_without_morphology_seed42\\evaluation\\metrics.json": "f9c9146d04334aa892549a6d1a12f8840f8bdb8bd7452146d003c7221ec591b1",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A05_without_cost_seed42\\evaluation\\metrics.json": "ca58a1fb3b9114f35b54d5eafa5c381668822495f458a3bf8f28b78073a63608",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A06_without_abstention_seed42\\evaluation\\metrics.json": "09c20f282d686ccc1fe7e83b110bb932b1d20edc2d55721e76b2a436728f9a8d",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "21276d04a6f3c24c696cf754983f817043b07119af775915d0914bf627a8b391",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "4b9369fa0ee84a774805230233ce21c80fe5517cce24ab3ef7c95b03f93a92e5",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "c7f81f8bcdcf930aec277aff25943475faa496329fbc25f93cf1dfe311b82298",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A10_fixed_order\\evaluation\\metrics.json": "38f83dada1e4a4bbfc3acdb93d64716dacc83a25dd68bfdff3266b3effc2470a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A11_single_classifier_seed42\\evaluation\\metrics.json": "df827b800b1eebd66f69719e06d26d8485e7081125efb5b10605ac1b5f75bb1a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold0\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "f9a4cdab66c8645f24850835605a8786c0c7f356e93dcd9261eb5e94be0ec1e9",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A00_full\\evaluation\\metrics.json": "957f315ab47323a387f901aa9596978834c9c8c6bd3c067fcdf90aff059fd7a1",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A01_without_RR_seed42\\evaluation\\metrics.json": "9b749975f9b460af68b72911ad8154095386320510c9412d118a4f36046a79ff",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "0f2567d38eda621764dc3cb85e121b4b6b52a6ec8a75b5f1d60e3562b3db3132",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A03_without_quality_seed42\\evaluation\\metrics.json": "f72ba364d049308ac44c3ebe193a0a6111681f1432655b9566fd042aa3c55731",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A04_without_morphology_seed42\\evaluation\\metrics.json": "0bd7bc2a7b7d075945105bf425e3a8428bc6b81f0cc102538668046230252879",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A05_without_cost_seed42\\evaluation\\metrics.json": "475d721994bb28341b079bab00b96294578c19c6a9269f3dbb7901303a03dca5",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A06_without_abstention_seed42\\evaluation\\metrics.json": "82532900af3d35c6a4f8316efcf31cad38e12c0cba12481e28f3a1f877b43b78",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "b81764c129a6e7fc08d182947df5ce7279eeb4577143368faada81c23dd332c5",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "f8c7c476df7a6ab0bc4c12e09b0ff7906db2f42ddf464be10b5217d42337cd0c",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "8f5197c6a035caaa885a86b09659cc3e56bbd40375ed98dcb64a8bf0985a1cce",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A10_fixed_order\\evaluation\\metrics.json": "7a7c156d28af1f766670b324f99775c2f415717f612b14eb295ebf93de5086f1",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A11_single_classifier_seed42\\evaluation\\metrics.json": "7fcb41dccb1f93b2a9dec35c463720162260b840fc1669afda43b966eb068d68",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold1\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "128c5f5d8a248e737beec3761808132d7cd3becba3250b2706c803c49548351a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A00_full\\evaluation\\metrics.json": "4eea4c6c8cc7f9586522ea315346739eee0b0ead486f82c3f716ef4d22189842",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A01_without_RR_seed42\\evaluation\\metrics.json": "2d31a2d190151893ec0b60e723eee353270fe58dbf953fb45401ab1c820984c3",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "104cc00d89af971c37f1aadf8e9c838b3a2817fba2ac0cf9a8d45efd47f7d367",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A03_without_quality_seed42\\evaluation\\metrics.json": "6f56aff2bdaa8189f01cdbb2a1775547431ebadc981bb63723ccda32120f0e4a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A04_without_morphology_seed42\\evaluation\\metrics.json": "f918edf26b3b5a5e72defa9b919353d21d0977a06405897f468b724f7c0e5dfa",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A05_without_cost_seed42\\evaluation\\metrics.json": "3afbb9d676daecb1a5586031c69a01bda9dda147dc6ce87f721c5e35e884a69b",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A06_without_abstention_seed42\\evaluation\\metrics.json": "77b17801c5dbf4c0fe9056498b946b675526279141527e9554c13ab634fd269a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "572eadf0bc25f5b9c443426819ee6c49632e5a96508aa216025842d24d0b8c79",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "4b4129002a29b7f60f12aa0421c0df405e45b5b67dc14db6f0a520fae0346811",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "741951975bbc5c96788ca73e3bfdcbce4b61edbc2f8b229a6183ca9beb2b5bbe",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A10_fixed_order\\evaluation\\metrics.json": "437c6fe03ed7bdf492117b1ea5db9cb0ea1343facd41987adb40312955bee803",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A11_single_classifier_seed42\\evaluation\\metrics.json": "07e2b54c9cf85322bad582740d3f5a8c8abb19fcea720e66d9dcb650d0d17492",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold2\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "a831d6b2a5e3db32486587fdc8ccd91da848dd9406bcfef1345750dd33566581",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A00_full\\evaluation\\metrics.json": "177e3e5aaf57e8d567219a72e120c12331a25b4bead94714cb13d684824e3772",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A01_without_RR_seed42\\evaluation\\metrics.json": "57b8e2051cb8a9509fe37261cbb41b6d9d06a2b53da801775beac3cf265d3ef9",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "6ac1294d4c9f52c8d4284c11a057c2a75d90cb45e2f5d63ffea42880faf1265d",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A03_without_quality_seed42\\evaluation\\metrics.json": "a42907ab887b1166c838de872b19ba449e9d01f47c63c788eec676479475559b",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A04_without_morphology_seed42\\evaluation\\metrics.json": "f55af7a1faa413ecd2d439f0ab8b3459e168786ba91c5eb315f34e5e338964ab",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A05_without_cost_seed42\\evaluation\\metrics.json": "32d2721e65790cfdd6a47b10af4cb41dd48cd837dddf3ae1c054020eb5bee18c",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A06_without_abstention_seed42\\evaluation\\metrics.json": "fdd9e4604c5f4bb7e92cfac326a537a8bf8457e1bf66c743ed4716de57a64d41",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "64c07f8886b898d785d25af65376818ada91372950d1b6a3a11b09562903b177",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "7542279fc9a89fceca56dc0b3ca5169492a4c83085b8db80e604da5d7d3444ce",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "505ecd81ca344c69261f14a527376384ce0750c2cf0208a76c92e4591ea222f6",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A10_fixed_order\\evaluation\\metrics.json": "993c7e88f2a5d1aed541fedb772cc1c92c23c00bbc79fd1bab62592839ae5ab3",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A11_single_classifier_seed42\\evaluation\\metrics.json": "d77e93594b4d00a2ed0683075aa7d54ef4b1b707fbd4cc869b40b9caed7bd5a1",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold3\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "9761589150e4b53723571da0a2bb1b3c06ebb49ff0fa25d788e85e65e1b16a8b",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A00_full\\evaluation\\metrics.json": "8c4e32cfa0d75092bf98a71e352288ee8abf86ebbf63bc5c2449da88b9af16e6",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A01_without_RR_seed42\\evaluation\\metrics.json": "8c0509025aef4ae0447f0a834b25c825b9a36232f6950ee63a13c6b6826b221c",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A02_without_disagreement_seed42\\evaluation\\metrics.json": "ccf52f577992dc53249b50c5ce3446e666f0917a0e0613d3c5beeacbecdb5009",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A03_without_quality_seed42\\evaluation\\metrics.json": "4c3aeaa47be8ffd9f8827f5e71ea18e4a07fa6852ae4ee7313903a786df234b6",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A04_without_morphology_seed42\\evaluation\\metrics.json": "725e618aa6bbd2052ef5db6e61a1ccfd11e62ab32b982b027f9e1f52e0ebf304",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A05_without_cost_seed42\\evaluation\\metrics.json": "5e730cc56954e640d1147a78c37e0b16b73bd2967f46d106b47dd1a5a6e8d340",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A06_without_abstention_seed42\\evaluation\\metrics.json": "5893cd7edc7e468a41672c4b88f66a86ab4790cede0b87142da0b715efda1961",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A07_without_calibration_features_seed42\\evaluation\\metrics.json": "60f3ebc8df2bdf773e751e445e1cd05ec4154fbf2c21f1c905591b8b9af16ac8",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A08_without_budget_feature_seed42\\evaluation\\metrics.json": "f7f63e3269a862f95851de4d0e51de5ed1e3567cb6ca5c5c645acd1a8e5a06a8",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A09_without_availability_features_seed42\\evaluation\\metrics.json": "838b5fefe65766961372f38cdaf3abb588955ca35f90ee2f5dc0136e6399bbc6",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A10_fixed_order\\evaluation\\metrics.json": "eff8e1089e6d87f7c83422f4fb7493fbac442a315fbcd1b69ae711b672224e85",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A11_single_classifier_seed42\\evaluation\\metrics.json": "ace8bd17db269c2c608eb3011f78d091f6082f135ad135049fd1646f510de71d",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\ablations_v2\\nsvf\\fold4\\A12_without_balanced_training_seed42\\evaluation\\metrics.json": "19c118444310ce45cf41f4dde3dd14f34873e43b53d554e27afacfcad7f9a9a3",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_1.0_seed42\\evaluation\\metrics.json": "6871be7cf4f6f90e853c6e98afef740d947a7f9d73f14450e16f9ce4b496e8c4",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_2.0_seed42\\evaluation\\metrics.json": "50fdf9ca3b7550be997a95646c3d6231f37f16533c304d254e35bf5b97eeec00",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_3.0_seed42\\evaluation\\metrics.json": "8caef679e02beb985f941008ffdbc7e4ec87dc5d911dcfad83a0c156c723bec1",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold0\\alpha_5.0_seed42\\evaluation\\metrics.json": "c6f67663e37290c38c6a8af0f914485f42e2317e8935e021043de03c2c6db21a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_1.0_seed42\\evaluation\\metrics.json": "67e3b528621ac2b7b28b2ba4932d666f69807de1d43d845e58c1d6eb49f2293f",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_2.0_seed42\\evaluation\\metrics.json": "210c6e709941906ef694fa06524ecadb0aaa5f248fca4fa8fd9b40dcb2e9bccd",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_3.0_seed42\\evaluation\\metrics.json": "a3f4af24222a777e4575a54631419658edd2fee35863071524343a7d16738179",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold1\\alpha_5.0_seed42\\evaluation\\metrics.json": "745a0f7cebeda81c6c88b67c0f68ded6dd35bf850459ee185ccad9bbb17e8934",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_1.0_seed42\\evaluation\\metrics.json": "2de2fb85db9dd254e046fac46a4bc53ca1af89e09e9b92588ebb250712d1aed7",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_2.0_seed42\\evaluation\\metrics.json": "6df614a38f1602781663cb62a6af0f1d99d2c944d5fd137370cd2a1439aa22c2",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_3.0_seed42\\evaluation\\metrics.json": "2ee837651346112ab1e5600c4219aafdd705f97e3977923dad38ff2e939faf2c",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold2\\alpha_5.0_seed42\\evaluation\\metrics.json": "c69e0425520d85de0e92e2e01e4393f8624e18ccb6ebc930afa159859af9ed3f",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_1.0_seed42\\evaluation\\metrics.json": "82e881d96c9e2bfad524e219e9f52726755a947ae8d0e7ea82543875c9229356",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_2.0_seed42\\evaluation\\metrics.json": "055eeedc62585ad9b40ec1c8a7cc6764c1cf45176b1d031685531fdd33aa5ab6",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_3.0_seed42\\evaluation\\metrics.json": "69f563f3c6d0708cfb1280e3634781186398928718c8ba55ce1415b11111a4ef",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold3\\alpha_5.0_seed42\\evaluation\\metrics.json": "e315d5ea4139a3a981a692f849499b6405deea72b0e3fa11dd5f515bfb266ae2",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_1.0_seed42\\evaluation\\metrics.json": "15493cbfa44865f95fb7ab3e1a4bbd6564d9f9ccee6835a0f12789fa47984ebb",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_2.0_seed42\\evaluation\\metrics.json": "3e6188e1f59cd2fec5de09c16877257ef0479f75c9000b18e9ae3924426b380c",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_3.0_seed42\\evaluation\\metrics.json": "4463a7a5e50112ef33dc4e29fc684da6a8e81977149d54af4c45f180d7b79550",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\reward_sensitivity_v2\\nsvf\\fold4\\alpha_5.0_seed42\\evaluation\\metrics.json": "9cefb7a991a03f334e3c9d36666896fb0b80c525cc5514c0d7ba4ccb7bed0016",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\risk_sensitive_v2\\nsvf\\summary.json": "6cb4501e92312963a453a429ecbaad0fad075acf69d10974138aca406cda01c3",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\intervention_v2\\nsvf\\fold0\\summary.json": "da6b7b194d1012ea987712ee680b25ba212ded1ee0110d09bd87321f41a393b8",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold0\\probe_results.csv": "bac3263cdb1439755001a5d0f4f0cb8543880b367c29a0fd83746d440cd53230",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold1\\probe_results.csv": "10c9b7927db56ab429ba96ad18601ecf0ef378720e907e09638db72591888804",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold2\\probe_results.csv": "a17b3689a75629b9c8922a75549cddf696bfbfbe30b99457cd2708a54710293c",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold3\\probe_results.csv": "88d675a39d0ef875d25f1ac98c8c66668dca7c983507bc73a081ad5da523d72c",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\representation_v2\\nsvf\\fold4\\probe_results.csv": "d29858b194a56462691a523e43ec009fd17136483ec1e8994d53ef04f168502a",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\external_v2\\nsvf\\summary.json": "ee4016fad2401b43e3c30ea314ece138507811d97f6e19dbea89b31868dee692",
+    "D:\\MedArtIntel_V7\\results\\rl_agent\\cost_shift_v2\\nsvf\\summary.json": "5cf24cd13a25a77b5bd2fb07418a3ebef5b4872c3da2f35c67215d0d84b6815b"
+  },
+  "source_integrity_preserved": true,
+  "new_training_runs": 0,
+  "new_api_calls": 0
+}

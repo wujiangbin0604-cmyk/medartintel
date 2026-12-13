@@ -1,0 +1,102 @@
+{
+  "key": "bellemare2017",
+  "doi": "",
+  "url": "https://proceedings.mlr.press/v70/bellemare17a.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "A Distributional Perspective on Reinforcement Learning",
+  "authors": [
+    "Marc G. Bellemare",
+    "Will Dabney",
+    "Rémi Munos"
+  ],
+  "date": [
+    "2017/07/17"
+  ],
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1"
+    ],
+    "description": [
+      "A Distributional Perspective on Reinforcement LearningMarc G. Bellemare, Will Dabney, Rémi MunosIn this paper we argue for the fundamental importan..."
+    ],
+    "citation_publisher": [
+      "PMLR"
+    ],
+    "citation_title": [
+      "A Distributional Perspective on Reinforcement Learning"
+    ],
+    "citation_language": [
+      "en"
+    ],
+    "citation_abstract_html_url": [
+      "https://proceedings.mlr.press/v70/bellemare17a.html"
+    ],
+    "citation_pdf_url": [
+      "http://proceedings.mlr.press/v70/bellemare17a/bellemare17a.pdf"
+    ],
+    "citation_firstpage": [
+      "449"
+    ],
+    "citation_lastpage": [
+      "458"
+    ],
+    "citation_author": [
+      "Marc G. Bellemare",
+      "Will Dabney",
+      "Rémi Munos"
+    ],
+    "citation_publication_date": [
+      "2017/07/17"
+    ],
+    "citation_inbook_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_conference_title": [
+      "International Conference on Machine Learning"
+    ],
+    "citation_issn": [
+      "2640-3498"
+    ],
+    "twitter:card": [
+      "summary"
+    ],
+    "twitter:title": [
+      "A Distributional Perspective on Reinforcement Learning"
+    ],
+    "twitter:site": [
+      "@MLResearchPress"
+    ],
+    "twitter:description": [
+      "In this paper we argue for the fundamental importance of the value distribution: the distribution of the random return received by a reinforcement learning a..."
+    ],
+    "twitter:image": [
+      "https://proceedings.mlr.press/v70/assets/images/logo-pmlr.png"
+    ],
+    "twitter:image:alt": [
+      "PMLR Logo"
+    ],
+    "og:title": [
+      "A Distributional Perspective on Reinforcement Learning"
+    ],
+    "og:description": [
+      "In this paper we argue for the fundamental importance of the value distribution: the distribution of the random return received by a reinforcement learning agent. This is in contrast to the common ..."
+    ],
+    "og:type": [
+      "article"
+    ],
+    "article:published_time": [
+      "2017-07-17T00:00:00+00:00"
+    ],
+    "og:url": [
+      "https://proceedings.mlr.press/v70/bellemare17a.html"
+    ],
+    "og:image": [
+      "https://proceedings.mlr.press/v70/assets/images/logo-pmlr.png"
+    ],
+    "og:site_name": [
+      "PMLR"
+    ]
+  }
+}

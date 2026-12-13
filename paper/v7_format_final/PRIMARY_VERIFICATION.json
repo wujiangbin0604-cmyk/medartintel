@@ -1,0 +1,71 @@
+[
+  {
+    "key": "geifman2017",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Bibtex.bib",
+    "accessed": "2026-12-13",
+    "status": "retrieved",
+    "official_pages_field_empty": true,
+    "publisher": "Curran Associates, Inc."
+  },
+  {
+    "key": "chow2015",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2015/file/64223ccf70bbb65a3a4aceac37e21016-Bibtex.bib",
+    "accessed": "2026-12-13",
+    "status": "retrieved",
+    "official_pages_field_empty": true,
+    "publisher": "Curran Associates, Inc."
+  },
+  {
+    "key": "shim2018",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/e5841df2166dd424a57127423d276bbe-Bibtex.bib",
+    "accessed": "2026-12-13",
+    "status": "retrieved",
+    "official_pages_field_empty": true,
+    "publisher": "Curran Associates, Inc."
+  },
+  {
+    "key": "dabney2018",
+    "url": "https://cdn.aaai.org/ojs/11791/11791-13-15319-1-2-20201228.pdf",
+    "accessed": "2026-12-13",
+    "status": "retrieved",
+    "first_page": "2892",
+    "last_page": "2901"
+  },
+  {
+    "key": "vanhasselt2016",
+    "url": "https://cdn.aaai.org/ojs/10295/10295-13-13823-1-2-20201228.pdf",
+    "accessed": "2026-12-13",
+    "status": "retrieved",
+    "first_page": "2094",
+    "last_page": "2100"
+  },
+  {
+    "key": "holm1979",
+    "url": "https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf",
+    "accessed": "2026-12-13",
+    "status": "unavailable"
+  },
+  {
+    "key": "schick2023",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html",
+    "accessed": "2026-12-13",
+    "status": "retrieved"
+  },
+  {
+    "key": "yao2023",
+    "url": "https://openreview.net/forum?id=WE_vluYUL-X",
+    "accessed": "2026-12-13",
+    "status": "retrieved"
+  },
+  {
+    "key": "sutton2018",
+    "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+    "accessed": "2026-12-13",
+    "status": "retrieved_preexisting_book_frontmatter",
+    "publisher": "MIT Press",
+    "place": "Cambridge, Massachusetts",
+    "edition": "2nd",
+    "year": 2018,
+    "official_publisher_url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/"
+  }
+]

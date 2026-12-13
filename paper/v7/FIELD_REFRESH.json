@@ -1,0 +1,15 @@
+{
+  "styles_identical_to_v6": true,
+  "original_media_and_footers_preserved": true,
+  "section_geometry_and_references_preserved": true,
+  "word_field_cache_source": "D:\\ECG-Experience-Runs\\paper-v7-20261212\\fields_R9_1212.docx",
+  "image_references_remapped": 28,
+  "changed_original_parts": [
+    "[Content_Types].xml",
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "word/header4.xml",
+    "docProps/core.xml"
+  ],
+  "final_docx_sha256": "a818b9a700d0d0edd9b88a13865727527b9ca57d6e75804241674e76298d5db6"
+}

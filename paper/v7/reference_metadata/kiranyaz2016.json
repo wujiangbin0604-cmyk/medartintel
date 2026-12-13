@@ -1,0 +1,365 @@
+{
+  "key": "kiranyaz2016",
+  "doi": "10.1109/TBME.2015.2468589",
+  "url": "https://api.crossref.org/works/10.1109%2FTBME.2015.2468589",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "title": "Real-Time Patient-Specific ECG Classification by 1-D Convolutional Neural Networks",
+  "authors": [
+    "Serkan Kiranyaz",
+    "Turker Ince",
+    "Moncef Gabbouj"
+  ],
+  "year": 2016,
+  "venue": "IEEE Transactions on Biomedical Engineering",
+  "volume": "63",
+  "issue": "3",
+  "pages": "664-675",
+  "retrieved_metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T21:20:23Z",
+      "timestamp": 1797024023957,
+      "version": "4.11.3"
+    },
+    "reference-count": 27,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2016-03-01T00:00:00Z",
+          "timestamp": 1456790400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Trans. Biomed. Eng."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          3
+        ]
+      ]
+    },
+    "DOI": "10.1109/tbme.2015.2468589",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2015,
+          8,
+          14
+        ]
+      ],
+      "date-time": "2015-08-14T14:42:41Z",
+      "timestamp": 1439563361000
+    },
+    "page": "664-675",
+    "source": "Crossref",
+    "is-referenced-by-count": 1809,
+    "title": [
+      "Real-Time Patient-Specific ECG Classification by 1-D Convolutional Neural Networks"
+    ],
+    "prefix": "10.1109",
+    "volume": "63",
+    "author": [
+      {
+        "given": "Serkan",
+        "family": "Kiranyaz",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Turker",
+        "family": "Ince",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Moncef",
+        "family": "Gabbouj",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref10",
+        "doi-asserted-by": "crossref",
+        "first-page": "891",
+        "DOI": "10.1109/10.623058",
+        "article-title": "A patient-adaptable ECG beat classifier using a mixture of experts approach",
+        "volume": "44",
+        "author": "hu",
+        "year": "1997",
+        "journal-title": "IEEE Trans Biomed Eng"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IEMBS.1989.96577"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2006.883802"
+      },
+      {
+        "key": "ref13",
+        "year": "1987",
+        "journal-title": "Recommended Practice for Testing and Reporting Performance Results of Ventricular Arrhythmia Detection Algorithms"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2004.827359"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNN.2007.900239"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2009.2013934"
+      },
+      {
+        "key": "ref17",
+        "author": "kiranyaz",
+        "year": "2013",
+        "journal-title": "Multi-dimensional Particle Swarm Optimization for Machine Learning and Pattern Recognition"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2012.2202662"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1109/10.362922",
+        "article-title": "Detection of ECG characteristic points using wavelet transforms",
+        "volume": "42",
+        "author": "li",
+        "year": "1995",
+        "journal-title": "IEEE Trans Biomed Eng"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.740882"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/51.932724"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2006.880879"
+      },
+      {
+        "key": "ref6",
+        "author": "talmon",
+        "year": "1983",
+        "journal-title": "Pattern Recognition of the ECG"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0022-0736(87)80096-1"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2004.824138"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.58593"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.740880"
+      },
+      {
+        "key": "ref9",
+        "first-page": "66",
+        "article-title": "Applications of artificial neural networks for ECG signal detection and classification",
+        "volume": "26",
+        "author": "hu",
+        "year": "1994",
+        "journal-title": "J Electrocardiol"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/10.918594"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2011.2113395"
+      },
+      {
+        "key": "ref22",
+        "article-title": "MIT-BIH Arrhythmia Database Directory",
+        "author": "mark",
+        "year": "0"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "crossref",
+        "first-page": "574",
+        "DOI": "10.1113/jphysiol.1959.sp006308",
+        "article-title": "Receptive fields of single neurones in the cat's striate cortex",
+        "volume": "148",
+        "author": "wiesel",
+        "year": "1959",
+        "journal-title": "J Physiol"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1162/NECO_a_00052"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.1985.325532"
+      },
+      {
+        "key": "ref26",
+        "first-page": "1106",
+        "article-title": "Imagenet classification with deep convolutional neural networks",
+        "author": "krizhevsky",
+        "year": "0",
+        "journal-title": "Proc Adv Neural Inf Process Syst Conf"
+      },
+      {
+        "key": "ref25",
+        "first-page": "92",
+        "article-title": "Evaluation of pooling operations in convolutional architectures for object recognition",
+        "author": "scherer",
+        "year": "0",
+        "journal-title": "Proc Int Conf Artif Neural Netw"
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Biomedical Engineering"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/10/7412788/07202837.pdf?arnumber=7202837",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          12
+        ]
+      ],
+      "date-time": "2022-01-12T11:47:37Z",
+      "timestamp": 1641988057000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://ieeexplore.ieee.org/document/7202837/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          3
+        ]
+      ]
+    },
+    "references-count": 27,
+    "journal-issue": {
+      "issue": "3"
+    },
+    "URL": "https://doi.org/10.1109/tbme.2015.2468589",
+    "relation": {},
+    "ISSN": [
+      "0018-9294",
+      "1558-2531"
+    ],
+    "issn-type": [
+      {
+        "value": "0018-9294",
+        "type": "print"
+      },
+      {
+        "value": "1558-2531",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          3
+        ]
+      ]
+    }
+  },
+  "status": "metadata_verified"
+}

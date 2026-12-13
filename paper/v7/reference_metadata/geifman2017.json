@@ -1,0 +1,40 @@
+{
+  "key": "geifman2017",
+  "doi": "",
+  "url": "https://proceedings.neurips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html",
+  "checked": "2026-12-12",
+  "http_status": 200,
+  "status": "primary_record_retrieved",
+  "title": "Selective Classification for Deep Neural Networks",
+  "authors": [
+    "Geifman, Yonatan",
+    "El-Yaniv, Ran"
+  ],
+  "date": [
+    "2017"
+  ],
+  "metadata": {
+    "viewport": [
+      "width=device-width, initial-scale=1, shrink-to-fit=no"
+    ],
+    "citation_title": [
+      "Selective Classification for Deep Neural Networks"
+    ],
+    "citation_author": [
+      "Geifman, Yonatan",
+      "El-Yaniv, Ran"
+    ],
+    "citation_journal_title": [
+      "Advances in Neural Information Processing Systems"
+    ],
+    "citation_volume": [
+      "30"
+    ],
+    "citation_pdf_url": [
+      "https://proceedings.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Paper.pdf"
+    ],
+    "citation_publication_date": [
+      "2017"
+    ]
+  }
+}

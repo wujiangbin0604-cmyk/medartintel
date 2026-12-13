@@ -1,0 +1,78 @@
+[
+  {
+    "name": "research_route",
+    "kind": "schematic",
+    "title": "心电智能分析的统一研究路线",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "research_route.png",
+    "svg": "research_route.svg"
+  },
+  {
+    "name": "rq_relationship",
+    "kind": "schematic",
+    "title": "四个递进科学问题与证据单位",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "rq_relationship.png",
+    "svg": "rq_relationship.svg"
+  },
+  {
+    "name": "patient_protocol",
+    "kind": "schematic",
+    "title": "患者隔离与嵌套证据构建",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "patient_protocol.png",
+    "svg": "patient_protocol.svg"
+  },
+  {
+    "name": "decision_environment",
+    "kind": "schematic",
+    "title": "预算约束下的心电证据获取环境",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "decision_environment.png",
+    "svg": "decision_environment.svg"
+  },
+  {
+    "name": "knowledge_framework",
+    "kind": "schematic",
+    "title": "策略经验的存在性、复现性与泛化性",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "knowledge_framework.png",
+    "svg": "knowledge_framework.svg"
+  },
+  {
+    "name": "llm_rl_workflow",
+    "kind": "schematic",
+    "title": "LLM与强化学习的三种协同职责",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "llm_rl_workflow.png",
+    "svg": "llm_rl_workflow.svg"
+  },
+  {
+    "name": "fact_registry",
+    "kind": "schematic",
+    "title": "从工具计算到科研报告的事实追溯",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "fact_registry.png",
+    "svg": "fact_registry.svg"
+  },
+  {
+    "name": "platform_architecture",
+    "kind": "schematic",
+    "title": "研究方法在MedArtIntel平台中的实现",
+    "source": "Research design and implementation, not an empirical observation",
+    "png": "platform_architecture.png",
+    "svg": "platform_architecture.svg"
+  },
+  {
+    "name": "patient_utility_forest",
+    "kind": "data",
+    "title": "NSVF患者配对效用差异",
+    "source": "D:\\ECG-Experience-Runs\\github_main_f7e38a9_20261210\\results\\rl_agent\\formal_summary\\patient_statistics.json",
+    "source_sha256": "1e8699979e50ebd435316cea70a4c31198a36d7bf86bfa184b0f7b194c6d2272",
+    "png": "patient_utility_forest.png",
+    "svg": "patient_utility_forest.svg",
+    "csv": "patient_utility_forest.csv",
+    "patients": 37,
+    "comparisons_family": 60
+  }
+]

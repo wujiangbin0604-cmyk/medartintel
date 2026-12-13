@@ -1,0 +1,37 @@
+{
+  "created": "2026-12-13",
+  "school_source": "https://xjzz.fzu.edu.cn/info/1083/3979.htm",
+  "originals": [
+    {
+      "path": "E:\\医学人工智能\\paper\\final\\ECG_AI_综合科研版V7.docx",
+      "sha256": "a818b9a700d0d0edd9b88a13865727527b9ca57d6e75804241674e76298d5db6",
+      "bytes": 11435068
+    },
+    {
+      "path": "E:\\医学人工智能\\paper\\final\\ECG_AI_综合科研版V7.pdf",
+      "sha256": "6d8b9e466699c2bbec2fc4f4a462ffca23310c9dde9878fe6ee80703ace5a006",
+      "bytes": 3938572
+    },
+    {
+      "path": "E:\\医学人工智能\\paper\\draft\\ECG_AI_综合科研版V7.md",
+      "sha256": "daf419717321d5bf7fc87fe4a64b92b52300b54ef1f867e893b515fa55281e46",
+      "bytes": 190502
+    },
+    {
+      "path": "E:\\医学人工智能\\paper\\final\\ECG_AI_课程论文_完整研究版V6.docx",
+      "sha256": "267236cc0974f119660858ea4287771f19c2ac5a335e29c1bb774e6a357314ef",
+      "bytes": 5305357
+    },
+    {
+      "path": "E:\\医学人工智能\\paper\\final\\ECG_AI_课程论文_完整研究版V6.pdf",
+      "sha256": "14faf712541324ef016e5ed00530ab8f6ae8d2e3cffebb4a8c00cd8536045539",
+      "bytes": 3234947
+    },
+    {
+      "path": "E:\\医学人工智能\\paper\\draft\\ECG_AI_课程论文_完整研究版V6.md",
+      "sha256": "fa51545f6a08d590440d7d1e77a750ca05e4eb84b6c43483e78f943d10c8f611",
+      "bytes": 86805
+    }
+  ],
+  "styles_xml_sha256": "4e93be2debb218a8e5cd7e31bf5dd753c0f39c967cd121224f68fd27d101b70f"
+}

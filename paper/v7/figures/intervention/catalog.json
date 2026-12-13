@@ -1,0 +1,19 @@
+[
+  {
+    "name": "intervention_nsvf_fold0",
+    "kind": "data",
+    "title": "NSVF outer-fold-0 concept interventions with random controls",
+    "png": "intervention_nsvf_fold0.png",
+    "svg": "intervention_nsvf_fold0.svg",
+    "csv": "intervention_nsvf_fold0.csv",
+    "csv_sha256": "975978082d1f1fb81c55b30471a63588cf1866f97eb29a5df51edbf75e038d17",
+    "source_files": {
+      "D:\\MedArtIntel_V7\\results\\rl_agent\\intervention_v2\\nsvf\\fold0\\summary.json": "da6b7b194d1012ea987712ee680b25ba212ded1ee0110d09bd87321f41a393b8"
+    },
+    "filter": "protocol=nsvf, fold=0; projection/equal_norm_projection dose=0; activation/random_activation dose=+1",
+    "aggregation": "Each concept point is one policy seed; random controls are within-seed arithmetic mean and min/max over five directions. No patient CI or significance claim.",
+    "rows": 60,
+    "patients": 7,
+    "caption": "NSVF、outer fold0；5个策略种子共享同一7名留出患者。概念方向分别与等范数投影随机方向、同剂量随机激活对照；随机点为每种子5方向均值，线段为范围而非置信区间。"
+  }
+]
