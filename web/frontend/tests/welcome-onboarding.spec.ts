@@ -2,18 +2,62 @@ import { test, expect, type Page } from '@playwright/test';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const output=path.resolve(__dirname,'../../docs/screenshots/welcome_onboarding');fs.mkdirSync(output,{recursive:true});
+const output=path.resolve(__dirname,'../../runtime/welcome_onboarding');fs.mkdirSync(output,{recursive:true});
 const game='/interactive-lab/heartbeat-hunter',key='ecg_ai_welcome_v1';
 async function shot(page:Page,name:string){await page.waitForTimeout(1300);const modal=/^(welcome_|hover_|reduced_motion|game_unavailable|first_game_tutorial)/.test(name);await page.screenshot({path:path.join(output,name+'.png'),fullPage:!modal});}
 async function seed(page:Page,tutorial=false){await page.addInitScript(({tutorial,key})=>{localStorage.setItem(key,JSON.stringify({version:1,completed:true,doNotAutoShow:false}));if(tutorial)localStorage.setItem('ecg_ai_hunter_tutorial_v1','completed');},{tutorial,key});}
 async function tutorial(page:Page){await expect(page.getByRole('dialog',{name:'心跳猎人 · 玩法说明'})).toBeVisible();await page.getByRole('button',{name:'我已了解，进入准备页'}).click();}
 
+test('交互首页首次推荐，手机可关闭、重开并进入游戏，返回不重复推荐', async ({ page }) => {
+  const starts: string[] = [];
+  page.on('request', r => { if (r.url().endsWith('/heartbeat-hunter/start')) starts.push(r.url()); });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  const invite = page.getByTestId('welcome-onboarding');
+  await expect(invite).toBeVisible();
+  await expect(page.getByRole('dialog')).toHaveCount(1);
+  await expect(invite.getByRole('heading', {name: /心跳猎人/})).toBeVisible();
+  const play = invite.getByRole('button', { name: '开始心跳挑战', exact: true });
+  await expect(play).toBeInViewport({ ratio: 1 });
+  await expect(invite.getByRole('button', { name: '先逛逛平台' })).toBeInViewport({ ratio: 1 });
+  expect(await invite.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  await shot(page, 'welcome_home_mobile');
+  await page.keyboard.press('Escape');
+  await expect(invite).toBeHidden();
+  await page.reload();
+  await expect(page.locator('.home-player')).toBeVisible();
+  await expect(invite).toBeHidden();
+  await page.getByRole('button', {name: '心跳猎人', exact: true}).click();
+  await expect(invite).toBeVisible();
+  await play.click();
+  await tutorial(page);
+  await expect(page.getByText('准备就绪', { exact: true })).toBeVisible();
+  expect(starts).toEqual([]);
+  await page.goBack();
+  await expect(page.locator('.home-player')).toBeVisible();
+  await expect(invite).toBeHidden();
+});
+
+test('直接进入 Agent 不打断，返回交互首页时才推荐小游戏', async ({ page }) => {
+  await page.goto('/agent');
+  await expect(page.getByRole('heading', { name: '智能心电 Agent' })).toBeVisible();
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  await page.getByRole('link', { name: '交互首页', exact: true }).click();
+  await expect(page.getByTestId('welcome-onboarding')).toBeVisible();
+  await shot(page, 'welcome_home_desktop');
+  await page.locator('.welcome-onboarding-modal .ant-modal-close').click();
+  await expect(page.getByTestId('welcome-onboarding')).toBeHidden();
+  await page.goto('/dashboard');
+  await expect(page.getByRole('region',{name:'心跳猎人游戏推荐'})).toBeVisible();
+  await expect(page.getByTestId('welcome-onboarding')).toBeHidden();
+});
+
 test('首次欢迎、跳过无游戏请求、勾选持久化、刷新不重现、清除后重现',async({page})=>{
  const gameRequests:string[]=[];page.on('request',r=>{if(r.url().includes('/api/games/'))gameRequests.push(r.url());});await page.goto('/');
  await expect(page.getByRole('dialog',{name:'欢迎来到 ECG-AI！'})).toBeVisible();await expect(page.getByText('心电波形预览',{exact:true})).toBeVisible();
- await page.getByRole('checkbox',{name:'下次不再自动显示'}).check();await page.getByRole('button',{name:'先逛逛平台',exact:true}).click();await expect(page.getByTestId('welcome-onboarding')).toBeHidden();await expect(page).toHaveURL(/\/dashboard$/);expect(gameRequests).toEqual([]);
+ await page.getByRole('checkbox',{name:'下次不再自动显示'}).check();await page.getByRole('button',{name:'先逛逛平台',exact:true}).click();await expect(page.getByTestId('welcome-onboarding')).toBeHidden();await expect(page).toHaveURL(/\/$/);expect(gameRequests).toEqual([]);
  const state=await page.evaluate(key=>JSON.parse(localStorage.getItem(key)!),key);expect(state).toMatchObject({version:1,completed:true,choice:'browse',doNotAutoShow:true});
- await page.reload();await expect(page.getByRole('heading',{name:'项目总览',exact:true})).toBeVisible();await expect(page.getByTestId('welcome-onboarding')).toBeHidden();
+ await page.reload();await expect(page.locator('.home-player')).toBeVisible();await expect(page.getByTestId('welcome-onboarding')).toBeHidden();
  await page.evaluate(key=>localStorage.removeItem(key),key);await page.reload();await expect(page.getByTestId('welcome-onboarding')).toBeVisible();
 });
 

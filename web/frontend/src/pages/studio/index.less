@@ -179,6 +179,29 @@
     gap: 18px;
     white-space: nowrap;
   }
+  .studio-tools .studio-game {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 36px;
+    gap: 7px;
+    padding: 0 11px;
+    color: #115cf3;
+    font-size: 14px;
+    font-weight: 600;
+    background: #ecf4ff;
+    border-radius: 10px;
+    svg { width: 22px; }
+    &:hover { background: #dbeaff; }
+    @media (max-width: 1370px) and (min-width: 901px), (max-width: 520px) {
+      padding: 0;
+      span { display: none; }
+    }
+  }
+  @media (max-width: 365px) {
+    .studio-header .studio-tools { gap: 7px; }
+  }
   .studio-status {
     padding-right: 18px;
     border-right: 1px solid var(--stroke);

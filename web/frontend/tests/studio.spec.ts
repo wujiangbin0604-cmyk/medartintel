@@ -17,6 +17,9 @@ async function segment(page: Page, route: string) {
 const errors: string[] = [];
 test.beforeEach(async ({ page }) => {
   errors.length = 0;
+  await page.addInitScript(() =>
+    localStorage.setItem('ecg_ai_welcome_v1', JSON.stringify({ version: 1, completed: true })),
+  );
   page.on('pageerror', (e) => errors.push(e.message));
 });
 test.afterEach(() => expect(errors).toEqual([]));
@@ -135,9 +138,6 @@ test('recover a failed request, keep mobile layouts and reduced motion usable', 
 });
 
 test('existing workspace and dashboard stay accessible', async ({ page }) => {
-  await page.addInitScript(() =>
-    localStorage.setItem('ecg_ai_welcome_v1', JSON.stringify({ version: 1, completed: true })),
-  );
   await segment(page, '/analysis');
   await page.getByText('完整工作台', { exact: true }).click();
   await expect(page.locator('.waveform-chart').first()).toBeVisible();

@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from '@umijs/max';
 import { Dropdown } from 'antd';
 import { AppstoreOutlined, SettingOutlined } from '@ant-design/icons';
+import GamepadIcon from '@/components/GamepadIcon';
+import { showWelcome } from '@/components/onboarding/state';
 import { ECGMark } from '@/components/MedicalVisuals';
 import { useMotionSettings, type MotionMode } from '@/utils/motion';
 
@@ -62,6 +64,12 @@ export default function Header({
           <span className="studio-status" data-online={online}>
             {online === false ? '服务不可用' : 'MIT-BIH'}
           </span>
+          {page === '/' && (
+            <button type="button" className="studio-game" aria-label="心跳猎人" aria-haspopup="dialog"
+              title="心跳猎人" onClick={showWelcome}>
+              <GamepadIcon /><span>心跳猎人</span>
+            </button>
+          )}
           <Dropdown
             trigger={['click']}
             menu={{

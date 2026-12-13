@@ -16232,8 +16232,8 @@
     },
     {
       "path": "web/docs/welcome_onboarding.md",
-      "bytes": 11293,
-      "sha256": "6fca367eb87fc5a9317524e7cfd96b774743bc9c3cf201217395452eb5293c15"
+      "bytes": 10944,
+      "sha256": "9a717c06978f5074ae3bb6088ae08d4e79c6fa63c8d1067120b9953137a9b475"
     },
     {
       "path": "web/frontend/.umirc.ts",
@@ -16281,19 +16281,19 @@
       "sha256": "6cd6f9ebfff666122f54d6b76f7b4f245c07984f8cd3e4eb9f9f15498f471ee0"
     },
     {
-      "path": "web/frontend/dist/255.async.js",
-      "bytes": 12680,
-      "sha256": "3a59e3ba6821992957569874b43e5b9015985ed68f3ab596301408927e196202"
-    },
-    {
       "path": "web/frontend/dist/290.async.js",
       "bytes": 24568,
       "sha256": "56e60a8c86081941015e6c0f52043501d5a5d57e7b0138595f0e425740edaef0"
     },
     {
       "path": "web/frontend/dist/295.async.js",
-      "bytes": 14303,
-      "sha256": "9e7672fdb535ec0740fb53496a60e3f6a27cfa256974982f7a99cf6c49977465"
+      "bytes": 17817,
+      "sha256": "31f0eb09033b6d37a16a7f3006ea354f6fb06323fddf39cc1b35c9316f881c19"
+    },
+    {
+      "path": "web/frontend/dist/326.async.js",
+      "bytes": 7755,
+      "sha256": "f8ea2379270c7e25688f73664c1e96130e5f7fe6cf21118fb9e8cea89901c6da"
     },
     {
       "path": "web/frontend/dist/33.async.js",
@@ -16306,9 +16306,9 @@
       "sha256": "d84a2cdf0f19c85bb69477ec824de8b888e8d73d9904a12a8d63530b972d7843"
     },
     {
-      "path": "web/frontend/dist/414.async.js",
-      "bytes": 56511,
-      "sha256": "7cb4fcf3d99ee82b8125d334a8f6f2ec09aeec8721a7fb0c9a5efaf8ff7b1c05"
+      "path": "web/frontend/dist/369.async.js",
+      "bytes": 12071,
+      "sha256": "50ca7d674336117f91627098a2d04ed5e1084a0e8190ee0cce1f0fd83c6a19f5"
     },
     {
       "path": "web/frontend/dist/417.async.js",
@@ -16316,14 +16316,19 @@
       "sha256": "bd14ade3337c2bfaa457437b37f36281a5d1d9d672f441da411987931845583b"
     },
     {
+      "path": "web/frontend/dist/466.async.js",
+      "bytes": 58259,
+      "sha256": "dfc0e971fd189ed28bcf60416fe73dd8bbcc009c015914e008a7716ed10f192a"
+    },
+    {
+      "path": "web/frontend/dist/481.async.js",
+      "bytes": 17348,
+      "sha256": "f5d36a13a8742c18d24dc9da964f449ccef4729f907cea4b447f636346690347"
+    },
+    {
       "path": "web/frontend/dist/487.async.js",
       "bytes": 11483,
       "sha256": "5efeefad5bf5a27fd7f68109b40d8c69bb8d194218b4352a45f080c3b17d2940"
-    },
-    {
-      "path": "web/frontend/dist/586.async.js",
-      "bytes": 18274,
-      "sha256": "db40145656879e434555a908f468910d20430c0b3fb3a7d72224ff515af0557c"
     },
     {
       "path": "web/frontend/dist/587.async.js",
@@ -16341,24 +16346,14 @@
       "sha256": "33382174cc032539888cb12f216ac23f14face8475a2f23c625247aa6aa27c06"
     },
     {
-      "path": "web/frontend/dist/634.async.js",
-      "bytes": 9306,
-      "sha256": "1edab34d2bb63da903b37b249f6195029fec31272242448dbbea7309e5b163b1"
-    },
-    {
       "path": "web/frontend/dist/65.async.js",
       "bytes": 14533,
       "sha256": "6980ff7ff727b575c805745bcb77c3ad2d27d17f045b7b0c4c2713c7a925785a"
     },
     {
       "path": "web/frontend/dist/674.async.js",
-      "bytes": 56077,
-      "sha256": "0782905b35a2cfe3ed403ecb54d8a548dc4fd8f2486c23158cf3d9b07d50c48b"
-    },
-    {
-      "path": "web/frontend/dist/674.chunk.css",
-      "bytes": 18882,
-      "sha256": "caa787b1dbfcd0d0dcceb7845ba7ba2827788673f3e1736b3daa6404033a0689"
+      "bytes": 49980,
+      "sha256": "a4e4e20fb7e98ed1aae7dbac54eeeed6d1a03a6ff4ab007dcf89f449c47589d4"
     },
     {
       "path": "web/frontend/dist/71.async.js",
@@ -16371,11 +16366,6 @@
       "sha256": "4467b6012390e875357416fa36410db8e8bd6c4b250dcf423459a36a5a4c5996"
     },
     {
-      "path": "web/frontend/dist/737.async.js",
-      "bytes": 11257,
-      "sha256": "c40341a1d86ba16158f8891f18f234d7c45337cafe9cc364728cdd000a8666ef"
-    },
-    {
       "path": "web/frontend/dist/79.async.js",
       "bytes": 19555,
       "sha256": "46d44825ba23ce22259ee45719c029c05e7c1950644372f4c4a7d5f99b85f739"
@@ -16386,9 +16376,14 @@
       "sha256": "8c6fde78ebf3284ff7b32252aa7f96aea6ddcc896365807b4e504c0a469df2d8"
     },
     {
+      "path": "web/frontend/dist/83.async.js",
+      "bytes": 10029,
+      "sha256": "3e0edd7eb9bba66715e805daee0020842ba3b394605ef70e5152b81f26b52fa1"
+    },
+    {
       "path": "web/frontend/dist/831.async.js",
-      "bytes": 13674,
-      "sha256": "37fd5bf1e4038b6352011a230fa066a56c828ec3aa8b125710c45bdc409321d7"
+      "bytes": 13827,
+      "sha256": "a7a08798c5a43080a3e66083ad7f79deb9768afb45af75ef440b54e69c0c167b"
     },
     {
       "path": "web/frontend/dist/862.async.js",
@@ -16401,14 +16396,14 @@
       "sha256": "20ca6d1c318c2ed969c8a949653c503e4e6bdbd2227e3089aab1d85fdcd8ac18"
     },
     {
+      "path": "web/frontend/dist/968.async.js",
+      "bytes": 13619,
+      "sha256": "e9f49ac023c3fe76e28a0f9ab0d636232d26edbc481162cb7a6de2514562e718"
+    },
+    {
       "path": "web/frontend/dist/98.async.js",
       "bytes": 1173809,
       "sha256": "a6e892080d7eaf40d353f6c2dc2b016d4f5973b64d3c03c23f645f2ea2f83f13"
-    },
-    {
-      "path": "web/frontend/dist/996.async.js",
-      "bytes": 9477,
-      "sha256": "450e2ee2b84232272b978f655853b8677492c4485fa409b3dcbb0b2af41f4d2a"
     },
     {
       "path": "web/frontend/dist/ecg-mark.svg",
@@ -16422,13 +16417,13 @@
     },
     {
       "path": "web/frontend/dist/layouts__index.async.js",
-      "bytes": 12263,
-      "sha256": "3970e403eafb417631a9055bee824f9d3aabbffbb4b49dadc6409f69eff5aeb5"
+      "bytes": 20010,
+      "sha256": "c89f858b359991ce8ca12159c59cfd25c84a419fc593199b2a748766f154a1a6"
     },
     {
       "path": "web/frontend/dist/layouts__index.chunk.css",
-      "bytes": 59200,
-      "sha256": "57c7c50be8e9dc4b3d7ef54cd143ecdbb12e4fe174c4eeeb658a5e266baa7d6b"
+      "bytes": 53640,
+      "sha256": "78be1fede74eda5fab5b4c6d2632b7e07fb232db5efb7d11229453568800b47d"
     },
     {
       "path": "web/frontend/dist/p__agent-lab__index.async.js",
@@ -16452,18 +16447,23 @@
     },
     {
       "path": "web/frontend/dist/p__ai-detection__index.async.js",
-      "bytes": 6414,
-      "sha256": "8cdef30fd4e79461631e5fcbc9a63155ff7910c378016080293b4b762df77baa"
+      "bytes": 50141,
+      "sha256": "103d5813726bc52d10e676ecc964a180c44e3523ab66bef6db65187c7bc9710d"
+    },
+    {
+      "path": "web/frontend/dist/p__ai-detection__index.chunk.css",
+      "bytes": 18882,
+      "sha256": "caa787b1dbfcd0d0dcceb7845ba7ba2827788673f3e1736b3daa6404033a0689"
     },
     {
       "path": "web/frontend/dist/p__dashboard__index.async.js",
-      "bytes": 15541,
-      "sha256": "615905f8768d18b0226d56c460a4e9646365d28003fbd53c2798cfd9caae4480"
+      "bytes": 9885,
+      "sha256": "0a52e9a4a31b817bd54e239f6d13d3c070470dc8b96b5b698401e4d6616c2093"
     },
     {
       "path": "web/frontend/dist/p__dashboard__index.chunk.css",
-      "bytes": 10650,
-      "sha256": "cd63342d1fb65229db2fc6beffad049d5a1d43a0a4f4049cb37e7d39be7ede52"
+      "bytes": 5090,
+      "sha256": "43362a7b9fde5ac9aa910b622e2294e29b2a6126e106a507a37bc395ed636826"
     },
     {
       "path": "web/frontend/dist/p__experience-lab__index.async.js",
@@ -16487,8 +16487,8 @@
     },
     {
       "path": "web/frontend/dist/p__generalization__index.async.js",
-      "bytes": 9083,
-      "sha256": "fe095979740f16cfdc91b2637b33279694f5aa620c0a4347f25b1a723df341f6"
+      "bytes": 8917,
+      "sha256": "a6847dcba47ac480962a9d7c586228c21e82aeff41da587ab7a96fce79d578a5"
     },
     {
       "path": "web/frontend/dist/p__interactive-lab__HeartbeatHunter.async.js",
@@ -16507,8 +16507,8 @@
     },
     {
       "path": "web/frontend/dist/p__presentation-demo__index.chunk.css",
-      "bytes": 10650,
-      "sha256": "cd63342d1fb65229db2fc6beffad049d5a1d43a0a4f4049cb37e7d39be7ede52"
+      "bytes": 23971,
+      "sha256": "4123bf4fc68fa300c4f0b9568e78bc614feeb5a720c208c48ee08f765d15657d"
     },
     {
       "path": "web/frontend/dist/p__rhythm-lab__index.async.js",
@@ -16532,18 +16532,18 @@
     },
     {
       "path": "web/frontend/dist/p__studio__index.async.js",
-      "bytes": 44905,
-      "sha256": "42a00ffee22f1f528c23dcb81da7405bac9d16aa4cf43be975d85122181b9a63"
+      "bytes": 46704,
+      "sha256": "3b8b2c7f45141d4c1c9de3ff311fe35c9a43af711e11b1c2ebd06dc45510cf52"
     },
     {
       "path": "web/frontend/dist/p__studio__index.chunk.css",
-      "bytes": 22956,
-      "sha256": "b089a5bb9746618823560bfa758864e0bfefb1587bdc22b8227296240ab8e518"
+      "bytes": 23553,
+      "sha256": "281c4c4909e56abb538a8e605fd0eeec8269b2b23a9581bab418e2a8826e5fc1"
     },
     {
       "path": "web/frontend/dist/preload_helper.js",
-      "bytes": 3833,
-      "sha256": "b930cbd205c580bc66a870db48f2cd427e0aad0aa4dccf8a6d81002945059d88"
+      "bytes": 3799,
+      "sha256": "83bee773eace63362acd000667c690dab67f6f673c4b0edfa9a61d1f923717c5"
     },
     {
       "path": "web/frontend/dist/umi.css",
@@ -16552,8 +16552,8 @@
     },
     {
       "path": "web/frontend/dist/umi.js",
-      "bytes": 738383,
-      "sha256": "8f91c5275d03c21774a5ae4e55ce447ef62f46d9e3167bd1810e9c007d3b6761"
+      "bytes": 738400,
+      "sha256": "1d74a4a0c5b3b67c6ae8d7b1866263fbd4e48744505b7aa24461f8b6e193b569"
     },
     {
       "path": "web/frontend/package-lock.json",
@@ -16617,8 +16617,8 @@
     },
     {
       "path": "web/frontend/playwright.studio.config.ts",
-      "bytes": 400,
-      "sha256": "f66db861f7d04ac0e1f6b8239da0fc1ab21fa0c2544a0eb211e6318897f38020"
+      "bytes": 430,
+      "sha256": "977d1d0a81320a3f1a13eb5c6c1566431ceb11fa14b02081fc693ad3afcf3060"
     },
     {
       "path": "web/frontend/playwright.v7.config.ts",
@@ -16682,8 +16682,8 @@
     },
     {
       "path": "web/frontend/src/components/onboarding/ECGPreview.tsx",
-      "bytes": 2940,
-      "sha256": "a44362b35b7aef03541cdcf80962d508f455af03407c17a33566e222e27f0d87"
+      "bytes": 2449,
+      "sha256": "b24194e2ea69019268305df8704df74f438765a99476d5905b6984289adc703d"
     },
     {
       "path": "web/frontend/src/components/onboarding/GameRecommendation.tsx",
@@ -16692,8 +16692,8 @@
     },
     {
       "path": "web/frontend/src/components/onboarding/WelcomeOnboarding.tsx",
-      "bytes": 5412,
-      "sha256": "4ade157c6f3c0071c5b3b8720c24d865d96031775dc91d4e042a0694a60e028c"
+      "bytes": 3960,
+      "sha256": "bced53d168907c9b53e17d9ea621f133cf00bf29f0123f70797d03bf503cc453"
     },
     {
       "path": "web/frontend/src/components/onboarding/state.ts",
@@ -16702,8 +16702,8 @@
     },
     {
       "path": "web/frontend/src/components/onboarding/welcome.less",
-      "bytes": 9689,
-      "sha256": "2884517d8971578e74bd2158000a56c898035e2ebe17517dfd33a6b6fbf72040"
+      "bytes": 5121,
+      "sha256": "ad6964da98ac3a5560e89aa1e48affc4bce74b9b692c1344399fbec856f46741"
     },
     {
       "path": "web/frontend/src/design.ts",
@@ -16727,13 +16727,13 @@
     },
     {
       "path": "web/frontend/src/layouts/MedicalLayout.tsx",
-      "bytes": 6224,
-      "sha256": "79f9629b65d6539e3f618e7edcf5f675ae7ec7fd186c123e327ab9baf2663258"
+      "bytes": 6128,
+      "sha256": "513d682437af72b4b06a452fc596c0e69b3a5c00a0d5061c11e5f41071958778"
     },
     {
       "path": "web/frontend/src/layouts/index.tsx",
-      "bytes": 330,
-      "sha256": "4e31c20902870c4eb706b8a4da62b7d78722ef0ef61996d2b64cdd2980dcb475"
+      "bytes": 529,
+      "sha256": "1261e97b49bac2e1cd2c5650b17f1246ecd9125c2dd6dba8bf90242dbfcac841"
     },
     {
       "path": "web/frontend/src/pages/agent-lab/index.tsx",
@@ -16897,8 +16897,8 @@
     },
     {
       "path": "web/frontend/src/pages/studio/Header.tsx",
-      "bytes": 3100,
-      "sha256": "666d6ac57e813b7bfcbcdda0cf19b0496046522244e7e338b59f04504766be0a"
+      "bytes": 3497,
+      "sha256": "b406b08a3839857f8e6b21dbd2666d94b6d9fee95d9258e8a57258539215b636"
     },
     {
       "path": "web/frontend/src/pages/studio/Heart.tsx",
@@ -16912,8 +16912,8 @@
     },
     {
       "path": "web/frontend/src/pages/studio/index.less",
-      "bytes": 27126,
-      "sha256": "4a9b17ad4bf0620c9bda3e9e815772c74ef759df57396ed4366740da35fa7de0"
+      "bytes": 27701,
+      "sha256": "0d24d597f388d380c15aed920b7616c10a00de20728942c3058b58f57c497b2b"
     },
     {
       "path": "web/frontend/src/pages/studio/index.tsx",
@@ -17033,7 +17033,7 @@
     {
       "path": "web/frontend/tests/studio.spec.ts",
       "bytes": 7138,
-      "sha256": "0deef25608474ddacb1c0cf67bfc2be1fd927c7c06a6ced9d1b34d2341a0c357"
+      "sha256": "ec53fb33a94599aea95e638542668356d35d0d1a164a46fccd3d4567d44dcab5"
     },
     {
       "path": "web/frontend/tests/v7-agent.spec.ts",
@@ -17042,8 +17042,8 @@
     },
     {
       "path": "web/frontend/tests/welcome-onboarding.spec.ts",
-      "bytes": 13014,
-      "sha256": "efd9358004511644689a1a139b8a0d4bc66d0461f9114b15eab6182c94f75b40"
+      "bytes": 15311,
+      "sha256": "beaeb7e74868673e186afb3ad708b49ad6d5a2fbf67494ffa4144ea38ccea41c"
     },
     {
       "path": "web/frontend/tests/workspace.spec.ts",
