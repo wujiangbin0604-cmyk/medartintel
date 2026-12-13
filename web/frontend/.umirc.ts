@@ -5,7 +5,10 @@ export default defineConfig({
   esbuildMinifyIIFE: true,
   layout: false,
   routes: [
-      { path: '/', redirect: '/dashboard' },
+      { path: '/', component: '@/pages/studio' },
+      { path: '/analysis', component: '@/pages/studio' },
+      { path: '/replay', component: '@/pages/studio' },
+      { path: '/experience-lab', component: '@/pages/experience-lab' },
       { path: '/dashboard', component: '@/pages/dashboard' },
       { path: '/ai-detection', component: '@/pages/ai-detection' },
       { path: '/ai-inference', component: '@/pages/ai-detection' },

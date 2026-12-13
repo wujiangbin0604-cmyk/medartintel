@@ -9,6 +9,17 @@ from pathlib import Path
 import shutil
 
 
+# Only the published inference inputs can be added to an older installation.
+# An existing frozen input must always match. Training arrays remain protected.
+FROZEN_INPUTS = {
+    "results/experience/standard/evaluation.npz",
+    "results/rl_agent/cache/evidence.npz",
+    *(f"results/experience/standard/target_{10000 + seed}.pt" for seed in (17, 29, 43, 61, 89)),
+    *(f"results/rl_agent/nested_v2/{task}/fold{fold}/cache/evidence.npz"
+      for task in ("nsv", "nsvf") for fold in range(5)),
+}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("target", type=Path, help="Existing ECG-AI project directory")
@@ -32,11 +43,14 @@ def main():
             raise RuntimeError("Update path escapes project")
         research_checkpoint = (relative.suffix == ".pt" and relative.name == "best.pt"
                                and relative.parts[:3] == ("research_extensions", "rhythm_fusion", "results"))
-        if relative.name == ".env" or "runtime" in relative.parts or relative.suffix in {".sqlite3", ".npz", ".dat", ".atr", ".hea", ".joblib"} or (relative.suffix == ".pt" and not research_checkpoint):
+        immutable = research_checkpoint or relative.as_posix() in FROZEN_INPUTS
+        if (relative.name == ".env" or "runtime" in relative.parts
+                or relative.suffix in {".sqlite3", ".dat", ".atr", ".hea", ".joblib"}
+                or (relative.suffix in {".npz", ".pt"} and not immutable)):
             raise RuntimeError("Update contains protected data")
         if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != entry["sha256"]:
             raise RuntimeError("Payload checksum mismatch: " + entry["path"])
-        if research_checkpoint and destination.exists() and hashlib.sha256(destination.read_bytes()).hexdigest() != entry["sha256"]:
+        if immutable and destination.exists() and hashlib.sha256(destination.read_bytes()).hexdigest() != entry["sha256"]:
             raise RuntimeError("Existing research checkpoint differs; use a new experiment directory: " + entry["path"])
     # Check the complete resulting deployment before copying anything. An older
     # server may not have launchers that were introduced after its initial ZIP.

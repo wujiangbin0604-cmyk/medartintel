@@ -11,7 +11,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
 RUNTIME_MANIFEST = "deploy/ubuntu22/bundle_manifest.json"
-CODE_PREFIXES = ("deploy/", "web/backend/", "web/frontend/", "web/docs/site_reports/", "research_extensions/")
+CODE_PREFIXES = ("deploy/", "web/backend/", "web/frontend/", "web/docs/site_reports/", "research_extensions/",
+                 "docs/engineering/", "tests/", "results/experience/standard/")
 RELEASE_DAY = datetime.now(timezone(timedelta(hours=8))).date()
 
 
@@ -23,7 +24,8 @@ def payload(path: Path) -> bytes:
 def build(output: Path) -> dict:
     runtime = json.loads((ROOT / RUNTIME_MANIFEST).read_text(encoding="utf-8"))
     paths = {entry["path"] for entry in runtime["files"]
-             if "/" not in entry["path"] or entry["path"].startswith(CODE_PREFIXES)}
+             if "/" not in entry["path"] or entry["path"].startswith(CODE_PREFIXES)
+             or (entry["path"].startswith("results/rl_agent/") and entry["path"].endswith("/cache/evidence.npz"))}
     paths.update({RUNTIME_MANIFEST, ".dockerignore", ".gitignore", ".gitattributes"})
     paths.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "deploy/update").rglob("*")
                  if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc")

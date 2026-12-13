@@ -1,0 +1,24 @@
+{
+  "schema_version": "experience-v1",
+  "git_commit": "871f1eee0225538648732bbd18ead2d68ce6c2cf",
+  "code_sha256": {
+    "__init__.py": "d7abef581974b519ab2a308105e9cf3d406ae9d15af29e4f977968006c52a270",
+    "__main__.py": "b72d6210c14303737821fbb3c2f6a4b0fd2ab11b4e77469141e2cd5a4a1e876e",
+    "archive_run_code.py": "35540d509c62688ef7746062fd03275299163c737e18f2b8ac2e83b6c745e1c0",
+    "common.py": "54a56d11943ff987227c162ffd98f8d90337d222b1f0c93862a02652b273a4fe",
+    "complete_controls.py": "767c049e37bf17b899f968d4c24aec8ccedbca8c000c305add28258a2df83591",
+    "credential_runner.py": "c4e6fd2a59c9ce7daf3bd123d409613f19bdd583031534f251b381171afe62b5",
+    "data.py": "bc999139e5cda31a9986ce6252926613b3dfc222bf77d5a81536623e8090e815",
+    "discovery.py": "13dfb0bef7665810287a2e089b972b58bc8f3775c0cea54ccfcc0f1660baf299",
+    "environment.py": "f53d833f907e089ac4e949c43e7314ad7a9326cd038f975a07465a9a285cc21b",
+    "memory.py": "fbeea07f79ecd650bb4786f1a570f8a0e963263ae9d8ca13915818c77ed1408c",
+    "policies.py": "1762e25cdc9686c0c455472529984d662f0e71f71da88ba2762d6552b5c5f77f",
+    "reporting.py": "51db24f581856be61aeaede6891575cc4c1fca5a41f06163b322656a821c83e4",
+    "runner.py": "18cc8d2afaca1248b301af80139fd02297252ca78535824d0c71ef1295a85ac6",
+    "statistics.py": "e49ec082cba6b2bbe491bab58746e9b4cfdbf31c446f94ef68088c50f0efd71d",
+    "verification.py": "08f5ec5fdb2e0d2d21afb3ce35306ef627ed6a2884ec3b7ed847a7fe4d5a7670"
+  },
+  "time_unix": 1796838772.2917383,
+  "source_directory": "standard_20261210",
+  "original_evaluation_lock_sha256": "f0121b98d17133fe14259860f7c12d345deb3dbbbf7cdceac40b4f116cf36033"
+}

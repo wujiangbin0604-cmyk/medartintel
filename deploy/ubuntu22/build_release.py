@@ -30,6 +30,10 @@ def selected_files():
         files.update((ROOT / "web/frontend").glob(pattern))
     tree("web/docs/site_reports")
     tree("docs")
+    tree("research_extensions/experience")
+    files.update(ROOT / name for name in ("PAPER_V7.md", "CHANGELOG.md", "results/experience/standard/evaluation.npz"))
+    # Only frozen inference inputs belong to a release. Exclude training arrays.
+    files.update((ROOT / "results/rl_agent").rglob("evidence.npz"))
     tree("paper")
     files.update(ROOT / name for name in ("requirements-rl.txt", "AGENTS.md", "PAPER_V6.md"))
     # Research inference uses the exported alignment/JSON/checkpoints, never training NPZ.
@@ -47,6 +51,11 @@ def selected_files():
     for name in ("FINAL_REVIEW.md", "SUBMISSION_CHECKLIST.md", "deploy/diagnose_public_demo.py"):
         if (ROOT / name).is_file():
             files.add(ROOT / name)
+    volatile = ("results/rl_agent/tasks/", "results/rl_agent/tasks_v3/",
+                "results/rl_agent/llm_v3/", "results/rl_agent/llm/")
+    files = {p for p in files if not p.relative_to(ROOT).as_posix().startswith(volatile)
+             and not set(p.parts) & {".pytest_cache", "browser-traces"}
+             and p.suffix not in {".log", ".tmp", ".sqlite3"}}
     excluded = {"bundle_manifest.json", "package_validation.json", ".env"}
     return sorted((p for p in files if p.name not in excluded), key=lambda p: p.relative_to(ROOT).as_posix())
 
@@ -71,7 +80,10 @@ def main():
     paths = [p.relative_to(ROOT).as_posix() for p in files]
     assert len(paths) == len({p.casefold() for p in paths}), "Case-colliding paths"
     assert "web/frontend/dist/index.html" in paths and "deploy/ubuntu22/reference_predictions.json" in paths
-    assert not any(".venv" in p.split("/") or "runtime" in p.split("/") or p.endswith(".npz") for p in paths)
+    assert not any(".venv" in p.split("/") or "runtime" in p.split("/") for p in paths)
+    assert all(p == "results/experience/standard/evaluation.npz" or
+               (p.startswith("results/rl_agent/") and p.endswith("/evidence.npz"))
+               for p in paths if p.endswith(".npz"))
     entries = [{"path": p.relative_to(ROOT).as_posix(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
                for p in files if p.name != ".dockerignore" for data in [payload(p)]]
     levels = json.loads((ROOT / "web/backend/game_data/heartbeat_levels.json").read_text(encoding="utf-8"))

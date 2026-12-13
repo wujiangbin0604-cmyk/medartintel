@@ -1,0 +1,11 @@
+{
+  "version": "independent-functional-v1",
+  "comparison_states": "1000 observable discovery states sampled before extraction with split_seed=20261210",
+  "candidate_comparison": "Same training stage, different source seed; executable recommended actions and coverage, not prose similarity",
+  "minimum_jointly_covered_states": 20,
+  "minimum_functional_agreement_on_union": 0.8,
+  "minimum_distinct_source_seeds_including_self": 3,
+  "validated_reproduction": "The reference and matching partners must all pass the supplemental isolated-patient verifier",
+  "empty_memories": "Undefined agreement when neither recommends an executable action; never count silence as successful reproduction",
+  "interpretation": "Exploratory functional criterion; not clinical or confirmatory evidence. One LLM extraction per seed-stage cell does not separate source-seed variation from LLM randomness."
+}

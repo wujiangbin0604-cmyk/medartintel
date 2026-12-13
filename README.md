@@ -60,7 +60,7 @@ python -m pip install -r requirements-rl.txt
 python -m uvicorn web.backend.production:app --host 127.0.0.1 --port 8000
 ```
 
-访问 http://127.0.0.1:8000/agent。仓库包含前端构建、原始 ECG、冻结模型及页面运行资产。Windows 启动器、Linux、Docker 与环境诊断统一见[本地部署](DEPLOY_LOCAL.md)；GPT、DeepSeek 和其他兼容服务的配置见 [Agent 使用指南](docs/rl_agent/USER_GUIDE.md)。
+打开[交互首页](http://127.0.0.1:8000/)，通过顶部导航进入[智能心电 Agent](http://127.0.0.1:8000/agent)。心拍分析、模型分歧回放读取真实历史信号。右上角「全部功能」可进入强化学习、Agent 科研和[经验认知实验室](http://127.0.0.1:8000/experience-lab)。仓库包含前端构建、原始 ECG、冻结模型及页面运行资产。Windows 启动器、Linux、Docker 与环境诊断统一见[本地部署](DEPLOY_LOCAL.md)；GPT、DeepSeek 和其他兼容服务的配置见 [Agent 使用指南](docs/rl_agent/USER_GUIDE.md)。
 
 ## 科研文档、引用与许可
 

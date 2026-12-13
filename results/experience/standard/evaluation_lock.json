@@ -1,0 +1,15 @@
+{
+  "identity": {
+    "config_sha256": "2015928272475cf46eecfb5a3b1f6866aff4f84e93b13b7877f443a729d4720d",
+    "knowledge_sha256": "c44b9d43a96ed08d26780f5c3d660460c568f12856212c878ae2188c1550870a",
+    "targets": {
+      "17": "a516f6c8f1268acbbf84dddfdb6452a3977c8d57f5d2630dbf3101e6a9566b2b",
+      "29": "6810f4dd0a7359781ad88494a535f177ae9b21867bc919f3bd3add1fef416054",
+      "43": "87d60b6249d284ff7ec222e6f38c2b439eb41375933b503f6b8bde85465b656e",
+      "61": "b03b3d4516ab0a49f2852e45d33d2f210975be690c42dda46ee5d715b4b9f2c8",
+      "89": "5fa0830bf4ca5591f65b4dd60dfd0eb2df437b54dc5a8e059e4c7e74a5cefa33"
+    }
+  },
+  "time_unix": 1796833893.103934,
+  "role": "prespecified development holdout, not virgin final test"
+}

@@ -72,7 +72,9 @@ def make_package(snapshot, package, target=None):
             if destination.is_file() and hashlib.sha256(destination.read_bytes()).digest() == hashlib.sha256(content).digest():
                 continue
             research = source.suffix == ".pt" and name.startswith("research_extensions/rhythm_fusion/results/") and source.name == "best.pt"
-            if source.suffix in {".dat", ".hea", ".atr", ".pt", ".joblib"} and not research:
+            experience = name in {f"results/experience/standard/target_{10000 + seed}.pt"
+                                   for seed in (17, 29, 43, 61, 89)}
+            if source.suffix in {".dat", ".hea", ".atr", ".pt", ".joblib"} and not (research or experience):
                 raise ValueError("Original model/ECG missing or changed; update stopped without overwriting it: " + name)
         path = package / "payload" / name
         path.parent.mkdir(parents=True, exist_ok=True)

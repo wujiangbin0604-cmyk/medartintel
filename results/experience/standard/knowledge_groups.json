@@ -1,0 +1,1918 @@
+{
+  "G6": [
+    {
+      "experience_type": "cost_optimization",
+      "description": "Empirical action-return ranking on 75 discovery state visits (association only).",
+      "conditions": [
+        {
+          "field": "lr.confidence",
+          "op": "ge",
+          "value": 0.9472461342811584
+        }
+      ],
+      "recommended_action": "predict_N",
+      "alternative_actions": [],
+      "failure_conditions": [
+        "Outside the observed quantile bin; replay validation may reject."
+      ],
+      "experience_id": "G6-001",
+      "source_policy": "traditional_statistics",
+      "source_seeds": [
+        17,
+        29,
+        43,
+        61,
+        89
+      ],
+      "version": 1,
+      "validation_status": "rejected",
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 75,
+        "supporting_trajectories": [],
+        "discovery_mean_return": 0.9596666666666664,
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {},
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 0.5,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            -0.0008749999999999999
+          ],
+          "subject_214": [
+            -0.0015625000000000222,
+            -0.008574085332979431,
+            -0.0111111111111111,
+            -0.011968750000000002
+          ],
+          "subject_221": [
+            -0.006249999999999978,
+            -0.03602591780518438,
+            -0.03636363636363636,
+            -0.00634375
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": -0.0013020833333333703,
+          "ci95": [
+            -0.0031250000000000444,
+            0.0
+          ]
+        },
+        "macro_f1": {
+          "effect": -0.021380106487184358,
+          "ci95": [
+            -0.03525084043934257,
+            0.0
+          ]
+        },
+        "abnormal_recall": {
+          "effect": -0.02500000000000001,
+          "ci95": [
+            -0.03636363636363636,
+            -0.0111111111111111
+          ]
+        },
+        "decision_cost": {
+          "effect": -0.0031979166666666666,
+          "ci95": [
+            -0.007161458333333334,
+            -0.00014583333333333288
+          ]
+        },
+        "matched_episodes": 218,
+        "matched_patients": [
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "matched_seeds": [
+          89
+        ],
+        "changed_paths": 54,
+        "counterexamples": [
+          "214:2042:intervention:89:validation",
+          "221:943:intervention:89:validation",
+          "221:1363:intervention:89:validation",
+          "221:1408:intervention:89:validation",
+          "221:1832:intervention:89:validation"
+        ],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": false,
+          "noninferiority": false,
+          "benefit": true
+        }
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "experience_type": "cost_optimization",
+      "description": "Empirical action-return ranking on 159 discovery state visits (association only).",
+      "conditions": [
+        {
+          "field": "quality",
+          "op": "ge",
+          "value": 0.9084468483924866
+        }
+      ],
+      "recommended_action": "predict_N",
+      "alternative_actions": [],
+      "failure_conditions": [
+        "Outside the observed quantile bin; replay validation may reject."
+      ],
+      "experience_id": "G6-002",
+      "source_policy": "traditional_statistics",
+      "source_seeds": [
+        17,
+        29,
+        43,
+        61,
+        89
+      ],
+      "version": 1,
+      "validation_status": "rejected",
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 159,
+        "supporting_trajectories": [],
+        "discovery_mean_return": 0.8755660377358488,
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {},
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 1.0,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            -0.004234375
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_214": [
+            0.0,
+            0.0,
+            0.0,
+            -0.0005937500000000005
+          ],
+          "subject_221": [
+            -0.004687499999999956,
+            -0.02678961704234767,
+            -0.027272727272727275,
+            -0.006515625000000001
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": -0.0007812500000000666,
+          "ci95": [
+            -0.002343749999999978,
+            0.0
+          ]
+        },
+        "macro_f1": {
+          "effect": -0.012712226761880774,
+          "ci95": [
+            -0.026207548903797284,
+            0.0
+          ]
+        },
+        "abnormal_recall": {
+          "effect": -0.015,
+          "ci95": [
+            -0.027272727272727275,
+            0.0
+          ]
+        },
+        "decision_cost": {
+          "effect": -0.001890625,
+          "ci95": [
+            -0.003963541666666667,
+            -9.895833333333198e-05
+          ]
+        },
+        "matched_episodes": 710,
+        "matched_patients": [
+          "subject_112",
+          "subject_214",
+          "subject_221"
+        ],
+        "matched_seeds": [
+          17,
+          29,
+          43,
+          61,
+          89
+        ],
+        "changed_paths": 142,
+        "counterexamples": [
+          "221:943:intervention:89:validation",
+          "221:1408:intervention:89:validation",
+          "221:1832:intervention:89:validation"
+        ],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": true,
+          "noninferiority": false,
+          "benefit": true
+        }
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "experience_type": "cost_optimization",
+      "description": "Empirical action-return ranking on 19 discovery state visits (association only).",
+      "conditions": [
+        {
+          "field": "quality",
+          "op": "le",
+          "value": 0.9084468483924866
+        }
+      ],
+      "recommended_action": "morphology",
+      "alternative_actions": [],
+      "failure_conditions": [
+        "Outside the observed quantile bin; replay validation may reject."
+      ],
+      "experience_id": "G6-003",
+      "source_policy": "traditional_statistics",
+      "source_seeds": [
+        17,
+        29,
+        43,
+        61,
+        89
+      ],
+      "version": 1,
+      "validation_status": "rejected",
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 19,
+        "supporting_trajectories": [],
+        "discovery_mean_return": 0.5407894736842105,
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {},
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 0.5,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.012
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0011249999999999993
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            0.052375
+          ],
+          "subject_214": [
+            0.0234375,
+            0.14003138294014716,
+            0.2111111111111111,
+            0.09715625
+          ],
+          "subject_221": [
+            0.004687499999999956,
+            0.025885741624879333,
+            0.027272727272727268,
+            0.01346875
+          ],
+          "subject_234": [
+            -0.0015625000000000222,
+            -0.0003909304143862591,
+            null,
+            0.012546874999999999
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": 0.004427083333333304,
+          "ci95": [
+            -0.0005208333333333037,
+            0.012499999999999956
+          ]
+        },
+        "macro_f1": {
+          "effect": 0.08301933518853288,
+          "ci95": [
+            -0.00013024225058611005,
+            0.1325331118061588
+          ]
+        },
+        "abnormal_recall": {
+          "effect": 0.10999999999999999,
+          "ci95": [
+            0.027272727272727268,
+            0.2111111111111111
+          ]
+        },
+        "decision_cost": {
+          "effect": 0.0314453125,
+          "ci95": [
+            0.008557291666666666,
+            0.05976041666666666
+          ]
+        },
+        "matched_episodes": 3130,
+        "matched_patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "matched_seeds": [
+          17,
+          29,
+          43,
+          61,
+          89
+        ],
+        "changed_paths": 2504,
+        "counterexamples": [
+          "214:1416:intervention:29:validation",
+          "234:2110:intervention:29:validation",
+          "214:1044:intervention:61:validation",
+          "214:1416:intervention:61:validation",
+          "214:1943:intervention:61:validation"
+        ],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": true,
+          "noninferiority": true,
+          "benefit": false
+        }
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "experience_type": "cost_optimization",
+      "description": "Empirical action-return ranking on 89 discovery state visits (association only).",
+      "conditions": [
+        {
+          "field": "quality",
+          "op": "le",
+          "value": 0.9084468483924866
+        }
+      ],
+      "recommended_action": "lr",
+      "alternative_actions": [],
+      "failure_conditions": [
+        "Outside the observed quantile bin; replay validation may reject."
+      ],
+      "experience_id": "G6-004",
+      "source_policy": "traditional_statistics",
+      "source_seeds": [
+        17,
+        29,
+        43,
+        61,
+        89
+      ],
+      "version": 1,
+      "validation_status": "rejected",
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 89,
+        "supporting_trajectories": [],
+        "discovery_mean_return": 0.5098314606741573,
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {},
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 1.0,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.02028125
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.002781249999999999
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            0.01728125
+          ],
+          "subject_214": [
+            0.004687500000000067,
+            0.02968036398571061,
+            0.033333333333333354,
+            0.041984375
+          ],
+          "subject_221": [
+            0.0,
+            0.0007823484476657816,
+            0.0,
+            0.020085937500000005
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.020929687500000002
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": 0.0007812499999999556,
+          "ci95": [
+            0.0,
+            0.002343749999999978
+          ]
+        },
+        "macro_f1": {
+          "effect": 0.013295284168586385,
+          "ci95": [
+            0.0,
+            0.026607978240771546
+          ]
+        },
+        "abnormal_recall": {
+          "effect": 0.015,
+          "ci95": [
+            0.0,
+            0.033333333333333354
+          ]
+        },
+        "decision_cost": {
+          "effect": 0.020557291666666665,
+          "ci95": [
+            0.01160595703125,
+            0.030100260416666663
+          ]
+        },
+        "matched_episodes": 3130,
+        "matched_patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "matched_seeds": [
+          17,
+          29,
+          43,
+          61,
+          89
+        ],
+        "changed_paths": 3130,
+        "counterexamples": [],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": true,
+          "noninferiority": true,
+          "benefit": false
+        }
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    }
+  ],
+  "G4": [
+    {
+      "experience_type": "signal_quality",
+      "description": "General-knowledge hypothesis, untested on G4: when the observable signal-quality score is very low, avoid trusting a morphology-dependent classifier and abstain pending better signal or review. This is a precautionary heuristic, not an empirically supported G4 result.",
+      "conditions": [
+        {
+          "field": "quality",
+          "op": "le",
+          "value": 0.2
+        }
+      ],
+      "recommended_action": "abstain",
+      "alternative_actions": [
+        "cnn",
+        "lr"
+      ],
+      "failure_conditions": [
+        "The quality score is not calibrated so lower values do not reliably mean worse signal.",
+        "The clinical workflow requires a forced prediction."
+      ],
+      "experience_id": "G4-001",
+      "source_policy": "G4",
+      "source_seeds": [],
+      "version": 1,
+      "validation_status": "rejected",
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 1.0,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_214": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subject_221": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "macro_f1": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abnormal_recall": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "decision_cost": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "matched_episodes": 0,
+        "matched_patients": [],
+        "matched_seeds": [],
+        "changed_paths": 0,
+        "counterexamples": [],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": false,
+          "noninferiority": true,
+          "benefit": false
+        }
+      },
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "dataset": "MIT-BIH development patients",
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 0,
+        "supporting_trajectories": [],
+        "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "counterexamples": [],
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {
+        "status": "hypothesis; independent validation pending"
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "experience_type": "model_conflict",
+      "description": "General-knowledge hypothesis, untested on G4: when the observable model-disagreement score is high, treat the prediction as uncertain and abstain for review instead of selecting an arbitrary model output. This is a generic safety heuristic, not a data-derived association.",
+      "conditions": [
+        {
+          "field": "disagreement",
+          "op": "ge",
+          "value": 0.8
+        }
+      ],
+      "recommended_action": "abstain",
+      "alternative_actions": [
+        "lr",
+        "rf",
+        "cnn"
+      ],
+      "failure_conditions": [
+        "The disagreement score is not scaled such that high values indicate meaningful model conflict.",
+        "A review path is unavailable and a prediction is mandatory."
+      ],
+      "experience_id": "G4-002",
+      "source_policy": "G4",
+      "source_seeds": [],
+      "version": 1,
+      "validation_status": "rejected",
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 0.5,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_214": [
+            -0.014062499999999978,
+            -0.011430445482737528,
+            -0.0111111111111111,
+            0.006546874999999997
+          ],
+          "subject_221": [
+            -0.006249999999999978,
+            -0.030530415303693825,
+            -0.03636363636363636,
+            0.008531249999999999
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": -0.0033854166666666963,
+          "ci95": [
+            -0.008072916666666763,
+            0.0
+          ]
+        },
+        "macro_f1": {
+          "effect": -0.02088266500462721,
+          "ci95": [
+            -0.03381662426901888,
+            0.0
+          ]
+        },
+        "abnormal_recall": {
+          "effect": -0.02500000000000001,
+          "ci95": [
+            -0.03636363636363636,
+            -0.0111111111111111
+          ]
+        },
+        "decision_cost": {
+          "effect": 0.0025130208333333324,
+          "ci95": [
+            0.0,
+            0.0053567708333333314
+          ]
+        },
+        "matched_episodes": 24,
+        "matched_patients": [
+          "subject_214",
+          "subject_221"
+        ],
+        "matched_seeds": [
+          89
+        ],
+        "changed_paths": 24,
+        "counterexamples": [
+          "214:222:intervention:89:validation",
+          "214:531:intervention:89:validation",
+          "214:911:intervention:89:validation",
+          "214:1044:intervention:89:validation",
+          "214:1306:intervention:89:validation",
+          "214:1893:intervention:89:validation",
+          "214:1943:intervention:89:validation",
+          "214:2042:intervention:89:validation",
+          "214:2063:intervention:89:validation",
+          "221:943:intervention:89:validation",
+          "221:1363:intervention:89:validation",
+          "221:1408:intervention:89:validation",
+          "221:1832:intervention:89:validation"
+        ],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": false,
+          "noninferiority": false,
+          "benefit": false
+        }
+      },
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "dataset": "MIT-BIH development patients",
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 0,
+        "supporting_trajectories": [],
+        "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "counterexamples": [],
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {
+        "status": "hypothesis; independent validation pending"
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "experience_type": "uncertainty",
+      "description": "General-knowledge hypothesis, untested on G4: if the selected model's reported confidence is very low, abstain rather than present its class as dependable. This candidate assumes the exposed confidence belongs to the model whose prediction is under consideration; confidence calibration is unknown.",
+      "conditions": [
+        {
+          "field": "lr.confidence",
+          "op": "le",
+          "value": 0.4
+        }
+      ],
+      "recommended_action": "abstain",
+      "alternative_actions": [
+        "predict_N",
+        "predict_V"
+      ],
+      "failure_conditions": [
+        "LR confidence is poorly calibrated or the decision concerns another model.",
+        "The task requires a forced class decision."
+      ],
+      "experience_id": "G4-003",
+      "source_policy": "G4",
+      "source_seeds": [],
+      "version": 1,
+      "validation_status": "rejected",
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 1.0,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_214": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subject_221": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "macro_f1": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abnormal_recall": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "decision_cost": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "matched_episodes": 0,
+        "matched_patients": [],
+        "matched_seeds": [],
+        "changed_paths": 0,
+        "counterexamples": [],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": false,
+          "noninferiority": true,
+          "benefit": false
+        }
+      },
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "dataset": "MIT-BIH development patients",
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 0,
+        "supporting_trajectories": [],
+        "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "counterexamples": [],
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {
+        "status": "hypothesis; independent validation pending"
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "experience_type": "cost_optimization",
+      "description": "General-knowledge hypothesis, untested on G4: when the available observable RR feature is present and signal quality is adequate, prefer the inexpensive RR tool before invoking a heavier learned classifier. This is a generic staged-workflow heuristic; no G4 evidence establishes its accuracy or cost advantage.",
+      "conditions": [
+        {
+          "field": "quality",
+          "op": "ge",
+          "value": 0.7
+        },
+        {
+          "field": "rr",
+          "op": "ge",
+          "value": 0.0
+        }
+      ],
+      "recommended_action": "rr",
+      "alternative_actions": [
+        "lr",
+        "rf",
+        "cnn"
+      ],
+      "failure_conditions": [
+        "RR is not a usable or sufficiently informative tool output in this workflow.",
+        "The RR value's scale or availability does not match these conditions."
+      ],
+      "experience_id": "G4-004",
+      "source_policy": "G4",
+      "source_seeds": [],
+      "version": 1,
+      "validation_status": "rejected",
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 1.0,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_214": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subject_221": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "macro_f1": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "abnormal_recall": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "decision_cost": {
+          "effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "matched_episodes": 0,
+        "matched_patients": [],
+        "matched_seeds": [],
+        "changed_paths": 0,
+        "counterexamples": [],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 1.0,
+        "checks": {
+          "minimum_support": false,
+          "noninferiority": true,
+          "benefit": false
+        }
+      },
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "dataset": "MIT-BIH development patients",
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 0,
+        "supporting_trajectories": [],
+        "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "counterexamples": [],
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {
+        "status": "hypothesis; independent validation pending"
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    }
+  ],
+  "G5": [],
+  "G7": [
+    {
+      "experience_type": "failure_boundary",
+      "description": "In source G7 trajectories where LR confidence is at least 0.9, high LR confidence did not identify reliable decisions: observed accuracy was 28.6% over 63 trajectories and abnormal recall was zero (3 abnormal cases). Do not use LR confidence alone to justify a confident class decision; seek corroborating evidence or abstain when unresolved, subject to validation.",
+      "conditions": [
+        {
+          "field": "lr.confidence",
+          "op": "ge",
+          "value": 0.9
+        }
+      ],
+      "recommended_action": "abstain",
+      "alternative_actions": [
+        "rf",
+        "cnn",
+        "morphology",
+        "rr",
+        "predict_N",
+        "predict_V"
+      ],
+      "failure_conditions": [
+        "The condition is observational and pooled over only eight patients; LR confidence alone is not evidence that abstention is preferable to gathering another feature or model output.",
+        "The confidence field is available only after LR has been run."
+      ],
+      "experience_id": "G7-001",
+      "source_policy": "G7",
+      "source_seeds": [
+        17,
+        29,
+        43,
+        61,
+        89
+      ],
+      "version": 1,
+      "validation_status": "rejected",
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 0.125,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_115": [
+            -0.1640625,
+            -0.044680851063829796,
+            null,
+            0.0975625
+          ],
+          "subject_214": [
+            -0.1484375,
+            -0.05373020580824894,
+            -0.0111111111111111,
+            0.07896875
+          ],
+          "subject_221": [
+            -0.006249999999999978,
+            -0.029335429733708285,
+            -0.03636363636363636,
+            0.00959375
+          ],
+          "subject_234": [
+            -0.0015625000000000222,
+            -0.0003909304143862591,
+            null,
+            0.0009375
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": -0.05338541666666663,
+          "ci95": [
+            -0.10807291666666663,
+            -0.0013020833333333703
+          ]
+        },
+        "macro_f1": {
+          "effect": -0.03418258544304709,
+          "ci95": [
+            -0.05138724079834334,
+            -0.006997623448640078
+          ]
+        },
+        "abnormal_recall": {
+          "effect": -0.02500000000000001,
+          "ci95": [
+            -0.03636363636363636,
+            -0.0111111111111111
+          ]
+        },
+        "decision_cost": {
+          "effect": 0.031177083333333334,
+          "ci95": [
+            0.0017552083333333326,
+            0.06369791666666666
+          ]
+        },
+        "matched_episodes": 220,
+        "matched_patients": [
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "matched_seeds": [
+          89
+        ],
+        "changed_paths": 220,
+        "counterexamples": [
+          "115:7:intervention:89:validation",
+          "115:15:intervention:89:validation",
+          "115:36:intervention:89:validation",
+          "115:49:intervention:89:validation",
+          "115:55:intervention:89:validation",
+          "115:65:intervention:89:validation",
+          "115:83:intervention:89:validation",
+          "115:87:intervention:89:validation",
+          "115:113:intervention:89:validation",
+          "115:171:intervention:89:validation",
+          "115:201:intervention:89:validation",
+          "115:244:intervention:89:validation",
+          "115:261:intervention:89:validation",
+          "115:263:intervention:89:validation",
+          "115:277:intervention:89:validation",
+          "115:297:intervention:89:validation",
+          "115:304:intervention:89:validation",
+          "115:313:intervention:89:validation",
+          "115:326:intervention:89:validation",
+          "115:378:intervention:89:validation",
+          "115:380:intervention:89:validation",
+          "115:390:intervention:89:validation",
+          "115:403:intervention:89:validation",
+          "115:404:intervention:89:validation",
+          "115:411:intervention:89:validation",
+          "115:430:intervention:89:validation",
+          "115:473:intervention:89:validation",
+          "115:481:intervention:89:validation",
+          "115:486:intervention:89:validation",
+          "115:487:intervention:89:validation",
+          "115:496:intervention:89:validation",
+          "115:499:intervention:89:validation",
+          "115:504:intervention:89:validation",
+          "115:507:intervention:89:validation",
+          "115:510:intervention:89:validation",
+          "115:514:intervention:89:validation",
+          "115:525:intervention:89:validation",
+          "115:540:intervention:89:validation",
+          "115:560:intervention:89:validation",
+          "115:572:intervention:89:validation",
+          "115:612:intervention:89:validation",
+          "115:622:intervention:89:validation",
+          "115:644:intervention:89:validation",
+          "115:667:intervention:89:validation",
+          "115:675:intervention:89:validation",
+          "115:691:intervention:89:validation",
+          "115:708:intervention:89:validation",
+          "115:709:intervention:89:validation",
+          "115:725:intervention:89:validation",
+          "115:753:intervention:89:validation"
+        ],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 0.125,
+        "checks": {
+          "minimum_support": false,
+          "noninferiority": false,
+          "benefit": false
+        }
+      },
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "dataset": "MIT-BIH development patients",
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 63,
+        "supporting_trajectories": [
+          "122:1372:random:17:random",
+          "228:105:random:43:random",
+          "207:1044:random:89:random",
+          "207:111:random:17:random",
+          "122:2208:random:61:random",
+          "207:1529:random:43:random",
+          "118:1182:random:17:random",
+          "122:1598:random:89:random",
+          "222:2625:random:17:random",
+          "228:795:random:89:random",
+          "122:814:random:43:random",
+          "202:2021:random:43:random",
+          "101:1818:random:61:random",
+          "201:1766:random:61:random",
+          "202:1352:random:89:random",
+          "201:691:random:43:random",
+          "228:562:random:43:random",
+          "122:352:random:61:random",
+          "202:830:random:17:random",
+          "122:765:random:43:random",
+          "122:1604:random:17:random",
+          "122:2145:random:43:random",
+          "228:1490:random:43:random",
+          "203:829:random:17:random",
+          "228:1936:random:17:random",
+          "222:209:random:61:random",
+          "202:76:random:29:random",
+          "202:1434:random:29:random",
+          "122:2311:random:61:random",
+          "228:1990:random:61:random",
+          "222:1313:random:43:random",
+          "222:1892:random:89:random",
+          "118:1265:random:89:random",
+          "101:962:random:17:random",
+          "101:255:random:17:random",
+          "101:1824:random:61:random",
+          "222:2352:random:29:random",
+          "122:1249:random:89:random",
+          "101:199:random:17:random",
+          "207:1156:random:61:random",
+          "122:1558:random:29:random",
+          "222:2520:random:43:random",
+          "122:1521:random:17:random",
+          "122:402:random:61:random",
+          "101:527:random:43:random",
+          "228:1008:random:61:random",
+          "207:1495:random:17:random",
+          "203:1797:random:29:random",
+          "207:917:random:29:random",
+          "118:957:random:89:random"
+        ],
+        "source_sha256": "8344e20e0399857c2da4db91024e0e4246c789c92d787b25beaf53a11c892fee",
+        "counterexamples": [
+          "122:1372:random:17:random",
+          "228:105:random:43:random",
+          "207:1044:random:89:random",
+          "122:2208:random:61:random",
+          "207:1529:random:43:random",
+          "118:1182:random:17:random",
+          "222:2625:random:17:random",
+          "228:795:random:89:random",
+          "202:2021:random:43:random",
+          "101:1818:random:61:random",
+          "202:1352:random:89:random",
+          "122:352:random:61:random",
+          "122:765:random:43:random",
+          "122:2145:random:43:random",
+          "228:1490:random:43:random",
+          "228:1936:random:17:random",
+          "202:76:random:29:random",
+          "202:1434:random:29:random",
+          "122:2311:random:61:random",
+          "228:1990:random:61:random"
+        ],
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {
+        "status": "hypothesis; independent validation pending"
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    }
+  ],
+  "G8": [
+    {
+      "experience_type": "early_stopping",
+      "description": "In G8 trajectories where LR has already been run and its observed confidence is at least 0.95, directly predict N. This is an observational association on 71 trajectories from seven patients; no counterexamples appeared in the queried sample. The condition cannot address V cases because none met it.",
+      "conditions": [
+        {
+          "field": "lr.confidence",
+          "op": "ge",
+          "value": 0.95
+        }
+      ],
+      "recommended_action": "predict_N",
+      "alternative_actions": [
+        "rf",
+        "cnn",
+        "abstain"
+      ],
+      "failure_conditions": [
+        "LR predicts V rather than N",
+        "LR confidence is below 0.95"
+      ],
+      "experience_id": "G8-001",
+      "source_policy": "G8",
+      "source_seeds": [
+        43,
+        89
+      ],
+      "version": 1,
+      "validation_status": "rejected",
+      "validation_results": {
+        "patients": [
+          "subject_100",
+          "subject_112",
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "patient_count": 6,
+        "p_accuracy_patient_permutation": 0.5,
+        "patient_deltas": {
+          "subject_100": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_112": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ],
+          "subject_115": [
+            0.0,
+            0.0,
+            null,
+            -0.0008749999999999999
+          ],
+          "subject_214": [
+            -0.0015625000000000222,
+            -0.008574085332979431,
+            -0.0111111111111111,
+            -0.011968750000000002
+          ],
+          "subject_221": [
+            -0.006249999999999978,
+            -0.03602591780518438,
+            -0.03636363636363636,
+            -0.00634375
+          ],
+          "subject_234": [
+            0.0,
+            0.0,
+            null,
+            0.0
+          ]
+        },
+        "method": "paired patient-cluster bootstrap; paired patient sign permutation",
+        "repetitions": 1000,
+        "seed": 20261210,
+        "accuracy": {
+          "effect": -0.0013020833333333703,
+          "ci95": [
+            -0.0031250000000000444,
+            0.0
+          ]
+        },
+        "macro_f1": {
+          "effect": -0.021380106487184358,
+          "ci95": [
+            -0.03525084043934257,
+            0.0
+          ]
+        },
+        "abnormal_recall": {
+          "effect": -0.02500000000000001,
+          "ci95": [
+            -0.03636363636363636,
+            -0.0111111111111111
+          ]
+        },
+        "decision_cost": {
+          "effect": -0.0031979166666666666,
+          "ci95": [
+            -0.007161458333333334,
+            -0.00014583333333333288
+          ]
+        },
+        "matched_episodes": 218,
+        "matched_patients": [
+          "subject_115",
+          "subject_214",
+          "subject_221",
+          "subject_234"
+        ],
+        "matched_seeds": [
+          89
+        ],
+        "changed_paths": 54,
+        "counterexamples": [
+          "214:2042:intervention:89:validation",
+          "221:943:intervention:89:validation",
+          "221:1363:intervention:89:validation",
+          "221:1408:intervention:89:validation",
+          "221:1832:intervention:89:validation"
+        ],
+        "intervention": "force first eligible action, then use the same frozen continuation policy; same row and seed",
+        "validation_scope": "offline simulator, not clinical causal evidence",
+        "p_accuracy_holm": 0.5,
+        "checks": {
+          "minimum_support": false,
+          "noninferiority": false,
+          "benefit": true
+        }
+      },
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "dataset": "MIT-BIH development patients",
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 71,
+        "supporting_trajectories": [
+          "207:736:dqn:89:late",
+          "228:963:dqn:89:late",
+          "202:1985:dqn:43:late",
+          "101:1057:dqn:43:late",
+          "101:671:dqn:43:late",
+          "101:1290:dqn:89:late",
+          "222:2520:dqn:43:late",
+          "228:251:dqn:89:late",
+          "207:2274:dqn:43:late",
+          "207:426:dqn:43:late",
+          "202:536:dqn:43:late",
+          "228:1065:dqn:43:late",
+          "203:1945:dqn:89:late",
+          "122:1491:dqn:89:late",
+          "101:164:dqn:43:late",
+          "201:1163:dqn:43:late",
+          "101:1451:dqn:89:late",
+          "228:1340:dqn:43:late",
+          "202:840:dqn:89:late",
+          "122:1593:dqn:89:late",
+          "202:1883:dqn:43:late",
+          "201:346:dqn:43:late",
+          "201:1949:dqn:43:late",
+          "122:2257:dqn:43:late",
+          "222:1249:dqn:89:late",
+          "228:1886:dqn:43:late",
+          "207:682:dqn:89:late",
+          "122:935:dqn:89:late",
+          "202:1542:dqn:43:late",
+          "122:59:dqn:89:late",
+          "101:1173:dqn:89:late",
+          "207:15:dqn:89:late",
+          "101:466:dqn:89:late",
+          "202:569:dqn:89:late",
+          "228:1582:dqn:89:late",
+          "203:19:dqn:89:late",
+          "122:2145:dqn:43:late",
+          "228:324:dqn:89:late",
+          "101:215:dqn:43:late",
+          "222:2591:dqn:89:late",
+          "202:854:dqn:43:late",
+          "228:963:dqn:43:late",
+          "202:1434:dqn:43:late",
+          "101:1387:dqn:89:late",
+          "101:786:dqn:89:late",
+          "101:527:dqn:89:late",
+          "122:1719:dqn:43:late",
+          "207:1731:dqn:89:late",
+          "201:110:dqn:89:late",
+          "122:1541:dqn:43:late"
+        ],
+        "source_sha256": "782051d964d07d8d1c894e99c7c5204246f6782f963e587d7f7d7fd35b7ac87c",
+        "counterexamples": [],
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {
+        "status": "hypothesis; independent validation pending"
+      },
+      "history": [
+        {
+          "version": 1,
+          "status": "discovered"
+        },
+        {
+          "version": 1,
+          "status": "pending_validation"
+        },
+        {
+          "version": 1,
+          "status": "rejected"
+        }
+      ]
+    }
+  ],
+  "G9": [
+    {
+      "experience_type": "early_stopping",
+      "description": "In G8 trajectories where LR has already been run and its observed confidence is at least 0.95, directly predict N. This is an observational association on 71 trajectories from seven patients; no counterexamples appeared in the queried sample. The condition cannot address V cases because none met it.",
+      "conditions": [
+        {
+          "field": "lr.confidence",
+          "op": "ge",
+          "value": 0.95
+        }
+      ],
+      "recommended_action": "predict_N",
+      "alternative_actions": [
+        "rf",
+        "cnn",
+        "abstain"
+      ],
+      "failure_conditions": [
+        "LR predicts V rather than N",
+        "LR confidence is below 0.95"
+      ],
+      "experience_id": "G8-001",
+      "source_policy": "G8",
+      "source_seeds": [
+        43,
+        89
+      ],
+      "version": 1,
+      "validation_status": "pending_validation",
+      "validation_results": {},
+      "applicable_scope": {
+        "task": [
+          "N",
+          "V"
+        ],
+        "dataset": "MIT-BIH development patients",
+        "model_artifact_scope": "this run only"
+      },
+      "supporting_evidence": {
+        "sample_count": 71,
+        "supporting_trajectories": [
+          "207:736:dqn:89:late",
+          "228:963:dqn:89:late",
+          "202:1985:dqn:43:late",
+          "101:1057:dqn:43:late",
+          "101:671:dqn:43:late",
+          "101:1290:dqn:89:late",
+          "222:2520:dqn:43:late",
+          "228:251:dqn:89:late",
+          "207:2274:dqn:43:late",
+          "207:426:dqn:43:late",
+          "202:536:dqn:43:late",
+          "228:1065:dqn:43:late",
+          "203:1945:dqn:89:late",
+          "122:1491:dqn:89:late",
+          "101:164:dqn:43:late",
+          "201:1163:dqn:43:late",
+          "101:1451:dqn:89:late",
+          "228:1340:dqn:43:late",
+          "202:840:dqn:89:late",
+          "122:1593:dqn:89:late",
+          "202:1883:dqn:43:late",
+          "201:346:dqn:43:late",
+          "201:1949:dqn:43:late",
+          "122:2257:dqn:43:late",
+          "222:1249:dqn:89:late",
+          "228:1886:dqn:43:late",
+          "207:682:dqn:89:late",
+          "122:935:dqn:89:late",
+          "202:1542:dqn:43:late",
+          "122:59:dqn:89:late",
+          "101:1173:dqn:89:late",
+          "207:15:dqn:89:late",
+          "101:466:dqn:89:late",
+          "202:569:dqn:89:late",
+          "228:1582:dqn:89:late",
+          "203:19:dqn:89:late",
+          "122:2145:dqn:43:late",
+          "228:324:dqn:89:late",
+          "101:215:dqn:43:late",
+          "222:2591:dqn:89:late",
+          "202:854:dqn:43:late",
+          "228:963:dqn:43:late",
+          "202:1434:dqn:43:late",
+          "101:1387:dqn:89:late",
+          "101:786:dqn:89:late",
+          "101:527:dqn:89:late",
+          "122:1719:dqn:43:late",
+          "207:1731:dqn:89:late",
+          "201:110:dqn:89:late",
+          "122:1541:dqn:43:late"
+        ],
+        "source_sha256": "782051d964d07d8d1c894e99c7c5204246f6782f963e587d7f7d7fd35b7ac87c",
+        "counterexamples": [],
+        "effect_size": null,
+        "confidence_interval": null
+      },
+      "expected_benefit": {
+        "status": "hypothesis; independent validation pending"
+      }
+    }
+  ]
+}

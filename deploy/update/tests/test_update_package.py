@@ -36,6 +36,9 @@ class UpdatePackageTests(unittest.TestCase):
         with zipfile.ZipFile(self.archive_path) as archive:
             self.assertTrue("payload/deploy/local.py" in archive.namelist(), "Missing/invalid artifact: deploy/local.py")
             runtime = json.loads(archive.read("payload/deploy/ubuntu22/bundle_manifest.json"))
+            for path in ("results/experience/standard/evaluation.npz", "results/experience/standard/target_10017.pt",
+                         "results/rl_agent/cache/evidence.npz", "web/backend/experience_lab.py"):
+                self.assertIn("payload/" + path, archive.namelist())
             entry = next(e for e in runtime["files"] if e["path"] == "deploy/local.py")
             self.assertEqual(hashlib.sha256(archive.read("payload/deploy/local.py")).hexdigest(), entry["sha256"])
 

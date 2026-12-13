@@ -57,7 +57,7 @@ def main() -> int:
         print(verify_rhythm_artifacts(), flush=True)
         print("Ready: 6 production models + 60 research checkpoints; frontend and runtime artifacts verified.")
         return 0
-    print(f"Open http://{'127.0.0.1' if args.host == '0.0.0.0' else args.host}:{args.port}/dashboard", flush=True)
+    print(f"Open http://{'127.0.0.1' if args.host == '0.0.0.0' else args.host}:{args.port}/", flush=True)
     import uvicorn
     uvicorn.run("web.backend.production:app", host=args.host, port=args.port, workers=1)
     return 0

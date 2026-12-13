@@ -21,8 +21,13 @@ deploy/ubuntu22/.env
 deploy/ubuntu22/validation*.json
 data/processed/**/*.npz
 data/processed/**/metadata.csv
-paper
 research_extensions/**/data/*.npz
 research_extensions/**/results/**/*.npz
 research_extensions/validation
 research_extensions/baseline_generated_appData.json
+
+# Local Agent requests and generated task state
+results/rl_agent/tasks/
+results/rl_agent/tasks_v3/
+results/rl_agent/llm_v3/
+results/rl_agent/llm/

@@ -87,7 +87,7 @@ export default function AIDetectionPage({ presentationStep, demoPaused=false }: 
       setRecords(foundRecords);
       setModelStatus({ nv: models.tasks.nv.models, nsvf: models.tasks.nsvf.models });
       const initial = foundRecords.find((item) => item.record_id === requestedRecord) || foundRecords[0];
-      if (initial) { setRecordId(initial.record_id); setLeadName(initial.signal_names.includes('MLII') ? 'MLII' : initial.signal_names[0]); }
+      if (initial) { setRecordId(initial.record_id); const requestedLead = routeParams.get('lead') || 'MLII'; setLeadName(initial.signal_names.includes(requestedLead) ? requestedLead : initial.signal_names[0]); }
     }).catch((error: Error) => { if (alive) setInitError(error.message); }).finally(() => alive && setLoading(false));
     return () => { alive = false; };
   }, [message, retry]);

@@ -24,3 +24,9 @@ data/processed/**/metadata.csv
 *.pem
 *.key
 paper/**/__pycache__/
+
+# Local Agent requests and generated task state
+results/rl_agent/tasks/
+results/rl_agent/tasks_v3/
+results/rl_agent/llm_v3/
+results/rl_agent/llm/

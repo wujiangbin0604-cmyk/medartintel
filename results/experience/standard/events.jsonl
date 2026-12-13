@@ -1,0 +1,46 @@
+{"time_unix": 1796833241.6297512, "kind": "prepare", "profile": "standard"}
+{"time_unix": 1796833281.0487268, "kind": "source_training", "seed": 17}
+{"time_unix": 1796833293.883103, "kind": "source_complete", "seed": 17, "trajectories": 6144}
+{"time_unix": 1796833293.883103, "kind": "source_training", "seed": 29}
+{"time_unix": 1796833307.2274218, "kind": "source_complete", "seed": 29, "trajectories": 6144}
+{"time_unix": 1796833307.2284284, "kind": "source_training", "seed": 43}
+{"time_unix": 1796833321.8100865, "kind": "source_complete", "seed": 43, "trajectories": 6144}
+{"time_unix": 1796833321.8110838, "kind": "source_training", "seed": 61}
+{"time_unix": 1796833333.88671, "kind": "source_complete", "seed": 61, "trajectories": 6144}
+{"time_unix": 1796833333.88775, "kind": "source_training", "seed": 89}
+{"time_unix": 1796833347.7188628, "kind": "source_complete", "seed": 89, "trajectories": 6144}
+{"time_unix": 1796833755.277917, "kind": "prepare", "profile": "standard"}
+{"time_unix": 1796833786.3522334, "kind": "source_training", "seed": 17}
+{"time_unix": 1796833789.4022624, "kind": "source_training", "seed": 29}
+{"time_unix": 1796833789.8647566, "kind": "source_training", "seed": 43}
+{"time_unix": 1796833790.3372004, "kind": "source_training", "seed": 61}
+{"time_unix": 1796833790.8644335, "kind": "source_training", "seed": 89}
+{"time_unix": 1796833793.431048, "kind": "discovery_started", "group": "G4", "trajectories": 0}
+{"time_unix": 1796833811.5575137, "kind": "discovery_finished", "group": "G4", "candidates": 4}
+{"time_unix": 1796833811.5585122, "kind": "discovery_started", "group": "G5", "trajectories": 400}
+{"time_unix": 1796833830.4391372, "kind": "discovery_finished", "group": "G5", "candidates": 0}
+{"time_unix": 1796833830.441135, "kind": "discovery_started", "group": "G7", "trajectories": 400}
+{"time_unix": 1796833853.364675, "kind": "discovery_finished", "group": "G7", "candidates": 1}
+{"time_unix": 1796833853.3656712, "kind": "discovery_started", "group": "G8", "trajectories": 400}
+{"time_unix": 1796833880.228253, "kind": "discovery_finished", "group": "G8", "candidates": 1}
+{"time_unix": 1796833880.2352633, "kind": "validation_started", "group": "G6", "candidates": 4}
+{"time_unix": 1796833885.1817207, "kind": "validation_started", "group": "G4", "candidates": 4}
+{"time_unix": 1796833889.5402002, "kind": "validation_started", "group": "G5", "candidates": 0}
+{"time_unix": 1796833890.0455694, "kind": "validation_started", "group": "G7", "candidates": 1}
+{"time_unix": 1796833891.7776833, "kind": "validation_started", "group": "G8", "candidates": 1}
+{"time_unix": 1796833894.4089673, "kind": "evaluation_group", "group": "G0", "mode": "zero_shot", "macro_f1": 0.7866652213090874}
+{"time_unix": 1796833894.9523268, "kind": "evaluation_group", "group": "G1", "mode": "zero_shot", "macro_f1": 0.7721461344740745}
+{"time_unix": 1796833895.6769152, "kind": "evaluation_group", "group": "G2", "mode": "zero_shot", "macro_f1": 0.6048825946745172}
+{"time_unix": 1796833906.8347683, "kind": "evaluation_group", "group": "G2", "mode": "few_shot", "macro_f1": 0.658441636631829}
+{"time_unix": 1796833907.9948528, "kind": "evaluation_group", "group": "G3", "mode": "zero_shot", "macro_f1": 0.5151414974138584}
+{"time_unix": 1796833913.3522484, "kind": "evaluation_group", "group": "G3", "mode": "few_shot", "macro_f1": 0.48525469168900803}
+{"time_unix": 1796833914.1321914, "kind": "evaluation_group", "group": "G4", "mode": "zero_shot", "macro_f1": 0.6048825946745172}
+{"time_unix": 1796833919.7859845, "kind": "evaluation_group", "group": "G4", "mode": "few_shot", "macro_f1": 0.658441636631829}
+{"time_unix": 1796833920.520711, "kind": "evaluation_group", "group": "G6", "mode": "zero_shot", "macro_f1": 0.6048825946745172}
+{"time_unix": 1796833925.2189775, "kind": "evaluation_group", "group": "G6", "mode": "few_shot", "macro_f1": 0.658441636631829}
+{"time_unix": 1796833926.01342, "kind": "evaluation_group", "group": "G7", "mode": "zero_shot", "macro_f1": 0.6048825946745172}
+{"time_unix": 1796833930.8690813, "kind": "evaluation_group", "group": "G7", "mode": "few_shot", "macro_f1": 0.658441636631829}
+{"time_unix": 1796833932.3750708, "kind": "evaluation_group", "group": "G8", "mode": "zero_shot", "macro_f1": 0.6048825946745172}
+{"time_unix": 1796833936.9159873, "kind": "evaluation_group", "group": "G8", "mode": "few_shot", "macro_f1": 0.658441636631829}
+{"time_unix": 1796833937.668284, "kind": "evaluation_group", "group": "G9", "mode": "zero_shot", "macro_f1": 0.5964616684903521}
+{"time_unix": 1796833942.0686362, "kind": "evaluation_group", "group": "G9", "mode": "few_shot", "macro_f1": 0.6041116842535681}

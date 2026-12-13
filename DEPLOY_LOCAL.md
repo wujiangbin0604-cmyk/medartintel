@@ -27,7 +27,7 @@ powershell -ExecutionPolicy Bypass -File .\start-local.ps1
 
 2026年11月24日已在Windows x64、Python 3.12.10的全新隔离环境实测首次安装，`pip check`、6个正式模型及60个研究checkpoint加载通过。隔离环境不继承原项目已安装包；pip可复用已下载的官方wheel缓存。完整验收范围见[本地运行验收记录](deploy/validation/20261124/README.md)。
 
-打开 [本地工作台](http://127.0.0.1:8000/dashboard)，按 Ctrl+C 停止。
+打开 [交互首页](http://127.0.0.1:8000/)，按 Ctrl+C 停止。
 
 ```powershell
 # 只检查文件完整性和六个模型，不启动服务
@@ -70,11 +70,13 @@ docker compose down
 docker compose up -d --wait --wait-timeout 240
 ```
 
-默认地址为 [http://127.0.0.1:8000/dashboard](http://127.0.0.1:8000/dashboard)。需要调整端口时，将根目录 `.env.example` 复制为 `.env`，修改 `ECG_HTTP_PORT` 后再次运行 compose。已有 `.env` 时直接编辑原文件。游戏记录保存在命名卷，普通 `down` 会保留；`down -v` 会删除卷。
+默认地址为 [http://127.0.0.1:8000/](http://127.0.0.1:8000/)。需要调整端口时，将根目录 `.env.example` 复制为 `.env`，修改 `ECG_HTTP_PORT` 后再次运行 compose。已有 `.env` 时直接编辑原文件。游戏记录保存在命名卷，普通 `down` 会保留；`down -v` 会删除卷。
 
 Windows 本机当前没有 Docker Engine，因此本次验证采用从 Git 提取文件后独立启动 Windows Python 服务。Linux 容器构建和健康检查由部署命令在目标环境执行。
 
 ## 5. 开发与更新
+
+首页可直接进入 [智能心电 Agent](http://127.0.0.1:8000/agent)。[经验认知实验室](http://127.0.0.1:8000/experience-lab) 随包提供历史轨迹和双轨回放。重新训练另需本地开发数据，外部发现还需单独授权及模型配置。新任务写入 `web/runtime/experience/`，已发布实验保持只读。
 
 修改前端时才需要 Node.js 20+：
 
@@ -86,7 +88,8 @@ npm --prefix web/frontend run build
 前端构建 `web/frontend/dist` 随仓库提交。修改运行文件或重新构建前端后，用 Python 3.12 重新生成完整性清单和部署包：
 
 ```bash
-python deploy/ubuntu22/build_release.py
+# 仅更新校验清单时使用 --manifest-only，制作完整 ZIP 时省略该参数
+python deploy/ubuntu22/build_release.py --manifest-only
 ```
 
 提交更新后的源码、前端构建和 `deploy/ubuntu22/bundle_manifest.json`。`releases/` 中的大型 ZIP 不进入 Git；本地和容器启动会核验清单，发现文件变更时会明确报出路径。

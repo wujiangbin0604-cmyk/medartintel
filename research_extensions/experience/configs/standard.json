@@ -1,0 +1,1 @@
+{"profile":"standard","seeds":[17,29,43,61,89],"split_seed":20261210,"perception_seed":31,"beats_per_patient":128,"cnn_epochs":8,"rf_trees":48,"source_episodes":1200,"target_episodes":700,"fewshot_episodes":250,"bootstrap":1000,"minimum_support":40,"accuracy_margin":0.01,"recall_margin":0.02,"llm_rounds":12,"llm_trajectory_budget":400,"max_candidates":4}

@@ -1,0 +1,2 @@
+# Install after the project's core and web/backend requirements.
+pyarrow>=18

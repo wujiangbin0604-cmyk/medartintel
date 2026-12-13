@@ -1,0 +1,65 @@
+{
+  "episodes": 1200,
+  "interactions": 2487,
+  "wall_seconds": 4.442535099980887,
+  "curve": [
+    {
+      "episode": 1,
+      "interactions": 4,
+      "mean_training_return": -1.145
+    },
+    {
+      "episode": 120,
+      "interactions": 271,
+      "mean_training_return": -0.42274999999999996
+    },
+    {
+      "episode": 240,
+      "interactions": 561,
+      "mean_training_return": -0.24644999999999995
+    },
+    {
+      "episode": 360,
+      "interactions": 843,
+      "mean_training_return": -0.030649999999999983
+    },
+    {
+      "episode": 480,
+      "interactions": 1077,
+      "mean_training_return": 0.34865000000000007
+    },
+    {
+      "episode": 600,
+      "interactions": 1269,
+      "mean_training_return": 0.30735
+    },
+    {
+      "episode": 720,
+      "interactions": 1525,
+      "mean_training_return": 0.38265
+    },
+    {
+      "episode": 840,
+      "interactions": 1747,
+      "mean_training_return": 0.4497500000000001
+    },
+    {
+      "episode": 960,
+      "interactions": 1933,
+      "mean_training_return": 0.54445
+    },
+    {
+      "episode": 1080,
+      "interactions": 2214,
+      "mean_training_return": 0.7635499999999997
+    },
+    {
+      "episode": 1200,
+      "interactions": 2487,
+      "mean_training_return": 0.6378
+    }
+  ],
+  "curve_auc": 403.01755,
+  "threshold_steps": null,
+  "threshold_status": "not measured on held-out patients during fitting"
+}

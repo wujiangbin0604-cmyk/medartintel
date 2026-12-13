@@ -20,6 +20,7 @@ from .inference_report import build_analysis_report
 from .heartbeat_hunter import HunterService, create_router
 from .rhythm_lab import create_rhythm_router
 from .rl_agent import create_agent_router
+from .experience_lab import create_experience_router
 from .rl_research import create_research_v2_router
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -48,6 +49,7 @@ game_service = HunterService(service.store, Path(os.getenv("ECG_HUNTER_DATABASE"
 app.include_router(create_router(game_service))
 app.include_router(create_rhythm_router(service))
 app.include_router(create_agent_router(service))
+app.include_router(create_experience_router())
 app.include_router(create_research_v2_router())
 
 

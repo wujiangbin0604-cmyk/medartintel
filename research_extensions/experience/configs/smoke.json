@@ -1,0 +1,1 @@
+{"profile":"smoke","seeds":[17],"split_seed":20261210,"perception_seed":31,"beats_per_patient":20,"cnn_epochs":1,"rf_trees":8,"source_episodes":100,"target_episodes":80,"fewshot_episodes":40,"bootstrap":100,"minimum_support":20,"accuracy_margin":0.01,"recall_margin":0.02,"llm_rounds":8,"llm_trajectory_budget":120,"max_candidates":4}

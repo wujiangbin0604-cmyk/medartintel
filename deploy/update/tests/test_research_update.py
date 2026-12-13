@@ -97,6 +97,18 @@ class ResearchUpdateTests(unittest.TestCase):
         result=self.apply("research_extensions/rhythm_fusion/results/cv_cpu_v1/fold0/seed1/A2/best.pt")
         self.assertEqual(result.returncode,0,result.stderr)
 
+    def test_only_released_inference_inputs_may_be_added_once(self):
+        for path in ("results/experience/standard/evaluation.npz", "results/experience/standard/target_10017.pt",
+                     "results/rl_agent/cache/evidence.npz", "results/rl_agent/nested_v2/nsv/fold0/cache/evidence.npz"):
+            with self.subTest(path=path):
+                result = self.apply(path)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("new experiment directory", self.apply(path, b"existing").stderr)
+        for path in ("results/experience/standard/train.npz", "results/experience/standard/target_99999.pt",
+                     "results/rl_agent/custom/cache/evidence.npz", "data/processed/train.npz"):
+            with self.subTest(path=path):
+                self.assertIn("protected data", self.apply(path).stderr)
+
     def test_original_formal_model_is_rejected(self):
         result=self.apply("checkpoints/new.pt")
         self.assertNotEqual(result.returncode,0)
