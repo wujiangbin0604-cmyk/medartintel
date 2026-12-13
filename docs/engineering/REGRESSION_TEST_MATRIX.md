@@ -73,3 +73,32 @@ Root cause: deploy/local.py checked saved-model versions but omitted the mandato
 ## 2026-12-10 final verification evidence
 
 2026年12月10日的环境、失败、复验与发布范围统一见 [验证记录](../../GITHUB_READINESS_CHECK_20261210.md)。
+
+## MERGE-014
+
+2026-12-13 在 Windows 和 Python 3.12 下验证 `e41dea831ba904a6d15f4dd66377092f860db9f1`。完整科研测试使用匹配历史摘要的本地开发池。前端依赖已安装，Chrome 可用。
+
+```powershell
+Set-Location web/frontend
+.\node_modules\.bin\tsc.cmd --noEmit
+.\node_modules\.bin\max.cmd build
+Set-Location ../..
+.\.venv\Scripts\python.exe -B deploy/ubuntu22/build_release.py --manifest-only
+$tempTarget = '.test_tmp/run-' + [guid]::NewGuid().ToString('N')
+.\.venv\Scripts\python.exe -B -m pytest -q --tb=short --basetemp $tempTarget
+Set-Location web/frontend
+.\node_modules\.bin\playwright.cmd test --config playwright.studio.config.ts
+Set-Location ../..
+.\start-local.ps1 -CheckOnly
+# 另开终端运行 .\start-local.ps1 -Port 8157 后检查真实服务
+.\.venv\Scripts\python.exe -B deploy/ubuntu22/verify_bundle.py --api http://127.0.0.1:8157
+```
+
+| 验证项目 | 实际结果 |
+|---|---|
+| 类型、构建、浏览器 | 类型检查、生产构建通过，13/13 项浏览器测试通过 |
+| Python | 226 项通过，另有 19 项子测试通过，72 条第三方弃用及观察空间警告 |
+| 文件与模型 | 3,410 份文件摘要匹配，48 条记录、62 个关卡、6 个生产模型、60 个科研检查点和 120 个阈值通过检查 |
+| 真实接口 | 18/18 项参考预测匹配，单拍科研推理 2 个模型，24 组不确定性结果 |
+| 经验与预算 | 5 个种子、30,720 条轨迹，双轨回放使用 253 点心拍，失败重试按共享额度阻断，外部大模型调用 0 次 |
+| 增量升级 | 使用 `make_package` 从工程修复版生成 142 个更新文件，在 `504231d` 临时副本上执行 `apply_update.py --check`，3,410 个运行文件全部通过 |

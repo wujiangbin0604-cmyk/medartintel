@@ -42,3 +42,13 @@ Root cause: deploy/local.py checked saved-model versions but omitted the mandato
 ## 2026-12-10 final verification evidence
 
 2026年12月10日的环境、失败、复验与发布范围统一见 [验证记录](../../GITHUB_READINESS_CHECK_20261210.md)。
+
+## 2026-12-13 · MERGE-014
+
+| 模块 | 复现条件与根因 | 修复及回归 |
+|---|---|---|
+| 首页、Agent 和经验回放 | 仅取一份工作区会遗漏另一份路由。移动项目后外部轨迹和推理缓存不可用 | 合并两端路由，使用仓库内已验证的结果和独立任务目录。`tests/test_merge.py` 和 `web/frontend/tests/agent-merge.spec.ts` |
+| 增量发布 | 前端分包名称改变，旧清单引用过期文件。打包漏掉推理输入 | 同步分发静态产物和新清单，仅允许补齐清单指定的冻结推理输入。已有不同内容时中止。见 `deploy/update/tests/` |
+| 经验发现 | 独立重试可能绕开 Agent 预算 | 各次发送前共用账本预留额度，传输失败保守结算，无授权不发送。见 `test_discovery_retries_share_the_agent_budget` |
+
+修复提交 `e41dea831ba904a6d15f4dd66377092f860db9f1`。实际外部大模型请求 0 次。复现过程和前后结果见[修复记录](ERROR_FIX_HISTORY.md)。
