@@ -1272,13 +1272,13 @@
     },
     {
       "path": "docs/engineering/ERROR_FIX_HISTORY.md",
-      "bytes": 6248,
-      "sha256": "34227c5625cbce5c49e218d36230ee41ddf2a0299082ef2e6950f6e485ea5511"
+      "bytes": 7134,
+      "sha256": "01278d7b61560e686926dc204966506b39623bbbc284dfd8816a2de54c1399a5"
     },
     {
       "path": "docs/engineering/ERROR_KNOWLEDGE_BASE.md",
-      "bytes": 6907,
-      "sha256": "5d80dd4214aa9bcf79dfc27bc43a96cbdaca07e13ffd5dc84ed8e9e3357b5166"
+      "bytes": 7383,
+      "sha256": "ef402b54787f069cb3ca916cf070c1512aea6d95b648b824c26bda322b5fbb09"
     },
     {
       "path": "docs/engineering/GPT_DS_API_BENCHMARK.md",
@@ -1302,8 +1302,8 @@
     },
     {
       "path": "docs/engineering/REGRESSION_TEST_MATRIX.md",
-      "bytes": 6758,
-      "sha256": "870f1a001f32c2b1b4db20fd73ac364c69218901d365f29ed5f17cb6769e61cc"
+      "bytes": 8649,
+      "sha256": "1a0c18d7bc47ceb3f93ca613c2d4ac318aa3b118b5d9f85133b7e29b3e06fcc1"
     },
     {
       "path": "docs/engineering/RESEARCH_WRITING_VERIFICATION_20261212.md",

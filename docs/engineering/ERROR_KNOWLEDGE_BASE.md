@@ -52,3 +52,7 @@ Root cause: deploy/local.py checked saved-model versions but omitted the mandato
 | 经验发现 | 独立重试可能绕开 Agent 预算 | 各次发送前共用账本预留额度，传输失败保守结算，无授权不发送。见 `test_discovery_retries_share_the_agent_budget` |
 
 修复提交 `e41dea831ba904a6d15f4dd66377092f860db9f1`。实际外部大模型请求 0 次。复现过程和前后结果见[修复记录](ERROR_FIX_HISTORY.md)。
+
+## 2026-12-14 · UI-015
+
+新首页绕过原布局后，位于旧布局内的首次引导不会挂载。应在公共布局按入口路由渲染一次，保留深链接和已完成用户的原行为。通过 `web/frontend/tests/welcome-onboarding.spec.ts` 在未写入欢迎状态的独立浏览器中验证首次访问、关闭、重开、返回和教程。修复提交 `bb5a710ae4ed6a216ab9ec310b3a34eda39f6d17`，结果见[回归矩阵](REGRESSION_TEST_MATRIX.md#ui-015)。

@@ -102,3 +102,30 @@ Set-Location ../..
 | 真实接口 | 18/18 项参考预测匹配，单拍科研推理 2 个模型，24 组不确定性结果 |
 | 经验与预算 | 5 个种子、30,720 条轨迹，双轨回放使用 253 点心拍，失败重试按共享额度阻断，外部大模型调用 0 次 |
 | 增量升级 | 使用 `make_package` 从工程修复版生成 142 个更新文件，在 `504231d` 临时副本上执行 `apply_update.py --check`，3,410 个运行文件全部通过 |
+
+## UI-015
+
+2026-12-14 复核交互首页的「心跳猎人」邀请，修复提交 `bb5a710ae4ed6a216ab9ec310b3a34eda39f6d17`。
+
+| 测试范围 | 检查结果 |
+|---|---|
+| 首次打开交互首页 | 修复前移动端测试 1 项失败。修复后只显示一个邀请，关闭和返回均不会重复弹出 |
+| 进入与跳过 | 跳过不请求游戏服务。试玩先检查关卡，教程不启动计时。支持 Escape 关闭、顶栏重开和减少动效 |
+| 真实浏览器 | 28 项通过，包含 15 项引导及游戏相关用例、13 项首页、Agent 与实验室回归。另检查 1366×768、390×844、320×568、844×390 下的弹窗边界和按钮可见性 |
+| Python 全量回归 | 226 项通过，另有 19 项子测试通过。75 条警告来自依赖弃用提示和 Gymnasium 观察空间边界检查。使用 MERGE-014 记录的本地开发池 |
+| 前端与服务 | TypeScript 和生产构建通过，3,410 个文件校验一致，6 个模型已加载，18/18 项参考预测匹配，外部大模型请求 0 次 |
+
+在项目根目录运行以下命令。首次复现只需在前一版本的已构建服务上运行新增的移动端用例，完整复验使用当前生产构建。最后一条命令需要已启动的本地 8157 服务。
+
+```powershell
+Set-Location web/frontend
+.\node_modules\.bin\tsc.cmd --noEmit
+.\node_modules\.bin\max.cmd build
+.\node_modules\.bin\playwright.cmd test --config playwright.studio.config.ts -g "交互首页首次推荐"
+.\node_modules\.bin\playwright.cmd test --config playwright.studio.config.ts
+Set-Location ../..
+.\.venv\Scripts\python.exe -B deploy/ubuntu22/build_release.py --manifest-only
+$tempTarget = '.test_tmp/run-' + [guid]::NewGuid().ToString('N')
+.\.venv\Scripts\python.exe -B -m pytest -q --tb=short --basetemp $tempTarget
+.\.venv\Scripts\python.exe -B deploy/ubuntu22/verify_bundle.py --api http://127.0.0.1:8157
+```
