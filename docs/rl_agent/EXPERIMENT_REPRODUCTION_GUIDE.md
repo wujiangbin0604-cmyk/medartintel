@@ -1,3 +1,7 @@
+# 当前复现入口
+
+本轮补充[开发池重建及依赖说明](../../REPRODUCIBILITY_AUDIT.md)。论文版本见[提交清单](../../paper/SUBMISSION_MANIFEST.json)。以下为各轮历史方法。
+
 # 实验复现指南
 
 ## 环境与锁定

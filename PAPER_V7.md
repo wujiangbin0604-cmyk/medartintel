@@ -1,6 +1,8 @@
-# MedArtIntel 综合科研论文 V7
+# MedArtIntel综合科研论文V7
 
-当前提交文件：[格式终稿Word](paper/final/ECG_AI_综合科研版V7_格式终稿.docx) · [格式终稿PDF](paper/final/ECG_AI_综合科研版V7_格式终稿.pdf) · [格式源稿](paper/draft/ECG_AI_综合科研版V7_格式终稿.md)。2026年12月13日按福州大学规范完成57项格式核验，86页、10个编号章及独立“结论与展望”，原始实验结果保留。详见[独立核验表](paper/v7_format_final/ECG_AI_综合科研版V7_格式核验表.md)、[实际DOCX属性](paper/v7_format_final/ACTUAL_DOCX_ATTRIBUTES.json)、[逐页核验](paper/v7_format_final/VISUAL_REVIEW.json)与[24篇文献核验](paper/v7_format_final/REFERENCE_AUDIT.csv)。Holm（1979）期号未能从本轮可访问的正式来源确认，未补造；电子会议版本的页码与出版地限制在核验表中说明。
+唯一正式课程提交采用[格式终稿Word](paper/final/ECG_AI_综合科研版V7_格式终稿.docx)、[PDF](paper/final/ECG_AI_综合科研版V7_格式终稿.pdf)及[Markdown](paper/draft/ECG_AI_综合科研版V7_格式终稿.md)。实际87页、24幅图、26张原生表格、10个原生公式、24篇文献。
+
+[提交清单](paper/SUBMISSION_MANIFEST.json)记录哈希。[本轮格式审计](docs/final_submission/PAPER_FORMAT_AUDIT.md)记录原生结构、全文一致性与87页逐页视觉检查。Holm期号经[JSTOR第6卷第2期目录](https://www.jstor.org/stable/i412579)核实。PDF由Microsoft Word 16.0重新导出，目录已更新；原86页及中间修订稿独立归档，科研图表、公式及结论保持。
 
 以下为保留的原综合科研稿与研究证据。
 

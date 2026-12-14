@@ -1,0 +1,28 @@
+{
+  "status": "BLOCKED",
+  "gitleaks_version": "8.28.0",
+  "accessible_commits": 39,
+  "worktree_candidates": 323,
+  "history_candidates": 318,
+  "confirmed_git_credentials": 0,
+  "original_private_config_locations": [
+    {
+      "path": "D:/MedArtIntel_V7/.env",
+      "line": 3
+    },
+    {
+      "path": "D:/MedArtIntel_V7/.env.jojocode",
+      "line": 2
+    }
+  ],
+  "rotation": "BLOCKED",
+  "raw_credential_values_in_report": false,
+  "original_private_config_values_cleared": true,
+  "recovery_backup_created": false,
+  "package_candidates": 322,
+  "post_cleanup_files_scanned": 18470,
+  "post_cleanup_findings": 0,
+  "local_config_cleanup": "PASS",
+  "provider_revocation_or_rotation": "BLOCKED: user explicitly confirmed not yet processed",
+  "worktree_scan": "PASS: 323 reviewed metadata/SHA-256 false positives; confirmed credentials 0"
+}

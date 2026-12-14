@@ -30,6 +30,8 @@ def selected_files():
         files.update((ROOT / "web/frontend").glob(pattern))
     tree("web/docs/site_reports")
     tree("docs")
+    files.update(ROOT / name for name in ("LICENSE", "RELEASE_NOTES_v0.3.0-rc.1.md", "LICENSE_SCOPE.md", "LICENSE_AUDIT.md", "LICENSE.MIT.candidate.txt", "THIRD_PARTY_NOTICES.md", "REPRODUCIBILITY_AUDIT.md", "research_extensions/rebuild_development.py"))
+    tree("deploy/update")
     tree("research_extensions/experience")
     files.update(ROOT / name for name in ("PAPER_V7.md", "CHANGELOG.md", "results/experience/standard/evaluation.npz"))
     # Only frozen inference inputs belong to a release. Exclude training arrays.
@@ -80,7 +82,7 @@ def main():
     paths = [p.relative_to(ROOT).as_posix() for p in files]
     assert len(paths) == len({p.casefold() for p in paths}), "Case-colliding paths"
     assert "web/frontend/dist/index.html" in paths and "deploy/ubuntu22/reference_predictions.json" in paths
-    assert not any(".venv" in p.split("/") or "runtime" in p.split("/") for p in paths)
+    assert not any(".venv" in p.split("/") or p.startswith("web/runtime/") for p in paths)
     assert all(p == "results/experience/standard/evaluation.npz" or
                (p.startswith("results/rl_agent/") and p.endswith("/evidence.npz"))
                for p in paths if p.endswith(".npz"))

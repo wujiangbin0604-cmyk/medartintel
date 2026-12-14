@@ -1,0 +1,2090 @@
+{
+  "status": "ISSUES_FOUND",
+  "date": "2026-12-14",
+  "pages": 87,
+  "checks": [
+    {
+      "name": "Original V7 and V6 files unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Original embedded images, headers and footers unchanged",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "name": "Three original section definitions preserved",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "name": "Native PAGE parity field alternates course and paper headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and 25/25/20/20 mm margins",
+      "passed": true,
+      "detail": [
+        {
+          "type": {
+            "val": "continuous"
+          },
+          "pgSz": {
+            "w": "11906",
+            "h": "16838"
+          },
+          "pgMar": {
+            "top": "1417",
+            "right": "1134",
+            "bottom": "1134",
+            "left": "1417",
+            "header": "680",
+            "footer": "567",
+            "gutter": "0"
+          }
+        },
+        {
+          "type": {
+            "val": "continuous"
+          },
+          "pgSz": {
+            "w": "11906",
+            "h": "16838"
+          },
+          "pgMar": {
+            "top": "1417",
+            "right": "1134",
+            "bottom": "1134",
+            "left": "1417",
+            "header": "680",
+            "footer": "567",
+            "gutter": "0"
+          },
+          "pgNumType": {
+            "fmt": "upperRoman",
+            "start": "1"
+          }
+        },
+        {
+          "type": {
+            "val": "continuous"
+          },
+          "pgSz": {
+            "w": "11906",
+            "h": "16838"
+          },
+          "pgMar": {
+            "top": "1417",
+            "right": "1134",
+            "bottom": "1134",
+            "left": "1417",
+            "header": "680",
+            "footer": "567",
+            "gutter": "0"
+          },
+          "pgNumType": {
+            "start": "1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Actual properties: V3Body",
+      "passed": true,
+      "detail": {
+        "paragraphs": 352,
+        "text_runs": 3728,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Chapter",
+      "passed": true,
+      "detail": {
+        "paragraphs": 15,
+        "text_runs": 60,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Heading2",
+      "passed": true,
+      "detail": {
+        "paragraphs": 117,
+        "text_runs": 253,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Heading3",
+      "passed": true,
+      "detail": {
+        "paragraphs": 4,
+        "text_runs": 8,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Caption",
+      "passed": true,
+      "detail": {
+        "paragraphs": 50,
+        "text_runs": 224,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7FigureNote",
+      "passed": true,
+      "detail": {
+        "paragraphs": 24,
+        "text_runs": 142,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Reference",
+      "passed": true,
+      "detail": {
+        "paragraphs": 24,
+        "text_runs": 24,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7ChineseKeywords",
+      "passed": true,
+      "detail": {
+        "paragraphs": 1,
+        "text_runs": 1,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7EnglishKeywords",
+      "passed": true,
+      "detail": {
+        "paragraphs": 1,
+        "text_runs": 1,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7EnglishTitle",
+      "passed": true,
+      "detail": {
+        "paragraphs": 2,
+        "text_runs": 2,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7EnglishAbstractHeading",
+      "passed": true,
+      "detail": {
+        "paragraphs": 1,
+        "text_runs": 1,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3English",
+      "passed": true,
+      "detail": {
+        "paragraphs": 3,
+        "text_runs": 3,
+        "errors": []
+      }
+    },
+    {
+      "name": "Heading after spacing: V3Chapter",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Heading after spacing: V3Heading2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Heading after spacing: V3Heading3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Body two-character first-line indent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All four third-level headings have two-character indent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cover titles Heiti 16 pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cover confirmed date and teacher",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 26 native tables and cell values unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All tables repeat header and prevent row splitting",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Ten native equations unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Chapters 1-10 and conclusion scientific text identical",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "name": "Ten numbered chapters, independent conclusion, numeric appendices",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "24 references, normal baseline and non-splitting entries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Duplicate punctuation and obsolete numbering removed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No tracked changes, comments or broken-reference messages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen experiment source hashes unchanged",
+      "passed": true,
+      "detail": 141
+    },
+    {
+      "name": "No out-of-page text/images or anomalous blank pages",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Each abstract occupies its own page",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Continuous Arabic body page numbers",
+      "passed": true,
+      "detail": {
+        "first_physical_page": 7,
+        "last_body_page": 81
+      }
+    },
+    {
+      "name": "All refreshed TOC entries point to the actual printed page",
+      "passed": true,
+      "detail": {
+        "entries": 138,
+        "failures": []
+      }
+    },
+    {
+      "name": "All DOCX non-table paragraphs appear in PDF",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No reference entry split across pages",
+      "passed": true,
+      "detail": {
+        "1": [
+          83
+        ],
+        "2": [
+          83
+        ],
+        "3": [
+          83
+        ],
+        "4": [
+          83
+        ],
+        "5": [
+          83
+        ],
+        "6": [
+          83
+        ],
+        "7": [
+          83
+        ],
+        "8": [
+          83
+        ],
+        "9": [
+          83
+        ],
+        "10": [
+          83
+        ],
+        "11": [
+          83
+        ],
+        "12": [
+          83
+        ],
+        "13": [
+          83
+        ],
+        "14": [
+          84
+        ],
+        "15": [
+          84
+        ],
+        "16": [
+          84
+        ],
+        "17": [
+          84
+        ],
+        "18": [
+          84
+        ],
+        "19": [
+          84
+        ],
+        "20": [
+          84
+        ],
+        "21": [
+          84
+        ],
+        "22": [
+          84
+        ],
+        "23": [
+          84
+        ],
+        "24": [
+          84
+        ]
+      }
+    },
+    {
+      "name": "All 24 figure titles remain on their image page",
+      "passed": true,
+      "detail": [
+        {
+          "caption": "图1-1 心电智能分析的统一研究路线。",
+          "pages": [
+            10
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图1-2 RQ1–RQ4的递进关系及证据单位。",
+          "pages": [
+            11
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图3-1 患者隔离与嵌套证据构建。",
+          "pages": [
+            22
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-1 波形与历史节律双分支结构示意。",
+          "pages": [
+            26
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-2 开发患者的波形与节律融合表现。",
+          "pages": [
+            27
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-3 四模型Macro-F1比较。",
+          "pages": [
+            29
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-4 各类别F1比较。",
+          "pages": [
+            30
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图5-1 外层风险—覆盖率曲线。",
+          "pages": [
+            33
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图5-2 类别级拒识行为。",
+          "pages": [
+            35
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-1 预算约束下的心电证据获取环境。",
+          "pages": [
+            38
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-2 NSVF正式外层评价的性能—成本分布及原生覆盖率。",
+          "pages": [
+            46
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-3 NSVF患者配对效用差异。",
+          "pages": [
+            47
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-4 NSVF错误接受惩罚α的独立重训扫描。",
+          "pages": [
+            48
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-5 NSVF组件研究。",
+          "pages": [
+            49
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-6 NSVF风险准则研究。",
+          "pages": [
+            51
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-1 策略经验的存在性、复现性和泛化性框架。",
+          "pages": [
+            54
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-2 NSVF患者独立线性探针。",
+          "pages": [
+            55
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-3 NSVF概念干预的效用变化。",
+          "pages": [
+            57
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-4 NSVF在INCART留出患者上的迁移。",
+          "pages": [
+            58
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-5 NSVF在INCART上的工具成本环境变化。",
+          "pages": [
+            59
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图8-1 LLM自主、RL建议与Hybrid三种职责路径。",
+          "pages": [
+            63
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图8-2 从工具计算到报告的Fact Registry追溯。",
+          "pages": [
+            66
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图9-1 研究方法在平台中的分层实现。",
+          "pages": [
+            72
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图9-2 ECG波形与心拍分析工作台。",
+          "pages": [
+            73
+          ],
+          "image_on_page": true
+        }
+      ]
+    },
+    {
+      "name": "Chinese abstract 500-800 characters",
+      "passed": true,
+      "detail": {
+        "all_nonspace_characters": 782,
+        "cjk_characters": 531
+      }
+    }
+  ],
+  "failed_checks": [
+    "Original embedded images, headers and footers unchanged",
+    "Three original section definitions preserved",
+    "Chapters 1-10 and conclusion scientific text identical"
+  ],
+  "role_stats": {
+    "V3Body": {
+      "paragraphs": 352,
+      "text_runs": 3728,
+      "errors": []
+    },
+    "V3Chapter": {
+      "paragraphs": 15,
+      "text_runs": 60,
+      "errors": []
+    },
+    "V3Heading2": {
+      "paragraphs": 117,
+      "text_runs": 253,
+      "errors": []
+    },
+    "V3Heading3": {
+      "paragraphs": 4,
+      "text_runs": 8,
+      "errors": []
+    },
+    "V3Caption": {
+      "paragraphs": 50,
+      "text_runs": 224,
+      "errors": []
+    },
+    "V7FigureNote": {
+      "paragraphs": 24,
+      "text_runs": 142,
+      "errors": []
+    },
+    "V3Reference": {
+      "paragraphs": 24,
+      "text_runs": 24,
+      "errors": []
+    },
+    "V7ChineseKeywords": {
+      "paragraphs": 1,
+      "text_runs": 1,
+      "errors": []
+    },
+    "V7EnglishKeywords": {
+      "paragraphs": 1,
+      "text_runs": 1,
+      "errors": []
+    },
+    "V7EnglishTitle": {
+      "paragraphs": 2,
+      "text_runs": 2,
+      "errors": []
+    },
+    "V7EnglishAbstractHeading": {
+      "paragraphs": 1,
+      "text_runs": 1,
+      "errors": []
+    },
+    "V3English": {
+      "paragraphs": 3,
+      "text_runs": 3,
+      "errors": []
+    }
+  },
+  "page_inventory": [
+    {
+      "physical_page": 1,
+      "footer": "",
+      "characters": 136,
+      "images": 4,
+      "body_bottom": 516.58264
+    },
+    {
+      "physical_page": 2,
+      "footer": "I",
+      "characters": 922,
+      "images": 0,
+      "body_bottom": 586.99096
+    },
+    {
+      "physical_page": 3,
+      "footer": "II",
+      "characters": 2882,
+      "images": 0,
+      "body_bottom": 734.98096
+    },
+    {
+      "physical_page": 4,
+      "footer": "III",
+      "characters": 6175,
+      "images": 0,
+      "body_bottom": 782.496
+    },
+    {
+      "physical_page": 5,
+      "footer": "IV",
+      "characters": 6361,
+      "images": 0,
+      "body_bottom": 777.6959999999999
+    },
+    {
+      "physical_page": 6,
+      "footer": "V",
+      "characters": 5753,
+      "images": 0,
+      "body_bottom": 749.73696
+    },
+    {
+      "physical_page": 7,
+      "footer": "1",
+      "characters": 1134,
+      "images": 0,
+      "body_bottom": 775.608
+    },
+    {
+      "physical_page": 8,
+      "footer": "2",
+      "characters": 1157,
+      "images": 0,
+      "body_bottom": 764.6279999999999
+    },
+    {
+      "physical_page": 9,
+      "footer": "3",
+      "characters": 1204,
+      "images": 0,
+      "body_bottom": 767.568
+    },
+    {
+      "physical_page": 10,
+      "footer": "4",
+      "characters": 710,
+      "images": 1,
+      "body_bottom": 742.972
+    },
+    {
+      "physical_page": 11,
+      "footer": "5",
+      "characters": 628,
+      "images": 1,
+      "body_bottom": 691.564
+    },
+    {
+      "physical_page": 12,
+      "footer": "6",
+      "characters": 301,
+      "images": 0,
+      "body_bottom": 267.48199999999997
+    },
+    {
+      "physical_page": 13,
+      "footer": "7",
+      "characters": 900,
+      "images": 0,
+      "body_bottom": 719.092
+    },
+    {
+      "physical_page": 14,
+      "footer": "8",
+      "characters": 1185,
+      "images": 0,
+      "body_bottom": 763.608
+    },
+    {
+      "physical_page": 15,
+      "footer": "9",
+      "characters": 1026,
+      "images": 0,
+      "body_bottom": 758.088
+    },
+    {
+      "physical_page": 16,
+      "footer": "10",
+      "characters": 1026,
+      "images": 0,
+      "body_bottom": 725.572
+    },
+    {
+      "physical_page": 17,
+      "footer": "11",
+      "characters": 1079,
+      "images": 0,
+      "body_bottom": 745.608
+    },
+    {
+      "physical_page": 18,
+      "footer": "12",
+      "characters": 1051,
+      "images": 0,
+      "body_bottom": 705.5319999999999
+    },
+    {
+      "physical_page": 19,
+      "footer": "13",
+      "characters": 1108,
+      "images": 0,
+      "body_bottom": 773.568
+    },
+    {
+      "physical_page": 20,
+      "footer": "14",
+      "characters": 1062,
+      "images": 0,
+      "body_bottom": 760.608
+    },
+    {
+      "physical_page": 21,
+      "footer": "15",
+      "characters": 1086,
+      "images": 0,
+      "body_bottom": 745.608
+    },
+    {
+      "physical_page": 22,
+      "footer": "16",
+      "characters": 703,
+      "images": 1,
+      "body_bottom": 755.9879999999999
+    },
+    {
+      "physical_page": 23,
+      "footer": "17",
+      "characters": 1218,
+      "images": 0,
+      "body_bottom": 765.528
+    },
+    {
+      "physical_page": 24,
+      "footer": "18",
+      "characters": 956,
+      "images": 0,
+      "body_bottom": 669.5319999999999
+    },
+    {
+      "physical_page": 25,
+      "footer": "19",
+      "characters": 1113,
+      "images": 0,
+      "body_bottom": 759.528
+    },
+    {
+      "physical_page": 26,
+      "footer": "20",
+      "characters": 876,
+      "images": 1,
+      "body_bottom": 736.732
+    },
+    {
+      "physical_page": 27,
+      "footer": "21",
+      "characters": 933,
+      "images": 1,
+      "body_bottom": 711.0519999999999
+    },
+    {
+      "physical_page": 28,
+      "footer": "22",
+      "characters": 1124,
+      "images": 0,
+      "body_bottom": 660.5319999999999
+    },
+    {
+      "physical_page": 29,
+      "footer": "23",
+      "characters": 847,
+      "images": 1,
+      "body_bottom": 773.928
+    },
+    {
+      "physical_page": 30,
+      "footer": "24",
+      "characters": 991,
+      "images": 1,
+      "body_bottom": 696.1239999999999
+    },
+    {
+      "physical_page": 31,
+      "footer": "25",
+      "characters": 421,
+      "images": 0,
+      "body_bottom": 327.48199999999997
+    },
+    {
+      "physical_page": 32,
+      "footer": "26",
+      "characters": 925,
+      "images": 0,
+      "body_bottom": 695.572
+    },
+    {
+      "physical_page": 33,
+      "footer": "27",
+      "characters": 904,
+      "images": 1,
+      "body_bottom": 768.8399999999999
+    },
+    {
+      "physical_page": 34,
+      "footer": "28",
+      "characters": 1418,
+      "images": 0,
+      "body_bottom": 696.0519999999999
+    },
+    {
+      "physical_page": 35,
+      "footer": "29",
+      "characters": 869,
+      "images": 1,
+      "body_bottom": 770.328
+    },
+    {
+      "physical_page": 36,
+      "footer": "30",
+      "characters": 421,
+      "images": 0,
+      "body_bottom": 347.52199999999993
+    },
+    {
+      "physical_page": 37,
+      "footer": "31",
+      "characters": 1133,
+      "images": 0,
+      "body_bottom": 774.708
+    },
+    {
+      "physical_page": 38,
+      "footer": "32",
+      "characters": 589,
+      "images": 1,
+      "body_bottom": 676.972
+    },
+    {
+      "physical_page": 39,
+      "footer": "33",
+      "characters": 833,
+      "images": 0,
+      "body_bottom": 575.5419999999999
+    },
+    {
+      "physical_page": 40,
+      "footer": "34",
+      "characters": 1106,
+      "images": 0,
+      "body_bottom": 711.0519999999999
+    },
+    {
+      "physical_page": 41,
+      "footer": "35",
+      "characters": 1174,
+      "images": 0,
+      "body_bottom": 781.608
+    },
+    {
+      "physical_page": 42,
+      "footer": "36",
+      "characters": 1200,
+      "images": 0,
+      "body_bottom": 782.6279999999999
+    },
+    {
+      "physical_page": 43,
+      "footer": "37",
+      "characters": 1058,
+      "images": 0,
+      "body_bottom": 746.568
+    },
+    {
+      "physical_page": 44,
+      "footer": "38",
+      "characters": 1177,
+      "images": 0,
+      "body_bottom": 620.062
+    },
+    {
+      "physical_page": 45,
+      "footer": "39",
+      "characters": 800,
+      "images": 0,
+      "body_bottom": 402.00199999999995
+    },
+    {
+      "physical_page": 46,
+      "footer": "40",
+      "characters": 563,
+      "images": 1,
+      "body_bottom": 714.7719999999999
+    },
+    {
+      "physical_page": 47,
+      "footer": "41",
+      "characters": 942,
+      "images": 1,
+      "body_bottom": 745.0799999999999
+    },
+    {
+      "physical_page": 48,
+      "footer": "42",
+      "characters": 793,
+      "images": 1,
+      "body_bottom": 776.808
+    },
+    {
+      "physical_page": 49,
+      "footer": "43",
+      "characters": 576,
+      "images": 1,
+      "body_bottom": 743.404
+    },
+    {
+      "physical_page": 50,
+      "footer": "44",
+      "characters": 817,
+      "images": 0,
+      "body_bottom": 527.5419999999999
+    },
+    {
+      "physical_page": 51,
+      "footer": "45",
+      "characters": 709,
+      "images": 1,
+      "body_bottom": 768.7679999999999
+    },
+    {
+      "physical_page": 52,
+      "footer": "46",
+      "characters": 706,
+      "images": 0,
+      "body_bottom": 487.58199999999994
+    },
+    {
+      "physical_page": 53,
+      "footer": "47",
+      "characters": 844,
+      "images": 0,
+      "body_bottom": 615.502
+    },
+    {
+      "physical_page": 54,
+      "footer": "48",
+      "characters": 705,
+      "images": 1,
+      "body_bottom": 727.972
+    },
+    {
+      "physical_page": 55,
+      "footer": "49",
+      "characters": 652,
+      "images": 1,
+      "body_bottom": 768.4079999999999
+    },
+    {
+      "physical_page": 56,
+      "footer": "50",
+      "characters": 807,
+      "images": 0,
+      "body_bottom": 539.5419999999999
+    },
+    {
+      "physical_page": 57,
+      "footer": "51",
+      "characters": 609,
+      "images": 1,
+      "body_bottom": 644.692
+    },
+    {
+      "physical_page": 58,
+      "footer": "52",
+      "characters": 603,
+      "images": 1,
+      "body_bottom": 691.132
+    },
+    {
+      "physical_page": 59,
+      "footer": "53",
+      "characters": 860,
+      "images": 1,
+      "body_bottom": 777.168
+    },
+    {
+      "physical_page": 60,
+      "footer": "54",
+      "characters": 1160,
+      "images": 0,
+      "body_bottom": 744.528
+    },
+    {
+      "physical_page": 61,
+      "footer": "55",
+      "characters": 504,
+      "images": 0,
+      "body_bottom": 367.56199999999995
+    },
+    {
+      "physical_page": 62,
+      "footer": "56",
+      "characters": 1065,
+      "images": 0,
+      "body_bottom": 754.6679999999999
+    },
+    {
+      "physical_page": 63,
+      "footer": "57",
+      "characters": 736,
+      "images": 1,
+      "body_bottom": 757.968
+    },
+    {
+      "physical_page": 64,
+      "footer": "58",
+      "characters": 1119,
+      "images": 0,
+      "body_bottom": 776.1479999999999
+    },
+    {
+      "physical_page": 65,
+      "footer": "59",
+      "characters": 1138,
+      "images": 0,
+      "body_bottom": 744.708
+    },
+    {
+      "physical_page": 66,
+      "footer": "60",
+      "characters": 672,
+      "images": 1,
+      "body_bottom": 754.068
+    },
+    {
+      "physical_page": 67,
+      "footer": "61",
+      "characters": 1152,
+      "images": 0,
+      "body_bottom": 757.608
+    },
+    {
+      "physical_page": 68,
+      "footer": "62",
+      "characters": 1435,
+      "images": 0,
+      "body_bottom": 741.5319999999999
+    },
+    {
+      "physical_page": 69,
+      "footer": "63",
+      "characters": 1156,
+      "images": 0,
+      "body_bottom": 659.572
+    },
+    {
+      "physical_page": 70,
+      "footer": "64",
+      "characters": 1309,
+      "images": 0,
+      "body_bottom": 767.568
+    },
+    {
+      "physical_page": 71,
+      "footer": "65",
+      "characters": 223,
+      "images": 0,
+      "body_bottom": 227.49199999999996
+    },
+    {
+      "physical_page": 72,
+      "footer": "66",
+      "characters": 565,
+      "images": 1,
+      "body_bottom": 701.5239999999999
+    },
+    {
+      "physical_page": 73,
+      "footer": "67",
+      "characters": 665,
+      "images": 1,
+      "body_bottom": 778.848
+    },
+    {
+      "physical_page": 74,
+      "footer": "68",
+      "characters": 1017,
+      "images": 0,
+      "body_bottom": 761.568
+    },
+    {
+      "physical_page": 75,
+      "footer": "69",
+      "characters": 1004,
+      "images": 0,
+      "body_bottom": 703.612
+    },
+    {
+      "physical_page": 76,
+      "footer": "70",
+      "characters": 920,
+      "images": 0,
+      "body_bottom": 615.0219999999999
+    },
+    {
+      "physical_page": 77,
+      "footer": "71",
+      "characters": 453,
+      "images": 0,
+      "body_bottom": 347.52199999999993
+    },
+    {
+      "physical_page": 78,
+      "footer": "72",
+      "characters": 1070,
+      "images": 0,
+      "body_bottom": 753.528
+    },
+    {
+      "physical_page": 79,
+      "footer": "73",
+      "characters": 1136,
+      "images": 0,
+      "body_bottom": 762.708
+    },
+    {
+      "physical_page": 80,
+      "footer": "74",
+      "characters": 1081,
+      "images": 0,
+      "body_bottom": 725.572
+    },
+    {
+      "physical_page": 81,
+      "footer": "75",
+      "characters": 854,
+      "images": 0,
+      "body_bottom": 605.5419999999999
+    },
+    {
+      "physical_page": 82,
+      "footer": "76",
+      "characters": 977,
+      "images": 0,
+      "body_bottom": 753.528
+    },
+    {
+      "physical_page": 83,
+      "footer": "77",
+      "characters": 2920,
+      "images": 0,
+      "body_bottom": 767.85696
+    },
+    {
+      "physical_page": 84,
+      "footer": "78",
+      "characters": 2774,
+      "images": 0,
+      "body_bottom": 677.86096
+    },
+    {
+      "physical_page": 85,
+      "footer": "79",
+      "characters": 697,
+      "images": 0,
+      "body_bottom": 473.5419999999999
+    },
+    {
+      "physical_page": 86,
+      "footer": "80",
+      "characters": 402,
+      "images": 0,
+      "body_bottom": 339.48199999999997
+    },
+    {
+      "physical_page": 87,
+      "footer": "81",
+      "characters": 74,
+      "images": 0,
+      "body_bottom": 159.452
+    }
+  ],
+  "toc": [
+    {
+      "text": "摘要",
+      "page": "I",
+      "physical_page": 2,
+      "matched": true
+    },
+    {
+      "text": "Abstract",
+      "page": "II",
+      "physical_page": 3,
+      "matched": true
+    },
+    {
+      "text": "第1章绪论",
+      "page": "1",
+      "physical_page": 7,
+      "matched": true
+    },
+    {
+      "text": "1.1 研究背景与意义",
+      "page": "1",
+      "physical_page": 7,
+      "matched": true
+    },
+    {
+      "text": "1.2 心电智能分析研究现状",
+      "page": "1",
+      "physical_page": 7,
+      "matched": true
+    },
+    {
+      "text": "1.3 机器学习与深度学习在心电分类中的应用",
+      "page": "2",
+      "physical_page": 8,
+      "matched": true
+    },
+    {
+      "text": "1.4 强化学习与自主医疗信息获取研究",
+      "page": "2",
+      "physical_page": 8,
+      "matched": true
+    },
+    {
+      "text": "1.5 大语言模型与医学科研 Agent",
+      "page": "3",
+      "physical_page": 9,
+      "matched": true
+    },
+    {
+      "text": "1.6 当前研究问题",
+      "page": "4",
+      "physical_page": 10,
+      "matched": true
+    },
+    {
+      "text": "1.7 本文主要研究内容与贡献",
+      "page": "5",
+      "physical_page": 11,
+      "matched": true
+    },
+    {
+      "text": "1.8 论文结构",
+      "page": "6",
+      "physical_page": 12,
+      "matched": true
+    },
+    {
+      "text": "第2章理论基础与研究方法",
+      "page": "7",
+      "physical_page": 13,
+      "matched": true
+    },
+    {
+      "text": "2.1 心电信号与心律失常分类",
+      "page": "7",
+      "physical_page": 13,
+      "matched": true
+    },
+    {
+      "text": "2.2 AAMI 标签分组",
+      "page": "7",
+      "physical_page": 13,
+      "matched": true
+    },
+    {
+      "text": "2.3 心电信号预处理",
+      "page": "8",
+      "physical_page": 14,
+      "matched": true
+    },
+    {
+      "text": "2.4 机器学习分类方法",
+      "page": "8",
+      "physical_page": 14,
+      "matched": true
+    },
+    {
+      "text": "2.5 一维卷积神经网络",
+      "page": "8",
+      "physical_page": 14,
+      "matched": true
+    },
+    {
+      "text": "2.6 RR 节律特征",
+      "page": "9",
+      "physical_page": 15,
+      "matched": true
+    },
+    {
+      "text": "2.7 置信度校准与选择性分类",
+      "page": "9",
+      "physical_page": 15,
+      "matched": true
+    },
+    {
+      "text": "2.8 马尔可夫决策过程",
+      "page": "10",
+      "physical_page": 16,
+      "matched": true
+    },
+    {
+      "text": "2.9 DQN、Double DQN 与 QR-DQN",
+      "page": "11",
+      "physical_page": 17,
+      "matched": true
+    },
+    {
+      "text": "2.10 风险敏感强化学习",
+      "page": "11",
+      "physical_page": 17,
+      "matched": true
+    },
+    {
+      "text": "2.11 LLM Tool Calling 与 Agent",
+      "page": "12",
+      "physical_page": 18,
+      "matched": true
+    },
+    {
+      "text": "2.12 策略知识、经验表示与迁移",
+      "page": "12",
+      "physical_page": 18,
+      "matched": true
+    },
+    {
+      "text": "第3章数据集与统一实验协议",
+      "page": "13",
+      "physical_page": 19,
+      "matched": true
+    },
+    {
+      "text": "3.1 MIT-BIH 数据集",
+      "page": "13",
+      "physical_page": 19,
+      "matched": true
+    },
+    {
+      "text": "3.2 INCART 数据集",
+      "page": "13",
+      "physical_page": 19,
+      "matched": true
+    },
+    {
+      "text": "3.3 标签映射及类别分布",
+      "page": "13",
+      "physical_page": 19,
+      "matched": true
+    },
+    {
+      "text": "3.4 患者独立划分",
+      "page": "14",
+      "physical_page": 20,
+      "matched": true
+    },
+    {
+      "text": "3.5 心电信号预处理流程",
+      "page": "14",
+      "physical_page": 20,
+      "matched": true
+    },
+    {
+      "text": "3.6 波形与 RR 特征构建",
+      "page": "15",
+      "physical_page": 21,
+      "matched": true
+    },
+    {
+      "text": "3.7 嵌套交叉验证与交叉拟合",
+      "page": "15",
+      "physical_page": 21,
+      "matched": true
+    },
+    {
+      "text": "3.8 校准患者隔离",
+      "page": "16",
+      "physical_page": 22,
+      "matched": true
+    },
+    {
+      "text": "3.9 随机种子与实验复现",
+      "page": "17",
+      "physical_page": 23,
+      "matched": true
+    },
+    {
+      "text": "3.10 评价指标与统计分析",
+      "page": "17",
+      "physical_page": 23,
+      "matched": true
+    },
+    {
+      "text": "3.11 数据泄漏控制",
+      "page": "18",
+      "physical_page": 24,
+      "matched": true
+    },
+    {
+      "text": "第4章心电分类与节律融合研究",
+      "page": "19",
+      "physical_page": 25,
+      "matched": true
+    },
+    {
+      "text": "4.1 传统分类模型",
+      "page": "19",
+      "physical_page": 25,
+      "matched": true
+    },
+    {
+      "text": "4.2 1D-CNN 心电分类模型",
+      "page": "19",
+      "physical_page": 25,
+      "matched": true
+    },
+    {
+      "text": "4.3 N/V 二分类实验",
+      "page": "20",
+      "physical_page": 26,
+      "matched": true
+    },
+    {
+      "text": "4.4 N/S/V/F 四分类实验",
+      "page": "20",
+      "physical_page": 26,
+      "matched": true
+    },
+    {
+      "text": "4.5 患者级泛化与错误分析",
+      "page": "21",
+      "physical_page": 27,
+      "matched": true
+    },
+    {
+      "text": "4.6 RR 节律特征融合模型",
+      "page": "22",
+      "physical_page": 28,
+      "matched": true
+    },
+    {
+      "text": "4.7 四模型消融实验",
+      "page": "22",
+      "physical_page": 28,
+      "matched": true
+    },
+    {
+      "text": "4.8 节律信息贡献分析",
+      "page": "23",
+      "physical_page": 29,
+      "matched": true
+    },
+    {
+      "text": "4.9 稀有类别识别分析",
+      "page": "24",
+      "physical_page": 30,
+      "matched": true
+    },
+    {
+      "text": "4.10 本章小结",
+      "page": "25",
+      "physical_page": 31,
+      "matched": true
+    },
+    {
+      "text": "第5章心电分类可靠性与选择性预测",
+      "page": "26",
+      "physical_page": 32,
+      "matched": true
+    },
+    {
+      "text": "5.1 模型置信度分析",
+      "page": "26",
+      "physical_page": 32,
+      "matched": true
+    },
+    {
+      "text": "5.2 独立校准方法",
+      "page": "26",
+      "physical_page": 32,
+      "matched": true
+    },
+    {
+      "text": "5.3 主动拒识机制",
+      "page": "27",
+      "physical_page": 33,
+      "matched": true
+    },
+    {
+      "text": "5.4 风险—覆盖率评价",
+      "page": "27",
+      "physical_page": 33,
+      "matched": true
+    },
+    {
+      "text": "5.5 类别级拒识行为",
+      "page": "28",
+      "physical_page": 34,
+      "matched": true
+    },
+    {
+      "text": "5.6 稀有类别覆盖与安全性分析",
+      "page": "29",
+      "physical_page": 35,
+      "matched": true
+    },
+    {
+      "text": "5.7 不同置信度策略比较",
+      "page": "29",
+      "physical_page": 35,
+      "matched": true
+    },
+    {
+      "text": "5.8 本章小结",
+      "page": "30",
+      "physical_page": 36,
+      "matched": true
+    },
+    {
+      "text": "第6章基于强化学习的自主心电分析",
+      "page": "31",
+      "physical_page": 37,
+      "matched": true
+    },
+    {
+      "text": "6.1 序贯心电分析问题定义",
+      "page": "31",
+      "physical_page": 37,
+      "matched": true
+    },
+    {
+      "text": "6.2 决策过程与可观察状态",
+      "page": "31",
+      "physical_page": 37,
+      "matched": true
+    },
+    {
+      "text": "6.3 状态空间设计",
+      "page": "32",
+      "physical_page": 38,
+      "matched": true
+    },
+    {
+      "text": "6.4 工具动作空间与动作掩码",
+      "page": "33",
+      "physical_page": 39,
+      "matched": true
+    },
+    {
+      "text": "6.5 工具成本与资源预算",
+      "page": "34",
+      "physical_page": 40,
+      "matched": true
+    },
+    {
+      "text": "6.6 奖励函数设计",
+      "page": "35",
+      "physical_page": 41,
+      "matched": true
+    },
+    {
+      "text": "6.7 DQN策略",
+      "page": "35",
+      "physical_page": 41,
+      "matched": true
+    },
+    {
+      "text": "6.8 Double DQN策略",
+      "page": "36",
+      "physical_page": 42,
+      "matched": true
+    },
+    {
+      "text": "6.9 QR-DQN与风险敏感策略",
+      "page": "36",
+      "physical_page": 42,
+      "matched": true
+    },
+    {
+      "text": "6.10 对照方法与训练协议",
+      "page": "36",
+      "physical_page": 42,
+      "matched": true
+    },
+    {
+      "text": "6.11 NSV实验结果",
+      "page": "37",
+      "physical_page": 43,
+      "matched": true
+    },
+    {
+      "text": "6.12 NSVF实验结果",
+      "page": "38",
+      "physical_page": 44,
+      "matched": true
+    },
+    {
+      "text": "6.13 患者等权统计分析",
+      "page": "40",
+      "physical_page": 46,
+      "matched": true
+    },
+    {
+      "text": "6.14 奖励敏感性实验",
+      "page": "42",
+      "physical_page": 48,
+      "matched": true
+    },
+    {
+      "text": "6.15 状态及动作消融",
+      "page": "43",
+      "physical_page": 49,
+      "matched": true
+    },
+    {
+      "text": "6.16 风险敏感策略分析",
+      "page": "44",
+      "physical_page": 50,
+      "matched": true
+    },
+    {
+      "text": "6.17 工具成本与决策效率",
+      "page": "45",
+      "physical_page": 51,
+      "matched": true
+    },
+    {
+      "text": "6.18 本章小结",
+      "page": "46",
+      "physical_page": 52,
+      "matched": true
+    },
+    {
+      "text": "第7章强化学习策略知识与经验复用研究",
+      "page": "47",
+      "physical_page": 53,
+      "matched": true
+    },
+    {
+      "text": "7.1 研究假设",
+      "page": "47",
+      "physical_page": 53,
+      "matched": true
+    },
+    {
+      "text": "7.2 经验与策略知识的操作化定义",
+      "page": "47",
+      "physical_page": 53,
+      "matched": true
+    },
+    {
+      "text": "7.3 经验存在性研究",
+      "page": "48",
+      "physical_page": 54,
+      "matched": true
+    },
+    {
+      "text": "7.4 策略表示与知识探针",
+      "page": "49",
+      "physical_page": 55,
+      "matched": true
+    },
+    {
+      "text": "7.5 跨随机种子稳定性",
+      "page": "49",
+      "physical_page": 55,
+      "matched": true
+    },
+    {
+      "text": "7.6 干预与概念特异性分析",
+      "page": "50",
+      "physical_page": 56,
+      "matched": true
+    },
+    {
+      "text": "7.7 INCART跨队列迁移",
+      "page": "51",
+      "physical_page": 57,
+      "matched": true
+    },
+    {
+      "text": "7.8 成本环境变化及策略适应",
+      "page": "52",
+      "physical_page": 58,
+      "matched": true
+    },
+    {
+      "text": "7.9 大语言模型辅助经验提取框架",
+      "page": "53",
+      "physical_page": 59,
+      "matched": true
+    },
+    {
+      "text": "7.10 经验复用的实验验证方案",
+      "page": "54",
+      "physical_page": 60,
+      "matched": true
+    },
+    {
+      "text": "7.11 现有证据与研究讨论",
+      "page": "54",
+      "physical_page": 60,
+      "matched": true
+    },
+    {
+      "text": "7.12 本章小结",
+      "page": "55",
+      "physical_page": 61,
+      "matched": true
+    },
+    {
+      "text": "第8章 LLM与强化学习协同的心电科研Agent",
+      "page": "56",
+      "physical_page": 62,
+      "matched": true
+    },
+    {
+      "text": "8.1 科研Agent设计目标",
+      "page": "56",
+      "physical_page": 62,
+      "matched": true
+    },
+    {
+      "text": "8.2 系统整体架构",
+      "page": "56",
+      "physical_page": 62,
+      "matched": true
+    },
+    {
+      "text": "8.3 心电工具注册机制",
+      "page": "57",
+      "physical_page": 63,
+      "matched": true
+    },
+    {
+      "text": "8.4 Rule、RL、LLM与Hybrid模式",
+      "page": "58",
+      "physical_page": 64,
+      "matched": true
+    },
+    {
+      "text": "8.5 自然语言任务解析",
+      "page": "58",
+      "physical_page": 64,
+      "matched": true
+    },
+    {
+      "text": "8.6 强化学习动作决策",
+      "page": "59",
+      "physical_page": 65,
+      "matched": true
+    },
+    {
+      "text": "8.7 结构化证据与Fact Registry",
+      "page": "59",
+      "physical_page": 65,
+      "matched": true
+    },
+    {
+      "text": "8.8 工具预算及状态管理",
+      "page": "60",
+      "physical_page": 66,
+      "matched": true
+    },
+    {
+      "text": "8.9 多轮会话与同拍分析",
+      "page": "60",
+      "physical_page": 66,
+      "matched": true
+    },
+    {
+      "text": "8.10 结构化科研报告生成",
+      "page": "61",
+      "physical_page": 67,
+      "matched": true
+    },
+    {
+      "text": "8.11 GPT与DeepSeek对照实验",
+      "page": "61",
+      "physical_page": 67,
+      "matched": true
+    },
+    {
+      "text": "8.11.1 历史固定任务与后续完整接口试验",
+      "page": "61",
+      "physical_page": 67,
+      "matched": true
+    },
+    {
+      "text": "8.11.2 生成操作、失败恢复与定向复测",
+      "page": "62",
+      "physical_page": 68,
+      "matched": true
+    },
+    {
+      "text": "8.11.3 策略建议共享的先导实验",
+      "page": "63",
+      "physical_page": 69,
+      "matched": true
+    },
+    {
+      "text": "8.11.4 八类任务的三方式真实协同对照",
+      "page": "63",
+      "physical_page": 69,
+      "matched": true
+    },
+    {
+      "text": "8.12 工具调用可靠性与失败分析",
+      "page": "64",
+      "physical_page": 70,
+      "matched": true
+    },
+    {
+      "text": "8.13 本章小结",
+      "page": "65",
+      "physical_page": 71,
+      "matched": true
+    },
+    {
+      "text": "第9章医学人工智能科研平台设计与实现",
+      "page": "66",
+      "physical_page": 72,
+      "matched": true
+    },
+    {
+      "text": "9.1 平台总体架构",
+      "page": "66",
+      "physical_page": 72,
+      "matched": true
+    },
+    {
+      "text": "9.2 ECG波形浏览与专家标注",
+      "page": "67",
+      "physical_page": 73,
+      "matched": true
+    },
+    {
+      "text": "9.3 多模型预测及比较",
+      "page": "67",
+      "physical_page": 73,
+      "matched": true
+    },
+    {
+      "text": "9.4 节律融合实验室",
+      "page": "68",
+      "physical_page": 74,
+      "matched": true
+    },
+    {
+      "text": "9.5 RL Lab",
+      "page": "68",
+      "physical_page": 74,
+      "matched": true
+    },
+    {
+      "text": "9.6 Agent Lab",
+      "page": "68",
+      "physical_page": 74,
+      "matched": true
+    },
+    {
+      "text": "9.7 心电Agent工作台",
+      "page": "68",
+      "physical_page": 74,
+      "matched": true
+    },
+    {
+      "text": "9.8 科研结果及可视化管理",
+      "page": "69",
+      "physical_page": 75,
+      "matched": true
+    },
+    {
+      "text": "9.9 Heartbeat Hunter交互教学",
+      "page": "69",
+      "physical_page": 75,
+      "matched": true
+    },
+    {
+      "text": "9.10 系统性能与功能验证",
+      "page": "69",
+      "physical_page": 75,
+      "matched": true
+    },
+    {
+      "text": "9.11 科研复现与部署",
+      "page": "70",
+      "physical_page": 76,
+      "matched": true
+    },
+    {
+      "text": "9.12 本章小结",
+      "page": "71",
+      "physical_page": 77,
+      "matched": true
+    },
+    {
+      "text": "第10章综合讨论",
+      "page": "72",
+      "physical_page": 78,
+      "matched": true
+    },
+    {
+      "text": "10.1 波形与节律信息的互补性",
+      "page": "72",
+      "physical_page": 78,
+      "matched": true
+    },
+    {
+      "text": "10.2 分类性能与可靠性的权衡",
+      "page": "72",
+      "physical_page": 78,
+      "matched": true
+    },
+    {
+      "text": "10.3 序贯信息获取的适用条件",
+      "page": "72",
+      "physical_page": 78,
+      "matched": true
+    },
+    {
+      "text": "10.4 强化学习与监督效用策略比较",
+      "page": "73",
+      "physical_page": 79,
+      "matched": true
+    },
+    {
+      "text": "10.5 风险敏感策略的收益与代价",
+      "page": "73",
+      "physical_page": 79,
+      "matched": true
+    },
+    {
+      "text": "10.6 LLM与RL的协同价值",
+      "page": "73",
+      "physical_page": 79,
+      "matched": true
+    },
+    {
+      "text": "10.7 策略知识与经验复用的研究意义",
+      "page": "74",
+      "physical_page": 80,
+      "matched": true
+    },
+    {
+      "text": "10.8 跨患者及跨队列泛化",
+      "page": "74",
+      "physical_page": 80,
+      "matched": true
+    },
+    {
+      "text": "10.9 研究局限性",
+      "page": "75",
+      "physical_page": 81,
+      "matched": true
+    },
+    {
+      "text": "10.10 后续研究方向",
+      "page": "75",
+      "physical_page": 81,
+      "matched": true
+    },
+    {
+      "text": "结论与展望",
+      "page": "76",
+      "physical_page": 82,
+      "matched": true
+    },
+    {
+      "text": "研究工作总结",
+      "page": "76",
+      "physical_page": 82,
+      "matched": true
+    },
+    {
+      "text": "主要研究贡献",
+      "page": "76",
+      "physical_page": 82,
+      "matched": true
+    },
+    {
+      "text": "后续研究方向",
+      "page": "76",
+      "physical_page": 82,
+      "matched": true
+    },
+    {
+      "text": "参考文献",
+      "page": "77",
+      "physical_page": 83,
+      "matched": true
+    },
+    {
+      "text": "附录1 研究协议与工件索引",
+      "page": "79",
+      "physical_page": 85,
+      "matched": true
+    },
+    {
+      "text": "附录2 复现与研究透明度",
+      "page": "80",
+      "physical_page": 86,
+      "matched": true
+    },
+    {
+      "text": "致谢",
+      "page": "81",
+      "physical_page": 87,
+      "matched": true
+    }
+  ],
+  "docx_sha256": "5f8b1b7f9aa6f411e05607e6e640683fe9f9d5b7a021d30718f0d90e8f9f8d15",
+  "pdf_sha256": "8c645df823355faa069fbeb393736801edc311b19cfe092240f98d7fc0d88902",
+  "new_training_runs": 0,
+  "new_paid_llm_calls": 0,
+  "visual_review_status": "PASS",
+  "limitations": [
+    "Word COM 80080005. Original Word-export PDF page 83 amended with embedded Times New Roman glyphs via pypdf.",
+    "NeurIPS 2015/17/18 official electronic BibTeX has no page range."
+  ]
+}

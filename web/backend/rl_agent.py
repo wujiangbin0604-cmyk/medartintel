@@ -1,5 +1,7 @@
 """V7 tasks, real tool events, frozen policies and bounded background training."""
 import asyncio
+import re
+from .ownership import owner_key
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from functools import lru_cache
@@ -63,6 +65,10 @@ class TrainRequest(BaseModel):
 def create_agent_router(service):
     router=APIRouter(tags=["V7 ECG Agent"])
     tasks, sessions, runs = {}, {}, {}
+    session_owners = {}
+
+    def public_policy(entry):
+        return {k: v for k, v in entry.items() if k not in ("checkpoint", "cache_folder")}
     lock=threading.RLock()
     workers=ThreadPoolExecutor(max_workers=2,thread_name_prefix="ecg-agent")
     trainer=ThreadPoolExecutor(max_workers=1,thread_name_prefix="ecg-rl")
@@ -84,17 +90,20 @@ def create_agent_router(service):
         if request.protocol!='legacy':return str(ARTIFACTS/'nested_v2'/request.protocol/f'fold{request.outer_fold}/cache')
         return None
 
-    def get_task(task_id):
+    def get_task(task_id, owner):
+        if not re.fullmatch("[0-9a-f]{32}", task_id):
+            raise HTTPException(404, "Task not found")
         with lock:
-            task=tasks.get(task_id)
+            task = tasks.get(task_id)
             if task is None:
-                path=ARTIFACTS/"tasks_v3"/task_id/"task.json"
-                if not path.is_file():path=ARTIFACTS/"tasks"/task_id/"task.json"
-                # IDs are never interpreted as paths unless previously issued in this process.
-                if len(task_id)==32 and all(c in "0123456789abcdef" for c in task_id) and path.is_file():
-                    task=read(path)
-                    tasks[task_id]=task
-                else: raise HTTPException(404,"Task not found")
+                base = (ARTIFACTS / "tasks_v3").resolve()
+                path = (base / task_id / "task.json").resolve()
+                if not path.is_relative_to(base) or not path.is_file():
+                    raise HTTPException(404, "Task not found")
+                task = read(path)
+            if task.get("_owner") != owner or task.get("task_id") != task_id:
+                raise HTTPException(404, "Task not found")
+            tasks[task_id] = task
             return task
 
     def emit(task,event_type,**payload):
@@ -225,7 +234,7 @@ def create_agent_router(service):
             task['status']='Completed'
             emit(task,"report_generated",step=env.steps,report=task["report"])
         except Exception as exc:
-            task.update(status="Failed",error=f"{type(exc).__name__}: {exc}")
+            task.update(status="Failed",error=type(exc).__name__)
             task['stages'][active_stage]={'status':'Failed','elapsed_ms':1000*(time.perf_counter()-stage_started),'error':task['error']}
             if 'provider' in locals() and provider:
                 task['failed_provider_metadata']=provider.last_metadata
@@ -235,8 +244,9 @@ def create_agent_router(service):
             write(ARTIFACTS/"tasks_v3"/task["task_id"]/"task.json",task)
 
     @router.post("/api/agent/sessions")
-    def session(request:SessionRequest):
+    def session(request:SessionRequest, owner: str = owner_key):
         sid=uuid4().hex
+        session_owners[sid] = owner
         sessions[sid]=SessionSchema(session_id=sid,title=request.title).model_dump()
         return sessions[sid]
 
@@ -257,51 +267,52 @@ def create_agent_router(service):
                                 "annotation_sample":int(c.arrays["annotation_sample"][i])} for i in ids],
                     "model_version":f"V7 nested {protocol} fold{outer_fold}" if folder else "V7 development fixed fold0",
                     "protocol":protocol,"outer_fold":outer_fold,"classes":c.manifest.get('classes',list('NSVF'))}
-        except (OSError,ValueError) as exc: raise HTTPException(503,str(exc)) from exc
+        except (OSError,ValueError) as exc: raise HTTPException(503,"研究资源不可用，请检查本地配置") from exc
 
     @router.post("/api/agent/tasks",status_code=202)
-    def task(request:TaskRequest):
+    def task(request:TaskRequest, owner: str = owner_key):
         try:
             if request.heartbeat_id not in cache(task_folder(request)).lookup: raise HTTPException(404,"Heartbeat not found")
             if request.mode not in ("LLM_AGENT",): load_policy("rule" if request.mode=="RULE_AGENT" else request.policy_id)
-        except (OSError,ValueError) as exc: raise HTTPException(503,str(exc)) from exc
+        except (OSError,ValueError) as exc: raise HTTPException(503,"研究资源不可用，请检查本地配置") from exc
         with lock:
             if sum(t["status"] in ("Queued","Running") for t in tasks.values())>=4:
                 raise HTTPException(429,"Agent queue is full")
-            if request.session_id and request.session_id not in sessions: raise HTTPException(404,"Session not found")
+            if request.session_id and session_owners.get(request.session_id) != owner: raise HTTPException(404,"Session not found")
             tid=uuid4().hex
             effective_policy="rule" if request.mode=="RULE_AGENT" else "llm" if request.mode=="LLM_AGENT" else request.policy_id
             t={"task_id":tid,"session_id":request.session_id,"policy_id":effective_policy,"status":"Queued",
                "message":request.message,"heartbeat_id":request.heartbeat_id,"mode":request.mode,
                "protocol":request.protocol,"outer_fold":request.outer_fold,"task_kind":request.task_kind,
                "implementation_version":"agent-v3","completion":initial_status(),"events":[],"trajectory":[]}
+            t["_owner"] = owner
             tasks[tid]=t
             if request.session_id: sessions[request.session_id]["task_ids"].append(tid)
             workers.submit(execute,t,request)
         return {"task_id":tid,"status":"Queued"}
 
     @router.get("/api/agent/tasks/{task_id}")
-    def task_status(task_id:str):
-        t=get_task(task_id)
-        with lock: return {k:v for k,v in t.items() if k not in ("events","trajectory")}
+    def task_status(task_id:str, owner: str = owner_key):
+        t=get_task(task_id, owner)
+        with lock: return {k:v for k,v in t.items() if k not in ("events","trajectory","_owner","cache_folder","failed_provider_metadata")}
 
     @router.get("/api/agent/tasks/{task_id}/trajectory")
-    def trajectory(task_id:str):
-        with lock: return {"trajectory":list(get_task(task_id)["trajectory"])}
+    def trajectory(task_id:str, owner: str = owner_key):
+        with lock: return {"trajectory":list(get_task(task_id, owner)["trajectory"])}
 
     @router.get("/api/agent/tasks/{task_id}/evidence")
-    def evidence(task_id:str): return get_task(task_id).get("result",{}).get("evidence",{})
+    def evidence(task_id:str, owner: str = owner_key): return get_task(task_id, owner).get("result",{}).get("evidence",{})
 
     @router.get("/api/agent/tasks/{task_id}/report")
-    def report(task_id:str): return get_task(task_id).get("report",{"status":"Pending"})
+    def report(task_id:str, owner: str = owner_key): return get_task(task_id, owner).get("report",{"status":"Pending"})
 
     @router.post('/api/agent/tasks/{task_id}/attribution')
-    def attribution(task_id:str,action:Literal['RUN_CNN','RUN_FUSION']='RUN_CNN'):
+    def attribution(task_id:str,action:Literal['RUN_CNN','RUN_FUSION']='RUN_CNN', owner: str = owner_key):
         import torch
         from pathlib import Path
         from research_extensions.rhythm_fusion.src.data import transform
         from research_extensions.rhythm_fusion.src.models import forward
-        t=get_task(task_id);evidence=t.get('result',{}).get('evidence',{})
+        t=get_task(task_id, owner);evidence=t.get('result',{}).get('evidence',{})
         if action not in evidence:raise HTTPException(409,'Acquire this neural evidence before explaining it')
         a=0 if action=='RUN_CNN' else 4
         # Separate model instance keeps autograd work independent of live inference workers.
@@ -327,8 +338,8 @@ def create_agent_router(service):
         write(ARTIFACTS/'tasks'/task_id/f'ig_{action}.json',result);return result
 
     @router.post("/api/agent/tasks/{task_id}/cancel")
-    def cancel(task_id:str):
-        t=get_task(task_id)
+    def cancel(task_id:str, owner: str = owner_key):
+        t=get_task(task_id, owner)
         with lock: t["cancel_requested"]=True
         return {"task_id":task_id,"status":t["status"],"cancel_requested":True}
 
@@ -346,18 +357,18 @@ def create_agent_router(service):
             await asyncio.sleep(.15)
 
     @router.get("/api/agent/tasks/{task_id}/events")
-    def events(task_id:str,request:Request,after:int=Query(default=0,ge=0)):
-        return StreamingResponse(stream_events(request,get_task(task_id),after),media_type="text/event-stream",
+    def events(task_id:str,request:Request,after:int=Query(default=0,ge=0), owner: str = owner_key):
+        return StreamingResponse(stream_events(request,get_task(task_id, owner),after),media_type="text/event-stream",
                                   headers={"Cache-Control":"no-cache","X-Accel-Buffering":"no"})
 
     @router.get("/api/rl/policies")
-    def policies(): return {"policies":list_policies(),"training_enabled":os.getenv("ECG_RL_ENABLE_TRAINING")=="1"}
+    def policies(): return {"policies":[public_policy(p) for p in list_policies()],"training_enabled":os.getenv("ECG_RL_ENABLE_TRAINING")=="1"}
 
     @router.get("/api/rl/policies/{policy_id}")
     def policy(policy_id:str):
         p=next((p for p in list_policies() if p["policy_id"]==policy_id),None)
         if not p: raise HTTPException(404,"Policy not found")
-        return p
+        return public_policy(p)
 
     def run_training(run,request,resume=False):
         from src.rl_agent.training.train import train
@@ -369,34 +380,35 @@ def create_agent_router(service):
                 reward=RewardConfig(correct=request.correct,incorrect=request.incorrect,abstention=request.abstention,cost_lambda=request.cost_lambda),
                 callback=lambda row:emit(run,"training_update",**row), control=lambda:run.get("requested_status","Running"),resume=resume)
             run.update(result)
-        except Exception as exc: run.update(status="Failed",error=str(exc))
+        except Exception as exc: run.update(status="Failed",error=type(exc).__name__)
         emit(run,"training_finished",status=run["status"])
 
     @router.post("/api/rl/training",status_code=202)
-    def training(request:TrainRequest):
+    def training(request:TrainRequest, owner: str = owner_key):
         if os.getenv("ECG_RL_ENABLE_TRAINING")!="1": raise HTTPException(403,"Enable ECG_RL_ENABLE_TRAINING=1 on the research host")
         with lock:
             if any(r["status"] in ("Queued","Running") for r in runs.values()): raise HTTPException(409,"Training is already active")
             rid=f"{request.algorithm}_seed{request.seed}_{uuid4().hex[:8]}"
             run={"run_id":rid,"task_id":rid,"policy_id":rid,"status":"Queued","events":[],"request":request.model_dump()}
+            run["_owner"] = owner
             runs[rid]=run
             trainer.submit(run_training,run,request)
         return {"run_id":rid,"status":"Queued"}
 
-    def get_run(rid):
-        if rid not in runs: raise HTTPException(404,"Run not found in this server process")
+    def get_run(rid, owner):
+        if rid not in runs or runs[rid].get("_owner") != owner: raise HTTPException(404,"Run not found in this server process")
         return runs[rid]
 
     @router.get("/api/rl/training/{run_id}")
-    def training_status(run_id:str): return {k:v for k,v in get_run(run_id).items() if k!="events"}
+    def training_status(run_id:str, owner: str = owner_key): return {k:v for k,v in get_run(run_id, owner).items() if k not in ("events", "_owner")}
 
     @router.get("/api/rl/training/{run_id}/events")
-    def training_events(run_id:str,request:Request,after:int=Query(default=0,ge=0)):
-        return StreamingResponse(stream_events(request,get_run(run_id),after),media_type="text/event-stream")
+    def training_events(run_id:str,request:Request,after:int=Query(default=0,ge=0), owner: str = owner_key):
+        return StreamingResponse(stream_events(request,get_run(run_id, owner),after),media_type="text/event-stream")
 
     @router.post("/api/rl/training/{run_id}/{operation}")
-    def training_control(run_id:str,operation:Literal["pause","cancel","resume"]):
-        r=get_run(run_id)
+    def training_control(run_id:str,operation:Literal["pause","cancel","resume"], owner: str = owner_key):
+        r=get_run(run_id, owner)
         with lock:
             if operation=="resume":
                 if r["status"]!="Paused": raise HTTPException(409,"Run is not paused")
@@ -420,7 +432,7 @@ def create_agent_router(service):
 
     @router.get("/api/rl/history")
     def histories():
-        return {"runs":[{"run_id":p.parent.name,"history":read(p)} for p in sorted((ARTIFACTS/"runs").glob("*/history.json"))]}
+        return {"runs":[{"run_id":p.parent.name,"history":read(p)} for p in sorted((ARTIFACTS/"runs").glob("*/history.json")) if not re.search(r"_seed[0-9]+_[a-f0-9]{8}$", p.parent.name)]}
 
     @router.get("/api/rl/trajectories")
     def trajectories():

@@ -1,0 +1,848 @@
+[
+  {
+    "relative_source": "results/classification/nv44_v1/test_predictions_logistic_regression.csv",
+    "sha256": "b57608960193086269f065c5cd1c7e4f8d49477124c7521d92a07c4492f79c25",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nv44_v1/test_predictions_random_forest.csv",
+    "sha256": "b39497ff8a95a48bea50a83dad2cfabffa9a2386f210fdd253b4a0a0855df2fc",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nv44_v1/test_predictions_cnn_1d.csv",
+    "sha256": "a5891190479337528cd8b46aab1acce702b9a76888a4b9b4357fd7a40ef3619e",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nv44_v1/val_predictions_logistic_regression.csv",
+    "sha256": "744924d044f4681a012279bb293b5a71c862e54006b5c9b79453218a0112a948",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nv44_v1/val_predictions_random_forest.csv",
+    "sha256": "e4cd7d133aae8a9dd9e6e75f47c073ced8da92850d9c5731fd9f1b098558f33b",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nv44_v1/val_predictions_cnn_1d.csv",
+    "sha256": "eec1eafbcd948784d26d50b77cfd3ba5b6870126124e20f5aaa4d57eac2aede8",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nsvf44_v1/test_predictions_logistic_regression.csv",
+    "sha256": "9f2ffc4c1e98ba0ef8fc31c3ee16597c8ffb3bb8953fac8f8833f911788e1a19",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nsvf44_v1/test_predictions_random_forest.csv",
+    "sha256": "0ae853d363be2cb56f10f5cc1e080634af5aa47b471ea9b2d6cd4ff5fe11af2d",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nsvf44_v1/test_predictions_cnn_1d.csv",
+    "sha256": "7c28585181db09167ece1e0d8ef2892b5ae97a99836682b93ed1621248746428",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nsvf44_v1/val_predictions_logistic_regression.csv",
+    "sha256": "bb5a695967eb2790fddbfa5c0d59fd475ea8cb55596edf3f07a9522e3f428b6d",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nsvf44_v1/val_predictions_random_forest.csv",
+    "sha256": "66ae34c95f998dc2cc9991fd77c8fc00483967104e827013b66aeb287d52c059",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/classification/nsvf44_v1/val_predictions_cnn_1d.csv",
+    "sha256": "68000afcff6088655ae2f6d1baaa5c0f6092641254d5e9a198570dc59224f81c",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_v1/oof_A0_seed20261118.npz",
+    "sha256": "e268b32548fd37a0a6c01661bc4b5dd2dd37ecb56c029e7a68dc3d50c3b0fbe8",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_v1/oof_A1_seed20261118.npz",
+    "sha256": "affc9d8197a1aeca39a0ccdcde4982eddd497d879556e1f0067217cc748f2109",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_v1/oof_A2_seed20261118.npz",
+    "sha256": "200b760b81d85b424613208433b3e6a499c07175ff184dbdaa915e28db5a9b38",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_v1/oof_A3_seed20261118.npz",
+    "sha256": "a2148321990494309d81041ddf9d080b3629e202f8e97ff56ab5b0a76f8cbb56",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A0_seed20261119.npz",
+    "sha256": "c236ec2275e627244114f7a431adeacf612aa78603f249e5e3e255ac4764f44f",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A1_seed20261119.npz",
+    "sha256": "a8398f1aaf847bf558bf36e4ccc8c28431ab25a7c41f0b61bd8d27524ec7f5ef",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A2_seed20261119.npz",
+    "sha256": "677ccfa47a8222dd3dd148d56f57c82542506f19f5e990b8f13a813627b646a9",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A3_seed20261119.npz",
+    "sha256": "a42a8b6b91d0d39b5744b568d4583c622e9422740c77dcac76e609b3e22364c2",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A0_seed20261120.npz",
+    "sha256": "375ca200afb1fc17345a636216256a1f34e0572b4292adb621d3880c3bf2eac3",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A1_seed20261120.npz",
+    "sha256": "4db6ca1a72b6fdf5cea00fff53411111d168563f75e719731156f09d2727f064",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A2_seed20261120.npz",
+    "sha256": "632fdaed72c45cc276b7edd258e25c7305ea6c2978dbdd423f2d143a486571d3",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "research_extensions/rhythm_fusion/results/cv_cpu_repeats_v1/oof_A3_seed20261120.npz",
+    "sha256": "99c4d2cf0f5ad696e2631f5f32611695edbf382b543794739a4b585a9c4f1f30",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/rl_agent/formal_summary/patient_statistics.json",
+    "sha256": "1e8699979e50ebd435316cea70a4c31198a36d7bf86bfa184b0f7b194c6d2272",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "experiments/rl_agent/status.json",
+    "sha256": "cdaaacb73a412ad22fdca41acd241a6d8c439d2b51bf50b1aef4c888af761799",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/rl_agent/intervention_v2/nsv/fold0/summary.json",
+    "sha256": "65f1d4c3ed24ef3e0e30d4b1da4fc311933083d4473c1ceeea3f8171fbe0eb49",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/intervention_v2/nsvf/fold0/summary.json",
+    "sha256": "da6b7b194d1012ea987712ee680b25ba212ded1ee0110d09bd87321f41a393b8",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm/evaluation.json",
+    "sha256": "ecf37f21f2d9fa84aa3ca06cd5778887acd2d7111d480e80c6a40c3b9b388400",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_ecg_e1jxbd/deepseek/evaluation.json",
+    "sha256": "a51d0cf6d120443aa9038137f8da9b992c1099369add4e83f18b71a77e1e2ed3",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_ecg_e1jxbd/jojocode-sol61/evaluation.json",
+    "sha256": "c6c8e6063ebe426971df70a0ebf33aba9c830d690075fb05ebe68c0e3b2f09f0",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_ecg_e1jxbd/jojocode-sol62/evaluation.json",
+    "sha256": "99f2bff536d6bfd32766912cbcd609f556b24d9910f39620696b82a3f769003a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_actionfix_e1vauc/deepseek/evaluation.json",
+    "sha256": "5bd54ecb50ccb3f9a9b69c1252accb37650fed52d3b7a7350135dd137b097e19",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_actionfix_e1vauc/jojocode-sol61/evaluation.json",
+    "sha256": "645fbcd8b2e55947fdbc5357875cbb9be35f48ebcdbc4507050651d42cb6c44c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_actionfix_e1vauc/jojocode-sol62/evaluation.json",
+    "sha256": "31a6607d30023a0f1cf2da2531599f09eda8cad6964b1c8349ee9444f18fcb4c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_synthetic_e1gg9u/deepseek/evaluation.json",
+    "sha256": "432aa4d46357be01ce2139f9a23906efb4381f18151998f818c7d9c7379d929a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_synthetic_e1gg9u/jojocode-sol61/evaluation.json",
+    "sha256": "3264e358dc439cbea404282c96d729076eae818d12643a1865ae3e8e385e335f",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_synthetic_e1gg9u/jojocode-sol62/evaluation.json",
+    "sha256": "4cd4c64bb45ded367c40c4e4f801776165d4ae7f4add7daf258eab94ccaf7d02",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/llm_v3/api_comparisons/matched_20261208_actionfix_e1vauc/combined_summary.json",
+    "sha256": "241daa18e82c8dfa1f22841e17f90f25975fb563abd6d6b75bbfecb7ea3ec4a2",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/rl_llm_sharing_v1/real_api/pilot_20261209_real_v1/evaluation.json",
+    "sha256": "555c7f0ece303357a66a69ce0ce09e073d8d4c23ed9ab337680e68de3bd3faef",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/rl_llm_sharing_full_v1/real_api/full_20261209_real_v1/evaluation.json",
+    "sha256": "8226a6f33ef55590db9643ce732ae16df52170dade5fecbb1ed2995e17564ede",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "src/rl_agent/envs/action_registry.py",
+    "sha256": "a0b61eb57c5643951af318ee429ae470bb9199c3e7e5c0f0f1c597fe5abab776",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "reports/runtime_check_20261210/github-main-python.xml",
+    "sha256": "0b1b6c35181cd04fd8eca30ff664410a791d08e5bf30d7a0970eb5b6e4428ba6",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "reports/runtime_check_20261210/github-main-browser.json",
+    "sha256": "01331b1fa6889ce7f566b38dec8fad810515e12a43bd1e55eb48a809952c3e81",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "paper/v7/source_snapshots/bundle_manifest_baseline_04c7fed.json",
+    "sha256": "9f82662a5b2698c2ff0c9fe8782ba9491e4bca70e64fd7ca4bd4c2232c229792",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/experience/independent/summary.json",
+    "sha256": "a7da7c1554cab9a03c36e1f7ce53dc1cd7610269f2af4a7a18ffda4fb28432a8",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/experience/independent/functional_analysis.json",
+    "sha256": "ab9e4ff304cf8084b1e129c2394ec70faab3c854aa4aa91b7fd578c5fa98e52e",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/external_v2/nsvf/summary.json",
+    "sha256": "ee4016fad2401b43e3c30ea314ece138507811d97f6e19dbea89b31868dee692",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/formal_summary/method_outer_seed.csv",
+    "sha256": "f2235062eb4e94681a7a383bf1e1d0dc8ec81a2b6af4e0b6077c0f0f394e69ed",
+    "public_checkout_available": true,
+    "reproduction_prerequisite": "included in checkout"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A00_full/evaluation/metrics.json",
+    "sha256": "cd15bd3ff349b381025d2e82edd77c6b8ff7d9abca3590be7deb27b5f4309d36",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A01_without_RR_seed42/evaluation/metrics.json",
+    "sha256": "7dbf95646e998fba7592c3f8b5097cbaab84f25cc04f7047d03a8d32c40d4a07",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A02_without_disagreement_seed42/evaluation/metrics.json",
+    "sha256": "146f08a5490cc686ca45dbdcf8194e370cc09a9e466def520099a9dd36e7b8dd",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A03_without_quality_seed42/evaluation/metrics.json",
+    "sha256": "e2e5794f940c4a9a2b2fe958790874b3016c31167dec7644dc1e05b1df60098a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A04_without_morphology_seed42/evaluation/metrics.json",
+    "sha256": "f9c9146d04334aa892549a6d1a12f8840f8bdb8bd7452146d003c7221ec591b1",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A05_without_cost_seed42/evaluation/metrics.json",
+    "sha256": "ca58a1fb3b9114f35b54d5eafa5c381668822495f458a3bf8f28b78073a63608",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A06_without_abstention_seed42/evaluation/metrics.json",
+    "sha256": "09c20f282d686ccc1fe7e83b110bb932b1d20edc2d55721e76b2a436728f9a8d",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A07_without_calibration_features_seed42/evaluation/metrics.json",
+    "sha256": "21276d04a6f3c24c696cf754983f817043b07119af775915d0914bf627a8b391",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A08_without_budget_feature_seed42/evaluation/metrics.json",
+    "sha256": "4b9369fa0ee84a774805230233ce21c80fe5517cce24ab3ef7c95b03f93a92e5",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A09_without_availability_features_seed42/evaluation/metrics.json",
+    "sha256": "c7f81f8bcdcf930aec277aff25943475faa496329fbc25f93cf1dfe311b82298",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A10_fixed_order/evaluation/metrics.json",
+    "sha256": "38f83dada1e4a4bbfc3acdb93d64716dacc83a25dd68bfdff3266b3effc2470a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A11_single_classifier_seed42/evaluation/metrics.json",
+    "sha256": "df827b800b1eebd66f69719e06d26d8485e7081125efb5b10605ac1b5f75bb1a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold0/A12_without_balanced_training_seed42/evaluation/metrics.json",
+    "sha256": "f9a4cdab66c8645f24850835605a8786c0c7f356e93dcd9261eb5e94be0ec1e9",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A00_full/evaluation/metrics.json",
+    "sha256": "957f315ab47323a387f901aa9596978834c9c8c6bd3c067fcdf90aff059fd7a1",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A01_without_RR_seed42/evaluation/metrics.json",
+    "sha256": "9b749975f9b460af68b72911ad8154095386320510c9412d118a4f36046a79ff",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A02_without_disagreement_seed42/evaluation/metrics.json",
+    "sha256": "0f2567d38eda621764dc3cb85e121b4b6b52a6ec8a75b5f1d60e3562b3db3132",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A03_without_quality_seed42/evaluation/metrics.json",
+    "sha256": "f72ba364d049308ac44c3ebe193a0a6111681f1432655b9566fd042aa3c55731",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A04_without_morphology_seed42/evaluation/metrics.json",
+    "sha256": "0bd7bc2a7b7d075945105bf425e3a8428bc6b81f0cc102538668046230252879",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A05_without_cost_seed42/evaluation/metrics.json",
+    "sha256": "475d721994bb28341b079bab00b96294578c19c6a9269f3dbb7901303a03dca5",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A06_without_abstention_seed42/evaluation/metrics.json",
+    "sha256": "82532900af3d35c6a4f8316efcf31cad38e12c0cba12481e28f3a1f877b43b78",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A07_without_calibration_features_seed42/evaluation/metrics.json",
+    "sha256": "b81764c129a6e7fc08d182947df5ce7279eeb4577143368faada81c23dd332c5",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A08_without_budget_feature_seed42/evaluation/metrics.json",
+    "sha256": "f8c7c476df7a6ab0bc4c12e09b0ff7906db2f42ddf464be10b5217d42337cd0c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A09_without_availability_features_seed42/evaluation/metrics.json",
+    "sha256": "8f5197c6a035caaa885a86b09659cc3e56bbd40375ed98dcb64a8bf0985a1cce",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A10_fixed_order/evaluation/metrics.json",
+    "sha256": "7a7c156d28af1f766670b324f99775c2f415717f612b14eb295ebf93de5086f1",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A11_single_classifier_seed42/evaluation/metrics.json",
+    "sha256": "7fcb41dccb1f93b2a9dec35c463720162260b840fc1669afda43b966eb068d68",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold1/A12_without_balanced_training_seed42/evaluation/metrics.json",
+    "sha256": "128c5f5d8a248e737beec3761808132d7cd3becba3250b2706c803c49548351a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A00_full/evaluation/metrics.json",
+    "sha256": "4eea4c6c8cc7f9586522ea315346739eee0b0ead486f82c3f716ef4d22189842",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A01_without_RR_seed42/evaluation/metrics.json",
+    "sha256": "2d31a2d190151893ec0b60e723eee353270fe58dbf953fb45401ab1c820984c3",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A02_without_disagreement_seed42/evaluation/metrics.json",
+    "sha256": "104cc00d89af971c37f1aadf8e9c838b3a2817fba2ac0cf9a8d45efd47f7d367",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A03_without_quality_seed42/evaluation/metrics.json",
+    "sha256": "6f56aff2bdaa8189f01cdbb2a1775547431ebadc981bb63723ccda32120f0e4a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A04_without_morphology_seed42/evaluation/metrics.json",
+    "sha256": "f918edf26b3b5a5e72defa9b919353d21d0977a06405897f468b724f7c0e5dfa",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A05_without_cost_seed42/evaluation/metrics.json",
+    "sha256": "3afbb9d676daecb1a5586031c69a01bda9dda147dc6ce87f721c5e35e884a69b",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A06_without_abstention_seed42/evaluation/metrics.json",
+    "sha256": "77b17801c5dbf4c0fe9056498b946b675526279141527e9554c13ab634fd269a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A07_without_calibration_features_seed42/evaluation/metrics.json",
+    "sha256": "572eadf0bc25f5b9c443426819ee6c49632e5a96508aa216025842d24d0b8c79",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A08_without_budget_feature_seed42/evaluation/metrics.json",
+    "sha256": "4b4129002a29b7f60f12aa0421c0df405e45b5b67dc14db6f0a520fae0346811",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A09_without_availability_features_seed42/evaluation/metrics.json",
+    "sha256": "741951975bbc5c96788ca73e3bfdcbce4b61edbc2f8b229a6183ca9beb2b5bbe",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A10_fixed_order/evaluation/metrics.json",
+    "sha256": "437c6fe03ed7bdf492117b1ea5db9cb0ea1343facd41987adb40312955bee803",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A11_single_classifier_seed42/evaluation/metrics.json",
+    "sha256": "07e2b54c9cf85322bad582740d3f5a8c8abb19fcea720e66d9dcb650d0d17492",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold2/A12_without_balanced_training_seed42/evaluation/metrics.json",
+    "sha256": "a831d6b2a5e3db32486587fdc8ccd91da848dd9406bcfef1345750dd33566581",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A00_full/evaluation/metrics.json",
+    "sha256": "177e3e5aaf57e8d567219a72e120c12331a25b4bead94714cb13d684824e3772",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A01_without_RR_seed42/evaluation/metrics.json",
+    "sha256": "57b8e2051cb8a9509fe37261cbb41b6d9d06a2b53da801775beac3cf265d3ef9",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A02_without_disagreement_seed42/evaluation/metrics.json",
+    "sha256": "6ac1294d4c9f52c8d4284c11a057c2a75d90cb45e2f5d63ffea42880faf1265d",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A03_without_quality_seed42/evaluation/metrics.json",
+    "sha256": "a42907ab887b1166c838de872b19ba449e9d01f47c63c788eec676479475559b",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A04_without_morphology_seed42/evaluation/metrics.json",
+    "sha256": "f55af7a1faa413ecd2d439f0ab8b3459e168786ba91c5eb315f34e5e338964ab",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A05_without_cost_seed42/evaluation/metrics.json",
+    "sha256": "32d2721e65790cfdd6a47b10af4cb41dd48cd837dddf3ae1c054020eb5bee18c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A06_without_abstention_seed42/evaluation/metrics.json",
+    "sha256": "fdd9e4604c5f4bb7e92cfac326a537a8bf8457e1bf66c743ed4716de57a64d41",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A07_without_calibration_features_seed42/evaluation/metrics.json",
+    "sha256": "64c07f8886b898d785d25af65376818ada91372950d1b6a3a11b09562903b177",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A08_without_budget_feature_seed42/evaluation/metrics.json",
+    "sha256": "7542279fc9a89fceca56dc0b3ca5169492a4c83085b8db80e604da5d7d3444ce",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A09_without_availability_features_seed42/evaluation/metrics.json",
+    "sha256": "505ecd81ca344c69261f14a527376384ce0750c2cf0208a76c92e4591ea222f6",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A10_fixed_order/evaluation/metrics.json",
+    "sha256": "993c7e88f2a5d1aed541fedb772cc1c92c23c00bbc79fd1bab62592839ae5ab3",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A11_single_classifier_seed42/evaluation/metrics.json",
+    "sha256": "d77e93594b4d00a2ed0683075aa7d54ef4b1b707fbd4cc869b40b9caed7bd5a1",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold3/A12_without_balanced_training_seed42/evaluation/metrics.json",
+    "sha256": "9761589150e4b53723571da0a2bb1b3c06ebb49ff0fa25d788e85e65e1b16a8b",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A00_full/evaluation/metrics.json",
+    "sha256": "8c4e32cfa0d75092bf98a71e352288ee8abf86ebbf63bc5c2449da88b9af16e6",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A01_without_RR_seed42/evaluation/metrics.json",
+    "sha256": "8c0509025aef4ae0447f0a834b25c825b9a36232f6950ee63a13c6b6826b221c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A02_without_disagreement_seed42/evaluation/metrics.json",
+    "sha256": "ccf52f577992dc53249b50c5ce3446e666f0917a0e0613d3c5beeacbecdb5009",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A03_without_quality_seed42/evaluation/metrics.json",
+    "sha256": "4c3aeaa47be8ffd9f8827f5e71ea18e4a07fa6852ae4ee7313903a786df234b6",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A04_without_morphology_seed42/evaluation/metrics.json",
+    "sha256": "725e618aa6bbd2052ef5db6e61a1ccfd11e62ab32b982b027f9e1f52e0ebf304",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A05_without_cost_seed42/evaluation/metrics.json",
+    "sha256": "5e730cc56954e640d1147a78c37e0b16b73bd2967f46d106b47dd1a5a6e8d340",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A06_without_abstention_seed42/evaluation/metrics.json",
+    "sha256": "5893cd7edc7e468a41672c4b88f66a86ab4790cede0b87142da0b715efda1961",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A07_without_calibration_features_seed42/evaluation/metrics.json",
+    "sha256": "60f3ebc8df2bdf773e751e445e1cd05ec4154fbf2c21f1c905591b8b9af16ac8",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A08_without_budget_feature_seed42/evaluation/metrics.json",
+    "sha256": "f7f63e3269a862f95851de4d0e51de5ed1e3567cb6ca5c5c645acd1a8e5a06a8",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A09_without_availability_features_seed42/evaluation/metrics.json",
+    "sha256": "838b5fefe65766961372f38cdaf3abb588955ca35f90ee2f5dc0136e6399bbc6",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A10_fixed_order/evaluation/metrics.json",
+    "sha256": "eff8e1089e6d87f7c83422f4fb7493fbac442a315fbcd1b69ae711b672224e85",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A11_single_classifier_seed42/evaluation/metrics.json",
+    "sha256": "ace8bd17db269c2c608eb3011f78d091f6082f135ad135049fd1646f510de71d",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/ablations_v2/nsvf/fold4/A12_without_balanced_training_seed42/evaluation/metrics.json",
+    "sha256": "19c118444310ce45cf41f4dde3dd14f34873e43b53d554e27afacfcad7f9a9a3",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold0/alpha_1.0_seed42/evaluation/metrics.json",
+    "sha256": "6871be7cf4f6f90e853c6e98afef740d947a7f9d73f14450e16f9ce4b496e8c4",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold0/alpha_2.0_seed42/evaluation/metrics.json",
+    "sha256": "50fdf9ca3b7550be997a95646c3d6231f37f16533c304d254e35bf5b97eeec00",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold0/alpha_3.0_seed42/evaluation/metrics.json",
+    "sha256": "8caef679e02beb985f941008ffdbc7e4ec87dc5d911dcfad83a0c156c723bec1",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold0/alpha_5.0_seed42/evaluation/metrics.json",
+    "sha256": "c6f67663e37290c38c6a8af0f914485f42e2317e8935e021043de03c2c6db21a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold1/alpha_1.0_seed42/evaluation/metrics.json",
+    "sha256": "67e3b528621ac2b7b28b2ba4932d666f69807de1d43d845e58c1d6eb49f2293f",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold1/alpha_2.0_seed42/evaluation/metrics.json",
+    "sha256": "210c6e709941906ef694fa06524ecadb0aaa5f248fca4fa8fd9b40dcb2e9bccd",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold1/alpha_3.0_seed42/evaluation/metrics.json",
+    "sha256": "a3f4af24222a777e4575a54631419658edd2fee35863071524343a7d16738179",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold1/alpha_5.0_seed42/evaluation/metrics.json",
+    "sha256": "745a0f7cebeda81c6c88b67c0f68ded6dd35bf850459ee185ccad9bbb17e8934",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold2/alpha_1.0_seed42/evaluation/metrics.json",
+    "sha256": "2de2fb85db9dd254e046fac46a4bc53ca1af89e09e9b92588ebb250712d1aed7",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold2/alpha_2.0_seed42/evaluation/metrics.json",
+    "sha256": "6df614a38f1602781663cb62a6af0f1d99d2c944d5fd137370cd2a1439aa22c2",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold2/alpha_3.0_seed42/evaluation/metrics.json",
+    "sha256": "2ee837651346112ab1e5600c4219aafdd705f97e3977923dad38ff2e939faf2c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold2/alpha_5.0_seed42/evaluation/metrics.json",
+    "sha256": "c69e0425520d85de0e92e2e01e4393f8624e18ccb6ebc930afa159859af9ed3f",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold3/alpha_1.0_seed42/evaluation/metrics.json",
+    "sha256": "82e881d96c9e2bfad524e219e9f52726755a947ae8d0e7ea82543875c9229356",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold3/alpha_2.0_seed42/evaluation/metrics.json",
+    "sha256": "055eeedc62585ad9b40ec1c8a7cc6764c1cf45176b1d031685531fdd33aa5ab6",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold3/alpha_3.0_seed42/evaluation/metrics.json",
+    "sha256": "69f563f3c6d0708cfb1280e3634781186398928718c8ba55ce1415b11111a4ef",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold3/alpha_5.0_seed42/evaluation/metrics.json",
+    "sha256": "e315d5ea4139a3a981a692f849499b6405deea72b0e3fa11dd5f515bfb266ae2",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold4/alpha_1.0_seed42/evaluation/metrics.json",
+    "sha256": "15493cbfa44865f95fb7ab3e1a4bbd6564d9f9ccee6835a0f12789fa47984ebb",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold4/alpha_2.0_seed42/evaluation/metrics.json",
+    "sha256": "3e6188e1f59cd2fec5de09c16877257ef0479f75c9000b18e9ae3924426b380c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold4/alpha_3.0_seed42/evaluation/metrics.json",
+    "sha256": "4463a7a5e50112ef33dc4e29fc684da6a8e81977149d54af4c45f180d7b79550",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/reward_sensitivity_v2/nsvf/fold4/alpha_5.0_seed42/evaluation/metrics.json",
+    "sha256": "9cefb7a991a03f334e3c9d36666896fb0b80c525cc5514c0d7ba4ccb7bed0016",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/risk_sensitive_v2/nsvf/summary.json",
+    "sha256": "6cb4501e92312963a453a429ecbaad0fad075acf69d10974138aca406cda01c3",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/representation_v2/nsvf/fold0/probe_results.csv",
+    "sha256": "bac3263cdb1439755001a5d0f4f0cb8543880b367c29a0fd83746d440cd53230",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/representation_v2/nsvf/fold1/probe_results.csv",
+    "sha256": "10c9b7927db56ab429ba96ad18601ecf0ef378720e907e09638db72591888804",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/representation_v2/nsvf/fold2/probe_results.csv",
+    "sha256": "a17b3689a75629b9c8922a75549cddf696bfbfbe30b99457cd2708a54710293c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/representation_v2/nsvf/fold3/probe_results.csv",
+    "sha256": "88d675a39d0ef875d25f1ac98c8c66668dca7c983507bc73a081ad5da523d72c",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/representation_v2/nsvf/fold4/probe_results.csv",
+    "sha256": "d29858b194a56462691a523e43ec009fd17136483ec1e8994d53ef04f168502a",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  },
+  {
+    "relative_source": "results/rl_agent/cost_shift_v2/nsvf/summary.json",
+    "sha256": "5cf24cd13a25a77b5bd2fb07418a3ebef5b4872c3da2f35c67215d0d84b6815b",
+    "public_checkout_available": false,
+    "reproduction_prerequisite": "frozen artifact from author"
+  }
+]

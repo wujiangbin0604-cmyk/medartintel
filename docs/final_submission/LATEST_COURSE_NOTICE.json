@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "source": "2026-12-14 user-provided latest course notice",
+  "course": "医学人工智能",
+  "minimum_words": 5000,
+  "format": "福州大学本科毕业论文格式及撰写规范",
+  "submission": {
+    "recipient": "huanhu@fzu.edu.cn",
+    "subject": "102400329_吴江彬_医学人工智能",
+    "subject_rule": "学号_姓名_课程名称",
+    "deadline": "2026-12-15T23:59:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "attachments": "课程论文；项目代码附件无需发送",
+    "project_link": "put public Gitee or GitHub repository link in email body",
+    "confirmation": "发送后通过QQ确认教师收到"
+  },
+  "integrity": "作者对真实性准确性完整性负责；两门课程不得重复提交雷同论文或项目",
+  "ai_use": "允许AI辅助；不能降低质量要求",
+  "email_sent": false,
+  "qq_contacted": false
+}

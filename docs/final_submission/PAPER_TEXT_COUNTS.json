@@ -1,0 +1,8 @@
+{
+  "all_paragraphs_chinese_characters": 49626,
+  "all_paragraphs_nonwhitespace_characters": 69666,
+  "count_definition": "DOCX顶层段落中文字符与非空白字符；含摘要、正文、目录、参考文献与附录，不含表格。非Word词数统计。",
+  "body_chinese_characters": 48363,
+  "body_nonwhitespace_characters": 60417,
+  "body_definition": "第1章至结论与展望末尾，顶层段落，不含目录、表格、参考文献、附录与致谢；图题及图注包含在内"
+}

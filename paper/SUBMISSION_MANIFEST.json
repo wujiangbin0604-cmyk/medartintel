@@ -1,0 +1,32 @@
+{
+  "active_submission_version": "ECG_AI_综合科研版V7_格式终稿",
+  "research_version": "V7",
+  "formatting_revision": "2026-12-14 Word native export; Holm 6(2); body citations; T03 provenance clarification",
+  "submission_date": null,
+  "prepared_date": "2026-12-14",
+  "source_commit": "be08f9fe03495ef65cca3e7d595f51b9385c19c7",
+  "word_path": "paper/final/ECG_AI_综合科研版V7_格式终稿.docx",
+  "pdf_path": "paper/final/ECG_AI_综合科研版V7_格式终稿.pdf",
+  "markdown_path": "paper/draft/ECG_AI_综合科研版V7_格式终稿.md",
+  "page_count": 87,
+  "figure_count": 24,
+  "table_count": 26,
+  "equation_count": 10,
+  "reference_count": 24,
+  "historical_versions": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7 original",
+    "V7 format 2026-12-13"
+  ],
+  "research_evidence_manifest": "paper/v7/EVIDENCE_MAP.json",
+  "sha256": {
+    "paper/final/ECG_AI_综合科研版V7_格式终稿.docx": "5f8b1b7f9aa6f411e05607e6e640683fe9f9d5b7a021d30718f0d90e8f9f8d15",
+    "paper/final/ECG_AI_综合科研版V7_格式终稿.pdf": "8c645df823355faa069fbeb393736801edc311b19cfe092240f98d7fc0d88902",
+    "paper/draft/ECG_AI_综合科研版V7_格式终稿.md": "a4c479c4be351f5ea63f4432b31d092353ae5b88999c51c435f60324fd5d3489"
+  }
+}

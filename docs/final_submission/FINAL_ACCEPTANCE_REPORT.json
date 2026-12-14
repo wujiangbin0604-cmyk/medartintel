@@ -1,0 +1,204 @@
+{
+  "status": "BLOCKED",
+  "ready_for_submission": false,
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "branch": "release/ecg-ai-final-submission",
+  "base_commit": "be08f9fe03495ef65cca3e7d595f51b9385c19c7",
+  "local_commit": null,
+  "gates": [
+    {
+      "id": 1,
+      "name": "V7格式终稿为唯一正式提交版本",
+      "status": "PASS",
+      "evidence": "SUBMISSION_MANIFEST及所有当前入口已统一"
+    },
+    {
+      "id": 2,
+      "name": "Word/PDF/Markdown版本一致",
+      "status": "PASS",
+      "evidence": "全文、表格、原生公式、24原图及实际下载哈希核对"
+    },
+    {
+      "id": 3,
+      "name": "论文格式实际核验",
+      "status": "PASS",
+      "evidence": "Word原生87页，全部逐页视觉检查，目录138项"
+    },
+    {
+      "id": 4,
+      "name": "论文数据与冻结证据一致",
+      "status": "PASS",
+      "evidence": "141数值来源匹配，OOF及患者差值独立复算"
+    },
+    {
+      "id": 5,
+      "name": "正式模型及实验工件未改",
+      "status": "PASS",
+      "evidence": "25061项复查，0变化，旧论文另行归档"
+    },
+    {
+      "id": 6,
+      "name": "原创代码及第三方授权范围",
+      "status": "PASS",
+      "evidence": "作者明确MIT及原创模型素材再分发；第三方另列"
+    },
+    {
+      "id": 7,
+      "name": "无未处理真实凭据",
+      "status": "BLOCKED",
+      "evidence": "本地两处明文已授权清空；各盘复扫0命中；作者确认服务商撤销/轮换尚未完成"
+    },
+    {
+      "id": 8,
+      "name": "科研复现依赖明确",
+      "status": "PASS",
+      "evidence": "真实development.npz独立重建与旧SHA逐字节一致"
+    },
+    {
+      "id": 9,
+      "name": "干净环境核心功能",
+      "status": "PASS",
+      "evidence": "228项+19子测试；30项浏览器；0失败0跳过"
+    },
+    {
+      "id": 10,
+      "name": "交付包独立解压测试",
+      "status": "PASS",
+      "evidence": "新目录真实启动停止两轮、冻结模型、Agent、SSE、报告与三格式下载"
+    },
+    {
+      "id": 11,
+      "name": "关键文档链接有效",
+      "status": "PASS",
+      "evidence": "59处当前关键链接，0失效；历史86处另列"
+    },
+    {
+      "id": 12,
+      "name": "全部P0解决",
+      "status": "BLOCKED",
+      "evidence": "旧密钥服务商撤销/轮换未闭环"
+    },
+    {
+      "id": 13,
+      "name": "未引入实验Agent V2",
+      "status": "PASS",
+      "evidence": "独立编目，不合并实验分支"
+    },
+    {
+      "id": 14,
+      "name": "无正式训练及新增收费LLM",
+      "status": "PASS",
+      "evidence": "正式训练0次；收费请求0次；契约测试单列"
+    }
+  ],
+  "gate_counts": {
+    "PASS": 12,
+    "BLOCKED": 2
+  },
+  "teacher_notice": {
+    "status": "PASS",
+    "source": "2026-12-14 user-provided latest course notice",
+    "course": "医学人工智能",
+    "minimum_words": 5000,
+    "format": "福州大学本科毕业论文格式及撰写规范",
+    "submission": {
+      "recipient": "huanhu@fzu.edu.cn",
+      "subject": "102400329_吴江彬_医学人工智能",
+      "subject_rule": "学号_姓名_课程名称",
+      "deadline": "2026-12-15T23:59:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "attachments": "课程论文；项目代码附件无需发送",
+      "project_link": "put public Gitee or GitHub repository link in email body",
+      "confirmation": "发送后通过QQ确认教师收到"
+    },
+    "integrity": "作者对真实性准确性完整性负责；两门课程不得重复提交雷同论文或项目",
+    "ai_use": "允许AI辅助；不能降低质量要求",
+    "email_sent": false,
+    "qq_contacted": false
+  },
+  "tests": {
+    "pytest": {
+      "status": "PASS",
+      "passed": 228,
+      "subtests_passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "warnings": 76
+    },
+    "browser": {
+      "status": "PASS",
+      "passed": 30,
+      "failed": 0,
+      "skipped": 0,
+      "additional_final_paper_recheck": 1
+    },
+    "dependency_install": "PASS",
+    "typecheck": "PASS",
+    "frontend_build": "PASS",
+    "independent_unpack": "PASS"
+  },
+  "paper": {
+    "version": "ECG_AI_综合科研版V7_格式终稿",
+    "pages": 87,
+    "figures": 24,
+    "tables": 26,
+    "native_equations": 10,
+    "references": 24,
+    "body_chinese_characters": 48363,
+    "body_nonwhitespace_characters": 60417,
+    "count_definition": "第1章至结论与展望末尾，顶层段落，不含目录、表格、参考文献、附录与致谢；图题及图注包含在内",
+    "export": "Microsoft Word 16.0"
+  },
+  "research": {
+    "frozen_files": 25061,
+    "changed": 0,
+    "evidence_sources": 141,
+    "recomputed_oof_macro_f1": [
+      0.358412,
+      0.375371,
+      0.462768,
+      0.353032
+    ],
+    "new_formal_training": 0,
+    "new_paid_llm_calls": 0
+  },
+  "archive": {
+    "indexed_files": 40696,
+    "indexed_development_records": 13465,
+    "unique_text_objects": 6548,
+    "original_workspaces_modified": "Only 2 original private API-key values cleared by explicit authorization, no backup; scientific files unchanged",
+    "large_artifacts": "indexed at original locations; not all physically copied"
+  },
+  "publication": {
+    "push": "NOT_APPLICABLE",
+    "release": "NOT_APPLICABLE",
+    "server_update": "NOT_APPLICABLE",
+    "reason": "待作者确认，未执行"
+  },
+  "credential_cleanup": {
+    "status": "PASS",
+    "date": "2026-12-14",
+    "targets": [
+      {
+        "path": "D:\\MedArtIntel_V7\\.env",
+        "line": 3,
+        "status": "PASS",
+        "action": "value cleared",
+        "recovery_backup_created": false,
+        "authorization": "explicit user reply: 允许清空两处明文密钥，不创建恢复副本"
+      },
+      {
+        "path": "D:\\MedArtIntel_V7\\.env.jojocode",
+        "line": 2,
+        "status": "PASS",
+        "action": "value cleared",
+        "recovery_backup_created": false,
+        "authorization": "explicit user reply: 允许清空两处明文密钥，不创建恢复副本"
+      }
+    ],
+    "provider_revocation_or_rotation": "BLOCKED: author confirmation needed; no provider API called"
+  },
+  "local_commit_reference": "Project/GIT_LOCAL_COMMIT.txt outside repository; or git rev-parse HEAD"
+}

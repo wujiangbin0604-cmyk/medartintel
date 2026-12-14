@@ -1,0 +1,1459 @@
+{
+  "status": "PASS",
+  "date": "2026-12-14",
+  "pages": 87,
+  "checks": [
+    {
+      "name": "Original V7 and V6 files unchanged",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Original embedded images, headers and footers unchanged",
+      "status": "NOT_APPLICABLE",
+      "detail": "原生Word重新保存会更改rId/ZIP部件；正文40处图表引用及T03说明为有记录的允许修改。见独立原生校验，未放宽科研内容校验。"
+    },
+    {
+      "name": "Three original section definitions preserved",
+      "status": "NOT_APPLICABLE",
+      "detail": "原生Word重新保存会更改rId/ZIP部件；正文40处图表引用及T03说明为有记录的允许修改。见独立原生校验，未放宽科研内容校验。"
+    },
+    {
+      "name": "Native PAGE parity field alternates course and paper headers",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "A4 and 25/25/20/20 mm margins",
+      "status": "PASS",
+      "detail": [
+        {
+          "type": {
+            "val": "continuous"
+          },
+          "pgSz": {
+            "w": "11906",
+            "h": "16838"
+          },
+          "pgMar": {
+            "top": "1417",
+            "right": "1134",
+            "bottom": "1134",
+            "left": "1417",
+            "header": "680",
+            "footer": "567",
+            "gutter": "0"
+          }
+        },
+        {
+          "type": {
+            "val": "continuous"
+          },
+          "pgSz": {
+            "w": "11906",
+            "h": "16838"
+          },
+          "pgMar": {
+            "top": "1417",
+            "right": "1134",
+            "bottom": "1134",
+            "left": "1417",
+            "header": "680",
+            "footer": "567",
+            "gutter": "0"
+          },
+          "pgNumType": {
+            "fmt": "upperRoman",
+            "start": "1"
+          }
+        },
+        {
+          "type": {
+            "val": "continuous"
+          },
+          "pgSz": {
+            "w": "11906",
+            "h": "16838"
+          },
+          "pgMar": {
+            "top": "1417",
+            "right": "1134",
+            "bottom": "1134",
+            "left": "1417",
+            "header": "680",
+            "footer": "567",
+            "gutter": "0"
+          },
+          "pgNumType": {
+            "start": "1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Actual properties: V3Body",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 352,
+        "text_runs": 3728,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Chapter",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 15,
+        "text_runs": 60,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Heading2",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 117,
+        "text_runs": 253,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Heading3",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 4,
+        "text_runs": 8,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Caption",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 50,
+        "text_runs": 224,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7FigureNote",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 24,
+        "text_runs": 142,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3Reference",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 24,
+        "text_runs": 24,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7ChineseKeywords",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 1,
+        "text_runs": 1,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7EnglishKeywords",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 1,
+        "text_runs": 1,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7EnglishTitle",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 2,
+        "text_runs": 2,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V7EnglishAbstractHeading",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 1,
+        "text_runs": 1,
+        "errors": []
+      }
+    },
+    {
+      "name": "Actual properties: V3English",
+      "status": "PASS",
+      "detail": {
+        "paragraphs": 3,
+        "text_runs": 3,
+        "errors": []
+      }
+    },
+    {
+      "name": "Heading after spacing: V3Chapter",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Heading after spacing: V3Heading2",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Heading after spacing: V3Heading3",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Body two-character first-line indent",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "All four third-level headings have two-character indent",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Cover titles Heiti 16 pt",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Cover confirmed date and teacher",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "All 26 native tables and cell values unchanged",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "All tables repeat header and prevent row splitting",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Ten native equations unchanged",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Chapters 1-10 and conclusion scientific text identical",
+      "status": "NOT_APPLICABLE",
+      "detail": "原生Word重新保存会更改rId/ZIP部件；正文40处图表引用及T03说明为有记录的允许修改。见独立原生校验，未放宽科研内容校验。"
+    },
+    {
+      "name": "Ten numbered chapters, independent conclusion, numeric appendices",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "24 references, normal baseline and non-splitting entries",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Duplicate punctuation and obsolete numbering removed",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "No tracked changes, comments or broken-reference messages",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Frozen experiment source hashes unchanged",
+      "status": "PASS",
+      "detail": 141
+    },
+    {
+      "name": "No out-of-page text/images or anomalous blank pages",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "Each abstract occupies its own page",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Continuous Arabic body page numbers",
+      "status": "PASS",
+      "detail": {
+        "first_physical_page": 7,
+        "last_body_page": 81
+      }
+    },
+    {
+      "name": "All refreshed TOC entries point to the actual printed page",
+      "status": "PASS",
+      "detail": {
+        "entries": 138,
+        "failures": []
+      }
+    },
+    {
+      "name": "All DOCX non-table paragraphs appear in PDF",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "No reference entry split across pages",
+      "status": "PASS",
+      "detail": {
+        "1": [
+          83
+        ],
+        "2": [
+          83
+        ],
+        "3": [
+          83
+        ],
+        "4": [
+          83
+        ],
+        "5": [
+          83
+        ],
+        "6": [
+          83
+        ],
+        "7": [
+          83
+        ],
+        "8": [
+          83
+        ],
+        "9": [
+          83
+        ],
+        "10": [
+          83
+        ],
+        "11": [
+          83
+        ],
+        "12": [
+          83
+        ],
+        "13": [
+          83
+        ],
+        "14": [
+          84
+        ],
+        "15": [
+          84
+        ],
+        "16": [
+          84
+        ],
+        "17": [
+          84
+        ],
+        "18": [
+          84
+        ],
+        "19": [
+          84
+        ],
+        "20": [
+          84
+        ],
+        "21": [
+          84
+        ],
+        "22": [
+          84
+        ],
+        "23": [
+          84
+        ],
+        "24": [
+          84
+        ]
+      }
+    },
+    {
+      "name": "All 24 figure titles remain on their image page",
+      "status": "PASS",
+      "detail": [
+        {
+          "caption": "图1-1 心电智能分析的统一研究路线。",
+          "pages": [
+            10
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图1-2 RQ1–RQ4的递进关系及证据单位。",
+          "pages": [
+            11
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图3-1 患者隔离与嵌套证据构建。",
+          "pages": [
+            22
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-1 波形与历史节律双分支结构示意。",
+          "pages": [
+            26
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-2 开发患者的波形与节律融合表现。",
+          "pages": [
+            27
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-3 四模型Macro-F1比较。",
+          "pages": [
+            29
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图4-4 各类别F1比较。",
+          "pages": [
+            30
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图5-1 外层风险—覆盖率曲线。",
+          "pages": [
+            33
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图5-2 类别级拒识行为。",
+          "pages": [
+            35
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-1 预算约束下的心电证据获取环境。",
+          "pages": [
+            38
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-2 NSVF正式外层评价的性能—成本分布及原生覆盖率。",
+          "pages": [
+            46
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-3 NSVF患者配对效用差异。",
+          "pages": [
+            47
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-4 NSVF错误接受惩罚α的独立重训扫描。",
+          "pages": [
+            48
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-5 NSVF组件研究。",
+          "pages": [
+            49
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图6-6 NSVF风险准则研究。",
+          "pages": [
+            51
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-1 策略经验的存在性、复现性和泛化性框架。",
+          "pages": [
+            54
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-2 NSVF患者独立线性探针。",
+          "pages": [
+            55
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-3 NSVF概念干预的效用变化。",
+          "pages": [
+            57
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-4 NSVF在INCART留出患者上的迁移。",
+          "pages": [
+            58
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图7-5 NSVF在INCART上的工具成本环境变化。",
+          "pages": [
+            59
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图8-1 LLM自主、RL建议与Hybrid三种职责路径。",
+          "pages": [
+            63
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图8-2 从工具计算到报告的Fact Registry追溯。",
+          "pages": [
+            66
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图9-1 研究方法在平台中的分层实现。",
+          "pages": [
+            72
+          ],
+          "image_on_page": true
+        },
+        {
+          "caption": "图9-2 ECG波形与心拍分析工作台。",
+          "pages": [
+            73
+          ],
+          "image_on_page": true
+        }
+      ]
+    },
+    {
+      "name": "Chinese abstract 500-800 characters",
+      "status": "PASS",
+      "detail": {
+        "all_nonspace_characters": 782,
+        "cjk_characters": 531
+      }
+    },
+    {
+      "name": "all_body_paragraphs_pdf",
+      "status": "PASS"
+    },
+    {
+      "name": "all_table_cells_pdf",
+      "status": "PASS"
+    },
+    {
+      "name": "all_markdown_paragraphs_word",
+      "status": "PASS"
+    },
+    {
+      "name": "figures_byte_identical",
+      "status": "PASS"
+    },
+    {
+      "name": "scientific_text_unchanged_after_reversing_documented_citation_edits",
+      "status": "PASS"
+    },
+    {
+      "name": "native_equations_unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "all_figure_table_references",
+      "status": "PASS"
+    }
+  ],
+  "native_validation": {
+    "status": "PASS",
+    "page_count": 87,
+    "figures": 24,
+    "native_tables": 26,
+    "table_cells": 920,
+    "native_equations": 10,
+    "references": 24,
+    "all_body_paragraphs_pdf": true,
+    "all_table_cells_pdf": true,
+    "all_markdown_paragraphs_word": true,
+    "figures_byte_identical": true,
+    "scientific_text_unchanged_after_reversing_documented_citation_edits": true,
+    "native_equations_unchanged": true,
+    "all_figure_table_references": true,
+    "toc_entries": 138,
+    "toc": [
+      {
+        "title": "摘要",
+        "page": "I",
+        "physical": 2,
+        "matched": true
+      },
+      {
+        "title": "Abstract",
+        "page": "II",
+        "physical": 3,
+        "matched": true
+      },
+      {
+        "title": "第1章绪论",
+        "page": "1",
+        "physical": 7,
+        "matched": true
+      },
+      {
+        "title": "1.1 研究背景与意义",
+        "page": "1",
+        "physical": 7,
+        "matched": true
+      },
+      {
+        "title": "1.2 心电智能分析研究现状",
+        "page": "1",
+        "physical": 7,
+        "matched": true
+      },
+      {
+        "title": "1.3 机器学习与深度学习在心电分类中的应用",
+        "page": "2",
+        "physical": 8,
+        "matched": true
+      },
+      {
+        "title": "1.4 强化学习与自主医疗信息获取研究",
+        "page": "2",
+        "physical": 8,
+        "matched": true
+      },
+      {
+        "title": "1.5 大语言模型与医学科研 Agent",
+        "page": "3",
+        "physical": 9,
+        "matched": true
+      },
+      {
+        "title": "1.6 当前研究问题",
+        "page": "4",
+        "physical": 10,
+        "matched": true
+      },
+      {
+        "title": "1.7 本文主要研究内容与贡献",
+        "page": "5",
+        "physical": 11,
+        "matched": true
+      },
+      {
+        "title": "1.8 论文结构",
+        "page": "6",
+        "physical": 12,
+        "matched": true
+      },
+      {
+        "title": "第2章理论基础与研究方法",
+        "page": "7",
+        "physical": 13,
+        "matched": true
+      },
+      {
+        "title": "2.1 心电信号与心律失常分类",
+        "page": "7",
+        "physical": 13,
+        "matched": true
+      },
+      {
+        "title": "2.2 AAMI 标签分组",
+        "page": "7",
+        "physical": 13,
+        "matched": true
+      },
+      {
+        "title": "2.3 心电信号预处理",
+        "page": "8",
+        "physical": 14,
+        "matched": true
+      },
+      {
+        "title": "2.4 机器学习分类方法",
+        "page": "8",
+        "physical": 14,
+        "matched": true
+      },
+      {
+        "title": "2.5 一维卷积神经网络",
+        "page": "8",
+        "physical": 14,
+        "matched": true
+      },
+      {
+        "title": "2.6 RR 节律特征",
+        "page": "9",
+        "physical": 15,
+        "matched": true
+      },
+      {
+        "title": "2.7 置信度校准与选择性分类",
+        "page": "9",
+        "physical": 15,
+        "matched": true
+      },
+      {
+        "title": "2.8 马尔可夫决策过程",
+        "page": "10",
+        "physical": 16,
+        "matched": true
+      },
+      {
+        "title": "2.9 DQN、Double DQN 与 QR-DQN",
+        "page": "11",
+        "physical": 17,
+        "matched": true
+      },
+      {
+        "title": "2.10 风险敏感强化学习",
+        "page": "11",
+        "physical": 17,
+        "matched": true
+      },
+      {
+        "title": "2.11 LLM Tool Calling 与 Agent",
+        "page": "12",
+        "physical": 18,
+        "matched": true
+      },
+      {
+        "title": "2.12 策略知识、经验表示与迁移",
+        "page": "12",
+        "physical": 18,
+        "matched": true
+      },
+      {
+        "title": "第3章数据集与统一实验协议",
+        "page": "13",
+        "physical": 19,
+        "matched": true
+      },
+      {
+        "title": "3.1 MIT-BIH 数据集",
+        "page": "13",
+        "physical": 19,
+        "matched": true
+      },
+      {
+        "title": "3.2 INCART 数据集",
+        "page": "13",
+        "physical": 19,
+        "matched": true
+      },
+      {
+        "title": "3.3 标签映射及类别分布",
+        "page": "13",
+        "physical": 19,
+        "matched": true
+      },
+      {
+        "title": "3.4 患者独立划分",
+        "page": "14",
+        "physical": 20,
+        "matched": true
+      },
+      {
+        "title": "3.5 心电信号预处理流程",
+        "page": "14",
+        "physical": 20,
+        "matched": true
+      },
+      {
+        "title": "3.6 波形与 RR 特征构建",
+        "page": "15",
+        "physical": 21,
+        "matched": true
+      },
+      {
+        "title": "3.7 嵌套交叉验证与交叉拟合",
+        "page": "15",
+        "physical": 21,
+        "matched": true
+      },
+      {
+        "title": "3.8 校准患者隔离",
+        "page": "16",
+        "physical": 22,
+        "matched": true
+      },
+      {
+        "title": "3.9 随机种子与实验复现",
+        "page": "17",
+        "physical": 23,
+        "matched": true
+      },
+      {
+        "title": "3.10 评价指标与统计分析",
+        "page": "17",
+        "physical": 23,
+        "matched": true
+      },
+      {
+        "title": "3.11 数据泄漏控制",
+        "page": "18",
+        "physical": 24,
+        "matched": true
+      },
+      {
+        "title": "第4章心电分类与节律融合研究",
+        "page": "19",
+        "physical": 25,
+        "matched": true
+      },
+      {
+        "title": "4.1 传统分类模型",
+        "page": "19",
+        "physical": 25,
+        "matched": true
+      },
+      {
+        "title": "4.2 1D-CNN 心电分类模型",
+        "page": "19",
+        "physical": 25,
+        "matched": true
+      },
+      {
+        "title": "4.3 N/V 二分类实验",
+        "page": "20",
+        "physical": 26,
+        "matched": true
+      },
+      {
+        "title": "4.4 N/S/V/F 四分类实验",
+        "page": "20",
+        "physical": 26,
+        "matched": true
+      },
+      {
+        "title": "4.5 患者级泛化与错误分析",
+        "page": "21",
+        "physical": 27,
+        "matched": true
+      },
+      {
+        "title": "4.6 RR 节律特征融合模型",
+        "page": "22",
+        "physical": 28,
+        "matched": true
+      },
+      {
+        "title": "4.7 四模型消融实验",
+        "page": "22",
+        "physical": 28,
+        "matched": true
+      },
+      {
+        "title": "4.8 节律信息贡献分析",
+        "page": "23",
+        "physical": 29,
+        "matched": true
+      },
+      {
+        "title": "4.9 稀有类别识别分析",
+        "page": "24",
+        "physical": 30,
+        "matched": true
+      },
+      {
+        "title": "4.10 本章小结",
+        "page": "25",
+        "physical": 31,
+        "matched": true
+      },
+      {
+        "title": "第5章心电分类可靠性与选择性预测",
+        "page": "26",
+        "physical": 32,
+        "matched": true
+      },
+      {
+        "title": "5.1 模型置信度分析",
+        "page": "26",
+        "physical": 32,
+        "matched": true
+      },
+      {
+        "title": "5.2 独立校准方法",
+        "page": "26",
+        "physical": 32,
+        "matched": true
+      },
+      {
+        "title": "5.3 主动拒识机制",
+        "page": "27",
+        "physical": 33,
+        "matched": true
+      },
+      {
+        "title": "5.4 风险—覆盖率评价",
+        "page": "27",
+        "physical": 33,
+        "matched": true
+      },
+      {
+        "title": "5.5 类别级拒识行为",
+        "page": "28",
+        "physical": 34,
+        "matched": true
+      },
+      {
+        "title": "5.6 稀有类别覆盖与安全性分析",
+        "page": "29",
+        "physical": 35,
+        "matched": true
+      },
+      {
+        "title": "5.7 不同置信度策略比较",
+        "page": "29",
+        "physical": 35,
+        "matched": true
+      },
+      {
+        "title": "5.8 本章小结",
+        "page": "30",
+        "physical": 36,
+        "matched": true
+      },
+      {
+        "title": "第6章基于强化学习的自主心电分析",
+        "page": "31",
+        "physical": 37,
+        "matched": true
+      },
+      {
+        "title": "6.1 序贯心电分析问题定义",
+        "page": "31",
+        "physical": 37,
+        "matched": true
+      },
+      {
+        "title": "6.2 决策过程与可观察状态",
+        "page": "31",
+        "physical": 37,
+        "matched": true
+      },
+      {
+        "title": "6.3 状态空间设计",
+        "page": "32",
+        "physical": 38,
+        "matched": true
+      },
+      {
+        "title": "6.4 工具动作空间与动作掩码",
+        "page": "33",
+        "physical": 39,
+        "matched": true
+      },
+      {
+        "title": "6.5 工具成本与资源预算",
+        "page": "34",
+        "physical": 40,
+        "matched": true
+      },
+      {
+        "title": "6.6 奖励函数设计",
+        "page": "35",
+        "physical": 41,
+        "matched": true
+      },
+      {
+        "title": "6.7 DQN策略",
+        "page": "35",
+        "physical": 41,
+        "matched": true
+      },
+      {
+        "title": "6.8 Double DQN策略",
+        "page": "36",
+        "physical": 42,
+        "matched": true
+      },
+      {
+        "title": "6.9 QR-DQN与风险敏感策略",
+        "page": "36",
+        "physical": 42,
+        "matched": true
+      },
+      {
+        "title": "6.10 对照方法与训练协议",
+        "page": "36",
+        "physical": 42,
+        "matched": true
+      },
+      {
+        "title": "6.11 NSV实验结果",
+        "page": "37",
+        "physical": 43,
+        "matched": true
+      },
+      {
+        "title": "6.12 NSVF实验结果",
+        "page": "38",
+        "physical": 44,
+        "matched": true
+      },
+      {
+        "title": "6.13 患者等权统计分析",
+        "page": "40",
+        "physical": 46,
+        "matched": true
+      },
+      {
+        "title": "6.14 奖励敏感性实验",
+        "page": "42",
+        "physical": 48,
+        "matched": true
+      },
+      {
+        "title": "6.15 状态及动作消融",
+        "page": "43",
+        "physical": 49,
+        "matched": true
+      },
+      {
+        "title": "6.16 风险敏感策略分析",
+        "page": "44",
+        "physical": 50,
+        "matched": true
+      },
+      {
+        "title": "6.17 工具成本与决策效率",
+        "page": "45",
+        "physical": 51,
+        "matched": true
+      },
+      {
+        "title": "6.18 本章小结",
+        "page": "46",
+        "physical": 52,
+        "matched": true
+      },
+      {
+        "title": "第7章强化学习策略知识与经验复用研究",
+        "page": "47",
+        "physical": 53,
+        "matched": true
+      },
+      {
+        "title": "7.1 研究假设",
+        "page": "47",
+        "physical": 53,
+        "matched": true
+      },
+      {
+        "title": "7.2 经验与策略知识的操作化定义",
+        "page": "47",
+        "physical": 53,
+        "matched": true
+      },
+      {
+        "title": "7.3 经验存在性研究",
+        "page": "48",
+        "physical": 54,
+        "matched": true
+      },
+      {
+        "title": "7.4 策略表示与知识探针",
+        "page": "49",
+        "physical": 55,
+        "matched": true
+      },
+      {
+        "title": "7.5 跨随机种子稳定性",
+        "page": "49",
+        "physical": 55,
+        "matched": true
+      },
+      {
+        "title": "7.6 干预与概念特异性分析",
+        "page": "50",
+        "physical": 56,
+        "matched": true
+      },
+      {
+        "title": "7.7 INCART跨队列迁移",
+        "page": "51",
+        "physical": 57,
+        "matched": true
+      },
+      {
+        "title": "7.8 成本环境变化及策略适应",
+        "page": "52",
+        "physical": 58,
+        "matched": true
+      },
+      {
+        "title": "7.9 大语言模型辅助经验提取框架",
+        "page": "53",
+        "physical": 59,
+        "matched": true
+      },
+      {
+        "title": "7.10 经验复用的实验验证方案",
+        "page": "54",
+        "physical": 60,
+        "matched": true
+      },
+      {
+        "title": "7.11 现有证据与研究讨论",
+        "page": "54",
+        "physical": 60,
+        "matched": true
+      },
+      {
+        "title": "7.12 本章小结",
+        "page": "55",
+        "physical": 61,
+        "matched": true
+      },
+      {
+        "title": "第8章 LLM与强化学习协同的心电科研Agent",
+        "page": "56",
+        "physical": 62,
+        "matched": true
+      },
+      {
+        "title": "8.1 科研Agent设计目标",
+        "page": "56",
+        "physical": 62,
+        "matched": true
+      },
+      {
+        "title": "8.2 系统整体架构",
+        "page": "56",
+        "physical": 62,
+        "matched": true
+      },
+      {
+        "title": "8.3 心电工具注册机制",
+        "page": "57",
+        "physical": 63,
+        "matched": true
+      },
+      {
+        "title": "8.4 Rule、RL、LLM与Hybrid模式",
+        "page": "58",
+        "physical": 64,
+        "matched": true
+      },
+      {
+        "title": "8.5 自然语言任务解析",
+        "page": "58",
+        "physical": 64,
+        "matched": true
+      },
+      {
+        "title": "8.6 强化学习动作决策",
+        "page": "59",
+        "physical": 65,
+        "matched": true
+      },
+      {
+        "title": "8.7 结构化证据与Fact Registry",
+        "page": "59",
+        "physical": 65,
+        "matched": true
+      },
+      {
+        "title": "8.8 工具预算及状态管理",
+        "page": "60",
+        "physical": 66,
+        "matched": true
+      },
+      {
+        "title": "8.9 多轮会话与同拍分析",
+        "page": "60",
+        "physical": 66,
+        "matched": true
+      },
+      {
+        "title": "8.10 结构化科研报告生成",
+        "page": "61",
+        "physical": 67,
+        "matched": true
+      },
+      {
+        "title": "8.11 GPT与DeepSeek对照实验",
+        "page": "61",
+        "physical": 67,
+        "matched": true
+      },
+      {
+        "title": "8.11.1 历史固定任务与后续完整接口试验",
+        "page": "61",
+        "physical": 67,
+        "matched": true
+      },
+      {
+        "title": "8.11.2 生成操作、失败恢复与定向复测",
+        "page": "62",
+        "physical": 68,
+        "matched": true
+      },
+      {
+        "title": "8.11.3 策略建议共享的先导实验",
+        "page": "63",
+        "physical": 69,
+        "matched": true
+      },
+      {
+        "title": "8.11.4 八类任务的三方式真实协同对照",
+        "page": "63",
+        "physical": 69,
+        "matched": true
+      },
+      {
+        "title": "8.12 工具调用可靠性与失败分析",
+        "page": "64",
+        "physical": 70,
+        "matched": true
+      },
+      {
+        "title": "8.13 本章小结",
+        "page": "65",
+        "physical": 71,
+        "matched": true
+      },
+      {
+        "title": "第9章医学人工智能科研平台设计与实现",
+        "page": "66",
+        "physical": 72,
+        "matched": true
+      },
+      {
+        "title": "9.1 平台总体架构",
+        "page": "66",
+        "physical": 72,
+        "matched": true
+      },
+      {
+        "title": "9.2 ECG波形浏览与专家标注",
+        "page": "67",
+        "physical": 73,
+        "matched": true
+      },
+      {
+        "title": "9.3 多模型预测及比较",
+        "page": "67",
+        "physical": 73,
+        "matched": true
+      },
+      {
+        "title": "9.4 节律融合实验室",
+        "page": "68",
+        "physical": 74,
+        "matched": true
+      },
+      {
+        "title": "9.5 RL Lab",
+        "page": "68",
+        "physical": 74,
+        "matched": true
+      },
+      {
+        "title": "9.6 Agent Lab",
+        "page": "68",
+        "physical": 74,
+        "matched": true
+      },
+      {
+        "title": "9.7 心电Agent工作台",
+        "page": "68",
+        "physical": 74,
+        "matched": true
+      },
+      {
+        "title": "9.8 科研结果及可视化管理",
+        "page": "69",
+        "physical": 75,
+        "matched": true
+      },
+      {
+        "title": "9.9 Heartbeat Hunter交互教学",
+        "page": "69",
+        "physical": 75,
+        "matched": true
+      },
+      {
+        "title": "9.10 系统性能与功能验证",
+        "page": "69",
+        "physical": 75,
+        "matched": true
+      },
+      {
+        "title": "9.11 科研复现与部署",
+        "page": "70",
+        "physical": 76,
+        "matched": true
+      },
+      {
+        "title": "9.12 本章小结",
+        "page": "71",
+        "physical": 77,
+        "matched": true
+      },
+      {
+        "title": "第10章综合讨论",
+        "page": "72",
+        "physical": 78,
+        "matched": true
+      },
+      {
+        "title": "10.1 波形与节律信息的互补性",
+        "page": "72",
+        "physical": 78,
+        "matched": true
+      },
+      {
+        "title": "10.2 分类性能与可靠性的权衡",
+        "page": "72",
+        "physical": 78,
+        "matched": true
+      },
+      {
+        "title": "10.3 序贯信息获取的适用条件",
+        "page": "72",
+        "physical": 78,
+        "matched": true
+      },
+      {
+        "title": "10.4 强化学习与监督效用策略比较",
+        "page": "73",
+        "physical": 79,
+        "matched": true
+      },
+      {
+        "title": "10.5 风险敏感策略的收益与代价",
+        "page": "73",
+        "physical": 79,
+        "matched": true
+      },
+      {
+        "title": "10.6 LLM与RL的协同价值",
+        "page": "73",
+        "physical": 79,
+        "matched": true
+      },
+      {
+        "title": "10.7 策略知识与经验复用的研究意义",
+        "page": "74",
+        "physical": 80,
+        "matched": true
+      },
+      {
+        "title": "10.8 跨患者及跨队列泛化",
+        "page": "74",
+        "physical": 80,
+        "matched": true
+      },
+      {
+        "title": "10.9 研究局限性",
+        "page": "75",
+        "physical": 81,
+        "matched": true
+      },
+      {
+        "title": "10.10 后续研究方向",
+        "page": "75",
+        "physical": 81,
+        "matched": true
+      },
+      {
+        "title": "结论与展望",
+        "page": "76",
+        "physical": 82,
+        "matched": true
+      },
+      {
+        "title": "研究工作总结",
+        "page": "76",
+        "physical": 82,
+        "matched": true
+      },
+      {
+        "title": "主要研究贡献",
+        "page": "76",
+        "physical": 82,
+        "matched": true
+      },
+      {
+        "title": "后续研究方向",
+        "page": "76",
+        "physical": 82,
+        "matched": true
+      },
+      {
+        "title": "参考文献",
+        "page": "77",
+        "physical": 83,
+        "matched": true
+      },
+      {
+        "title": "附录1 研究协议与工件索引",
+        "page": "79",
+        "physical": 85,
+        "matched": true
+      },
+      {
+        "title": "附录2 复现与研究透明度",
+        "page": "80",
+        "physical": 86,
+        "matched": true
+      },
+      {
+        "title": "致谢",
+        "page": "81",
+        "physical": 87,
+        "matched": true
+      }
+    ],
+    "headers": "PASS",
+    "geometry_no_overflow": "PASS",
+    "export_tool": "Microsoft Word 16.0",
+    "body_end_page": 81,
+    "sha256": {
+      "ECG_AI_综合科研版V7_格式终稿.docx": "5f8b1b7f9aa6f411e05607e6e640683fe9f9d5b7a021d30718f0d90e8f9f8d15",
+      "ECG_AI_综合科研版V7_格式终稿.pdf": "8c645df823355faa069fbeb393736801edc311b19cfe092240f98d7fc0d88902",
+      "ECG_AI_综合科研版V7_格式终稿.md": "a4c479c4be351f5ea63f4432b31d092353ae5b88999c51c435f60324fd5d3489"
+    }
+  },
+  "legacy_raw": "PAPER_FORMAT_LEGACY_RAW.json",
+  "pdf_engine": "Microsoft Word 16.0"
+}
