@@ -200,5 +200,6 @@
     ],
     "provider_revocation_or_rotation": "BLOCKED: author confirmation needed; no provider API called"
   },
-  "local_commit_reference": "Project/GIT_LOCAL_COMMIT.txt outside repository; or git rev-parse HEAD"
+  "local_commit_reference": "Project/GIT_LOCAL_COMMIT.txt outside repository; or git rev-parse HEAD",
+  "implementation_commit": "e41f469ff56848aed88bf9c6e23630df72165159"
 }

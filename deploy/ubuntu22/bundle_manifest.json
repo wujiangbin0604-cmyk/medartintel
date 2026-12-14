@@ -1427,13 +1427,13 @@
     },
     {
       "path": "docs/final_submission/FINAL_ACCEPTANCE_REPORT.json",
-      "bytes": 6557,
-      "sha256": "5c5c52c78dd5629220042d8b99acb1799aca461d68779438b7ef56454e51f825"
+      "bytes": 6629,
+      "sha256": "15a0b3b501191df358183b3b6d47e421c4ede7e9e5a38dab6e9232d8ea00878c"
     },
     {
       "path": "docs/final_submission/FINAL_ACCEPTANCE_REPORT.md",
-      "bytes": 11017,
-      "sha256": "f81ce2ab7361f9d1727ca2ee49698a10a02550e01e6fe6c0273f905c3e8f6206"
+      "bytes": 11213,
+      "sha256": "a1a233816219408b5710425b8544d794ae830f51ea4460f36c159f7418a1c44f"
     },
     {
       "path": "docs/final_submission/FREEZE_RECHECK.json",
@@ -10067,8 +10067,8 @@
     },
     {
       "path": "paper/SUBMISSION_MANIFEST.json",
-      "bytes": 1309,
-      "sha256": "dbba1962e30548875e63b31665ce287f3b72e2aad1b4555a0823fb8bf42b4a41"
+      "bytes": 1512,
+      "sha256": "207cfeadb82a751ba0a0762c644ac5887a7a2661762b7806e65cfac91b794e83"
     },
     {
       "path": "paper/draft/ECG_AI_research_revision.md",

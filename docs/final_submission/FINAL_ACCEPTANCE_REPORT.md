@@ -89,3 +89,5 @@ F:/ECG_AI_FINAL_20261214是统一总入口。ECG_AI_FINAL_SUBMISSION包含Paper�
 没有任何远程操作已执行。当前需先解除服务商凭据处理阻塞，随后才考虑发布。
 
 最新通知字段：huanhu@fzu.edu.cn；102400329_吴江彬_医学人工智能；2026年12月15日23:59（Asia/Shanghai）。论文作为附件，公开仓库链接放正文，无需代码附件；发送后必须QQ确认收到。AI辅助允许，作者对成果负责，须避免两门课程雷同重复提交。邮件及QQ未发送。
+
+本地实现提交：e41f469ff56848aed88bf9c6e23630df72165159；论文source_commit指向含完全相同论文文件的该提交。最终交付元数据提交见Project/GIT_LOCAL_COMMIT.txt。
