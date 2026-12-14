@@ -281,3 +281,18 @@ def playback_segment(record_id: str = Query(pattern=r"^\d{3}$"),
     except Exception as exc:
         raise _http_error(exc) from exc
 
+
+
+@app.get("/api/paper/{format}")
+def submission_paper(format: str, download: bool = False):
+    formats = {"pdf": "application/pdf", "md": "text/markdown",
+               "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
+    if format not in formats:
+        raise HTTPException(404, "未知论文格式")
+    directory = ROOT / "paper" / ("draft" if format == "md" else "final")
+    path = directory / f"ECG_AI_综合科研版V7_格式终稿.{format}"
+    if not path.is_file() or path.resolve().parent != directory.resolve():
+        raise HTTPException(404, "论文文件未安装")
+    return FileResponse(path, media_type=formats[format],
+                        filename=path.name if download else None,
+                        headers={"X-Content-Type-Options": "nosniff"})

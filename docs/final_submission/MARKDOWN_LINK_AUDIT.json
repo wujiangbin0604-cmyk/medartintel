@@ -1,0 +1,524 @@
+{
+  "status": "PASS",
+  "checked": 962,
+  "current_checked": 59,
+  "current_failed": [],
+  "historical_failed": [
+    {
+      "file": "docs/archive/SUBMISSION_CHECKLIST_20261118.md",
+      "target": "paper/README.md",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/research_route.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/rq_relationship.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/patient_protocol.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/reused/f925b39409_01_architecture.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/reused/6da02f961c_06_patient_performance.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/reused/3a6e7d42d9_03_macro_f1.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/reused/fb14cb55d1_04_class_f1.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/reused/19a8feed59_09_risk_coverage.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/reused/73d85a1566_10_class_rejection.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/decision_environment.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/protocol/nsvf_performance_cost.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/patient_utility_forest.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/protocol/nsvf_error_penalty.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/protocol/nsvf_ablation.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/protocol/nsvf_risk_criteria.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/knowledge_framework.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/protocol/nsvf_knowledge_probes.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/intervention/intervention_nsvf_fold0.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/protocol/nsvf_incart_transfer.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/protocol/nsvf_cost_shift.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/llm_rl_workflow.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/fact_registry.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/platform_architecture.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/format_20261213/ECG_AI_综合科研版V7_格式终稿.md",
+      "target": "../v7/figures/reused/93a56143a1_ecg_1672x941.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/final_v3/fig01_workflow.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig02_filter.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig03_window.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig04_support.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig05_cnn.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig06_results.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig07_nv_confusion.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig16_nv_partitions.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig08_concentration.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig09_weights.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig10_cv.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig11_errors.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../../figures/final_optimization/controlled_overall.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../../figures/final_optimization/controlled_minority_tradeoffs.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../../figures/final_optimization/controlled_paired_ablation.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../../figures/final_optimization/integrated_gradients.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/fig12_architecture.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/system_workbench_crop.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../figures/v2/system_comparison_cards.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v5/draft/ECG_AI_课程论文_自然表达版V5.md",
+      "target": "../../reports/demo_20261117/workbench_comparison.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/final_v3/fig01_workflow.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig02_filter.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig03_window.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig04_support.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig05_cnn.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/01_architecture.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig06_results.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig07_nv_confusion.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig16_nv_partitions.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig08_concentration.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig09_weights.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig10_cv.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig11_errors.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../figures/final_optimization/controlled_overall.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../figures/final_optimization/controlled_minority_tradeoffs.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../figures/final_optimization/controlled_paired_ablation.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../figures/final_optimization/integrated_gradients.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/12_seed_comparison.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/13_class_seed_variability.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/07_fold_seed_variability.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/09_risk_coverage.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/fig12_architecture.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/system_workbench_crop.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../figures/v2/system_comparison_cards.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../reports/demo_20261117/workbench_comparison.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/reference/v6_before_header_fix_20261210/ECG_AI_课程论文_完整研究版V6.md",
+      "target": "../../research_extensions/validation/screenshots/rhythm_top_1440.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_01_05.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/01_architecture.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_01_05.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/06_patient_performance.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_01_05.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/03_macro_f1.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_01_05.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/04_class_f1.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_01_05.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/09_risk_coverage.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_01_05.md",
+      "target": "../../research_extensions/rhythm_fusion/figures/cv_cpu_v1/10_class_rejection.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_06_07.md",
+      "target": "../v7/figures/protocol/nsvf_performance_cost.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_06_07.md",
+      "target": "../v7/figures/protocol/nsvf_error_penalty.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_06_07.md",
+      "target": "../v7/figures/protocol/nsvf_ablation.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_06_07.md",
+      "target": "../v7/figures/protocol/nsvf_risk_criteria.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapters_08_09.md",
+      "target": "../../web/docs/visual_fidelity/iteration2/ecg_1672x941.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapter_07.md",
+      "target": "../v7/figures/protocol/nsvf_knowledge_probes.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapter_07.md",
+      "target": "../v7/figures/intervention/intervention_nsvf_fold0.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapter_07.md",
+      "target": "../v7/figures/protocol/nsvf_incart_transfer.png",
+      "status": "FAIL",
+      "current": false
+    },
+    {
+      "file": "paper/v7/parts/chapter_07.md",
+      "target": "../v7/figures/protocol/nsvf_cost_shift.png",
+      "status": "FAIL",
+      "current": false
+    }
+  ]
+}

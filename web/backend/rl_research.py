@@ -83,7 +83,7 @@ def create_research_v2_router():
                 'patients':pd.read_csv(path.parent/'patient_class_counts.csv').fillna('').to_dict('records')}
 
     @router.get('/patient-splits')
-    def splits(protocol:str='nsvf'):
+    def splits(protocol:Literal['nsv','nsvf']='nsvf'):
         if protocol not in ('nsv','nsvf'):raise HTTPException(422,'Protocol must be nsv or nsvf')
         path=ARTIFACTS/'patient_splits'/f'{protocol}_nested_v2.json'
         return read(path) if path.exists() else {'status':'Planned'}

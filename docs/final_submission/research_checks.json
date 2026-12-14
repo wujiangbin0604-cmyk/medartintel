@@ -1,0 +1,353 @@
+{
+  "source_count": 141,
+  "rows": 1933,
+  "raw": 48,
+  "records": 44,
+  "subject_counts": {
+    "test": 6,
+    "train": 31,
+    "val": 6
+  },
+  "merged": [
+    "subject_201_202",
+    "subject_201_202"
+  ],
+  "explored": [
+    "train",
+    "train"
+  ],
+  "holdout_isolation": true,
+  "conflict_test": [],
+  "rhythm_folds": [
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ]
+  ],
+  "rr_runs": 60,
+  "macro": {
+    "A0": 0.35841206120350594,
+    "A1": 0.3753708827027935,
+    "A2": 0.46276766992383433,
+    "A3": 0.3530315266587823
+  },
+  "nsv": [
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "nsv_stability": {
+    "stable": false,
+    "seed_successes_of_5": 0,
+    "fold_successes_of_5": 0
+  },
+  "nsvf": [
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "isolated": true,
+      "all_dev": true,
+      "base_excludes_cal_test": true,
+      "inner": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "nsvf_stability": {
+    "stable": false,
+    "seed_successes_of_5": 0,
+    "fold_successes_of_5": 0
+  },
+  "formal": 310,
+  "F_support": [
+    366,
+    18,
+    18,
+    12,
+    15
+  ],
+  "methods": "               macro_f1            coverage average_tool_cost\n                  count      mean      mean              mean\nmethod                                                       \nB01_LR                5  0.275991  1.000000          0.020000\nB02_RF                5  0.420922  1.000000          0.040000\nB03_CNN               5  0.375035  1.000000          0.080000\nB04_Fusion            5  0.442587  1.000000          0.150000\nB05_Ensemble          5  0.441078  1.000000          0.290000\nB06_AllTools          5  0.441078  1.000000          0.370000\nB07_Random            5  0.376836  0.380930          0.120425\nB08_Rule              5  0.379241  0.820729          0.126706\nB09_Greedy            5  0.350152  0.199494          0.305779\nB10_Supervised        5  0.470464  0.842155          0.321484\nM_cvar_qr_dqn         1  0.499708  0.004624          0.006377\nM_double_dqn         25  0.467475  0.684186          0.215916\nM_dqn                25  0.472151  0.701165          0.241472\nM_qr_dqn             25  0.445546  0.474890          0.164292\nR01_ExpectedDP        5  0.395893  0.441609          0.205829",
+  "paired": [
+    [
+      "B04_Fusion",
+      -0.14752767838537037,
+      -0.14752767838537037,
+      [
+        -0.33171984836750357,
+        0.06085235630650245
+      ],
+      0.12911441618052777
+    ],
+    [
+      "B03_CNN",
+      0.17931439047384065,
+      0.17931439047384065,
+      [
+        -0.054755602417439854,
+        0.42371285736707726
+      ],
+      1.0
+    ],
+    [
+      "B08_Rule",
+      0.2019915126143079,
+      0.2019915126143079,
+      [
+        0.010987904690243851,
+        0.3847612504075963
+      ],
+      1.0
+    ],
+    [
+      "B09_Greedy",
+      0.44909763401199737,
+      0.44909763401199737,
+      [
+        0.2466045418831623,
+        0.6438946441328629
+      ],
+      0.00742501113563776
+    ],
+    [
+      "B10_Supervised",
+      -0.2439560328420504,
+      -0.2439560328420504,
+      [
+        -0.3656811538851914,
+        -0.13118978072249635
+      ],
+      0.008419033605605364
+    ]
+  ],
+  "incart": [
+    {
+      "base_adaptation": 8,
+      "policy_train": 6,
+      "policy_validation": 4,
+      "calibration": 4,
+      "outer_evaluation": 10
+    },
+    true,
+    53320
+  ],
+  "transfer": [
+    {
+      "method": "T01",
+      "macro_f1": 0.43727761298016915,
+      "coverage": 0.7898162040510127,
+      "sample_count": 53320,
+      "patient_count": 10,
+      "seed": 42,
+      "outer_fold": 0,
+      "base_mode": "frozen",
+      "policy_mode": "frozen",
+      "labels_per_class_cap": 0,
+      "interaction_steps": 0,
+      "actual_base_label_counts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "T03",
+      "macro_f1": 0.4427304029397049,
+      "coverage": 0.8322955738934734,
+      "sample_count": 53320,
+      "patient_count": 10,
+      "seed": 42,
+      "outer_fold": 0,
+      "base_mode": "frozen",
+      "policy_mode": "finetuned",
+      "labels_per_class_cap": 50,
+      "interaction_steps": 10000,
+      "actual_base_label_counts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "experience_groups": {
+    "fit": 13,
+    "calibration": 4,
+    "discovery": 8,
+    "validation": 6,
+    "evaluation": 6
+  },
+  "experience": {
+    "completed": 20,
+    "failed": 0,
+    "usage": {
+      "prompt_tokens": 1500230,
+      "completion_tokens": 15740,
+      "api_calls": 110
+    },
+    "candidate_count": 10,
+    "active_count": 0
+  },
+  "reproduced": 0,
+  "llm": {
+    "rl_agent/llm/evaluation.json": {
+      "total": 40,
+      "states": {
+        "Completed": 31,
+        "Failed": 9
+      },
+      "calls": 39,
+      "prompt": null,
+      "completion": null,
+      "traces": 36,
+      "budget_records": 0
+    },
+    "matched_20261208_actionfix_e1vauc/deepseek/evaluation.json": {
+      "total": 3,
+      "states": {
+        "Completed": 3
+      },
+      "calls": 251,
+      "prompt": 964431,
+      "completion": 35948,
+      "traces": 3,
+      "budget_records": 251
+    },
+    "matched_20261208_actionfix_e1vauc/jojocode-sol61/evaluation.json": {
+      "total": 3,
+      "states": {
+        "Completed": 3
+      },
+      "calls": 271,
+      "prompt": 1067972,
+      "completion": 38459,
+      "traces": 3,
+      "budget_records": 271
+    },
+    "matched_20261208_actionfix_e1vauc/jojocode-sol62/evaluation.json": {
+      "total": 3,
+      "states": {
+        "Completed": 3
+      },
+      "calls": 271,
+      "prompt": 1077223,
+      "completion": 38669,
+      "traces": 3,
+      "budget_records": 271
+    },
+    "real_api/full_20261209_real_v1/evaluation.json": {
+      "total": 48,
+      "states": {
+        "Completed": 48
+      },
+      "calls": 224,
+      "prompt": 678369,
+      "completion": 35066,
+      "traces": 48,
+      "budget_records": 224
+    }
+  }
+}

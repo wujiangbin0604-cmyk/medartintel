@@ -1,6 +1,7 @@
 """Read real research artifacts and schedule bounded, resumable local CLI jobs."""
 from __future__ import annotations
 import asyncio
+from .ownership import owner_key
 import gzip
 from copy import deepcopy
 import json
@@ -151,11 +152,15 @@ def create_experience_router():
         base=artifact_root(); manifest=read(base/'split_manifest.json',{})
         return {'items':manifest.get('sample_ids',{}).get('evaluation',[])[:100]}
 
-    def schedule(payload):
+    owners = {}
+
+    def schedule(payload, owner):
         if not training_ready():
             raise HTTPException(409, '重新训练需本地 train.npz 与 val.npz，历史结果可直接浏览')
         if payload.command in ['discover','full','smoke'] and not allow_discovery():
             raise HTTPException(409, '外部经验发现需单独授权并配置模型和密钥')
+        if os.getenv("ECG_EXPERIENCE_ENABLE_JOBS") != "1":
+            raise HTTPException(403, "请在独立研究环境启用任务")
         identifier=uuid.uuid4().hex
         jobs=job_root()/'jobs'
         jobs.mkdir(parents=True, exist_ok=True)
@@ -167,6 +172,7 @@ def create_experience_router():
         except Exception:
             gate.release()
             raise
+        owners[identifier] = owner
         def work():
             try:
                 save(jobs/f'{identifier}.json',{'id':identifier,'status':'running'})
@@ -184,21 +190,22 @@ def create_experience_router():
         return {'id':identifier,'status':'queued'}
 
     @router.post('/experiments/run')
-    def run_experiment(payload:RunRequest):return schedule(payload)
+    def run_experiment(payload:RunRequest, owner: str = owner_key):return schedule(payload, owner)
 
     @router.post('/discover')
-    def discover_api(payload:RunRequest):return schedule(payload.model_copy(update={'command':'discover'}))
+    def discover_api(payload:RunRequest, owner: str = owner_key):return schedule(payload.model_copy(update={'command':'discover'}), owner)
 
     @router.post('/validate')
-    def validate_api(payload:RunRequest):return schedule(payload.model_copy(update={'command':'validate'}))
+    def validate_api(payload:RunRequest, owner: str = owner_key):return schedule(payload.model_copy(update={'command':'validate'}), owner)
 
     @router.get('/experiments/{identifier}')
-    def job(identifier:str):
+    def job(identifier:str, owner: str = owner_key):
+        if owners.get(identifier) != owner:
+            raise HTTPException(404, "任务不存在")
         if not __import__('re').fullmatch('[a-f0-9]{32}',identifier):raise HTTPException(422,'任务编号无效')
         base=job_root(); result=read(base/'jobs'/f'{identifier}.json')
         if result is None:raise HTTPException(404,'任务不存在')
-        log=base/'jobs'/f'{identifier}.log'
-        return {**result,'log':log.read_text(encoding='utf-8')[-16000:] if log.exists() else ''}
+        return {**result, "log": ""}
 
     @router.get('/events')
     async def events(after:int=Query(0,ge=0),once:bool=False):

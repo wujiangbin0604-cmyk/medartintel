@@ -9,6 +9,7 @@ export default defineConfig({
       { path: '/analysis', component: '@/pages/studio' },
       { path: '/replay', component: '@/pages/studio' },
       { path: '/experience-lab', component: '@/pages/experience-lab' },
+      { path: '/paper', component: '@/pages/paper' },
       { path: '/dashboard', component: '@/pages/dashboard' },
       { path: '/ai-detection', component: '@/pages/ai-detection' },
       { path: '/ai-inference', component: '@/pages/ai-detection' },
